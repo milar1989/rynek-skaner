@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:43:40.415257Z",
+ "updated": "2026-11-29T18:54:24.568499Z",
  "top": [
   {
    "s": "AMT",
@@ -269,8 +269,8 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -390,8 +390,8 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -444,8 +444,8 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "DHR",
+   "n": "Danaher Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -514,8 +514,8 @@
    ]
   },
   {
-   "s": "WMT",
-   "n": "Walmart Inc.",
+   "s": "NEU.WA",
+   "n": "NEU C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -634,8 +634,8 @@
    ]
   },
   {
-   "s": "NEU.WA",
-   "n": "NEU C.XWAR PLN",
+   "s": "WMT",
+   "n": "Walmart Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -644,23 +644,13 @@
    ]
   },
   {
-   "s": "DHR",
-   "n": "Danaher Corporation",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 3/3"
    ]
   },
   {
@@ -671,6 +661,17 @@
    "wok": null,
    "why": [
     "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "DHI",
+   "n": "D.R. Horton, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/2"
    ]
   },
   {
@@ -970,14 +971,13 @@
    ]
   },
   {
-   "s": "DHI",
-   "n": "D.R. Horton, Inc.",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/2"
+    "tu działało 3/3"
    ]
   },
   {
@@ -1217,8 +1217,8 @@
    "why": []
   },
   {
-   "s": "RBW.WA",
-   "n": "RBW C.XWAR PLN",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1457,16 +1457,16 @@
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "LVS",
+   "n": "Las Vegas Sands Corp.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "LVS",
-   "n": "Las Vegas Sands Corp.",
+   "s": "RBW.WA",
+   "n": "RBW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
