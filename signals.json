@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:02:32.711221Z",
+ "updated": "2026-11-30T09:45:41.570869Z",
  "top": [
   {
    "s": "AMT",
@@ -94,19 +94,6 @@
    ]
   },
   {
-   "s": "ASE.WA",
-   "n": "ASE C.XWAR PLN",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "META",
    "n": "Meta Platforms, Inc.",
    "sig": "kup",
@@ -144,20 +131,6 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu słabo: 1/3",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "MRB.WA",
-   "n": "MRB C.XWAR PLN",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
     "tydzień potwierdza"
    ]
   },
@@ -280,8 +253,8 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -401,8 +374,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -464,8 +437,8 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -524,8 +497,8 @@
    ]
   },
   {
-   "s": "EUNL.DE",
-   "n": "iShsIII-Core MSCI World U.ETF R",
+   "s": "DHR",
+   "n": "Danaher Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -644,8 +617,8 @@
    ]
   },
   {
-   "s": "DHR",
-   "n": "Danaher Corporation",
+   "s": "EUNL.DE",
+   "n": "iShsIII-Core MSCI World U.ETF R",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -654,14 +627,13 @@
    ]
   },
   {
-   "s": "DHI",
-   "n": "D.R. Horton, Inc.",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -672,6 +644,16 @@
    "wok": null,
    "why": [
     "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "DVA",
+   "n": "DaVita Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
    ]
   },
   {
@@ -714,16 +696,6 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -971,13 +943,14 @@
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "MRB.WA",
+   "n": "MRB C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1073,12 +1046,15 @@
    ]
   },
   {
-   "s": "BA",
-   "n": "Boeing Company (The)",
+   "s": "DHI",
+   "n": "D.R. Horton, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/2"
+   ]
   },
   {
    "s": "ADI",
@@ -1217,16 +1193,16 @@
    "why": []
   },
   {
-   "s": "LVS",
-   "n": "Las Vegas Sands Corp.",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "BA",
+   "n": "Boeing Company (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1457,30 +1433,20 @@
    "why": []
   },
   {
-   "s": "RBW.WA",
-   "n": "RBW C.XWAR PLN",
+   "s": "LVS",
+   "n": "Las Vegas Sands Corp.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
-  },
-  {
-   "s": "TT",
-   "n": "Trane Technologies plc",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 1/4"
-   ]
   },
   {
    "s": "IRM",
@@ -1693,16 +1659,6 @@
    ]
   },
   {
-   "s": "ENT.WA",
-   "n": "ENT C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 0/2"
-   ]
-  },
-  {
    "s": "ROK",
    "n": "Rockwell Automation, Inc.",
    "sig": "obserwuj",
@@ -1760,6 +1716,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "TT",
+   "n": "Trane Technologies plc",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/4"
    ]
   }
  ],
@@ -2963,60 +2929,15 @@
    "w": 0,
    "n": 2,
    "d": "2026-11-30"
+  },
+  "MIL.WA": {
+   "w": 0,
+   "n": 0,
+   "d": "2026-11-30"
   }
  },
- "nextId": 533,
+ "nextId": 538,
  "events": [
-  {
-   "id": 233,
-   "at": "2026-11-17T20:03:51.422646Z",
-   "s": "ES",
-   "n": "Eversource Energy (D/B/A)",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 71.61000061035156,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 234,
-   "at": "2026-11-17T20:03:51.422646Z",
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 317.0,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 235,
-   "at": "2026-11-17T20:03:51.422646Z",
-   "s": "GDDY",
-   "n": "GoDaddy Inc.",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 106.93000030517578,
-   "h": "Korekta trwa (A). Strefa zakupu 88.11–91.84; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 236,
-   "at": "2026-11-17T20:03:51.422646Z",
-   "s": "FTV",
-   "n": "Fortive Corporation",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 66.15499877929688,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 237,
-   "at": "2026-11-17T20:03:51.422646Z",
-   "s": "ICE",
-   "n": "Intercontinental Exchange Inc.",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 173.23500061035156,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
   {
    "id": 238,
    "at": "2026-11-17T20:03:51.422646Z",
@@ -6359,6 +6280,58 @@
    "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
    "score": 0.5,
    "wok": null
+  },
+  {
+   "id": 533,
+   "at": "2026-11-30T09:45:41.570869Z",
+   "s": "DB1.DE",
+   "n": "DEUTSCHE BOERSE AG            N",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 318.1000061035156,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 534,
+   "at": "2026-11-30T09:45:41.570869Z",
+   "s": "ENT.WA",
+   "n": "ENT C.XWAR PLN",
+   "t": "neg",
+   "why": "scenariusz zanegowany",
+   "p": 47.650001525878906,
+   "h": "Cena poniżej 48.36 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
+  },
+  {
+   "id": 535,
+   "at": "2026-11-30T09:45:41.570869Z",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 22.600000381469727,
+   "h": "Cena w strefie, ale to dopiero A-B - jedno narzędzie (wsparcie) to za mało. Czekam na ruch trójfalowy.",
+   "score": 1.5,
+   "wok": null
+  },
+  {
+   "id": 536,
+   "at": "2026-11-30T09:45:41.570869Z",
+   "s": "RBW.WA",
+   "n": "RBW C.XWAR PLN",
+   "t": "neg",
+   "why": "scenariusz zanegowany",
+   "p": 115.5999984741211,
+   "h": "Cena poniżej 116.61 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
+  },
+  {
+   "id": 537,
+   "at": "2026-11-30T09:45:41.570869Z",
+   "s": "PZU.WA",
+   "n": "PZU C.XWAR PLN",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 69.45999908447266,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
   }
  ],
  "sig": {
@@ -6894,10 +6867,10 @@
   "BNR.DE": "obserwuj",
   "CBK.DE": "uwaga",
   "CON.DE": "czekaj",
-  "DB1.DE": "czekaj",
+  "DB1.DE": "uwaga",
   "DBK.DE": "czekaj",
   "DHL.DE": "czekaj",
-  "DTG.DE": "obserwuj",
+  "DTG.DE": "czekaj",
   "DTE.DE": "obserwuj",
   "ENR.DE": "obserwuj",
   "EOAN.DE": "nie",
@@ -6937,7 +6910,7 @@
   "ARH.WA": "czekaj",
   "APT.WA": "uwaga",
   "ASB.WA": "czekaj",
-  "ASE.WA": "kup",
+  "ASE.WA": "czekaj",
   "ATC.WA": "nie",
   "ATT.WA": "nie",
   "BDX.WA": "czekaj",
@@ -6963,7 +6936,7 @@
   "ECH.WA": "czekaj",
   "ELT.WA": "obserwuj",
   "ENA.WA": "czekaj",
-  "ENT.WA": "obserwuj",
+  "ENT.WA": "nie",
   "ERB.WA": "nie",
   "EUR.WA": "nie",
   "FTE.WA": "nie",
@@ -6986,10 +6959,10 @@
   "MBR.WA": "czekaj",
   "MCI.WA": "obserwuj",
   "MDG.WA": "nie",
-  "MIL.WA": "uwaga",
+  "MIL.WA": "obserwuj",
   "MLS.WA": "nie",
   "MNC.WA": "nie",
-  "MRB.WA": "kup",
+  "MRB.WA": "obserwuj",
   "MRC.WA": "nie",
   "NEU.WA": "obserwuj",
   "OND.WA": "nie",
@@ -7007,9 +6980,9 @@
   "PLW.WA": "nie",
   "PKO.WA": "czekaj",
   "PXM.WA": "obserwuj",
-  "PZU.WA": "czekaj",
+  "PZU.WA": "uwaga",
   "QRS.WA": "czekaj",
-  "RBW.WA": "obserwuj",
+  "RBW.WA": "nie",
   "RVU.WA": "nie",
   "SGN.WA": "czekaj",
   "SEL.WA": "czekaj",
@@ -7796,7 +7769,7 @@
   "VMC|kup": "2026-11-24T00:58:33.658524Z",
   "VMRK|neg": "2026-11-10T02:10:54.990863Z",
   "DAT.WA|pos": "2026-11-10T02:10:54.990863Z",
-  "ENT.WA|neg": "2026-11-24T00:58:33.658524Z",
+  "ENT.WA|neg": "2026-11-30T09:45:41.570869Z",
   "GPP.WA|pos": "2026-11-21T02:41:15.263019Z",
   "SGN.WA|neg": "2026-11-17T03:07:15.822380Z",
   "TXT.WA|neg": "2026-11-27T04:58:50.816762Z",
@@ -7949,7 +7922,7 @@
   "AGO.WA|neg": "2026-11-19T08:39:17.729431Z",
   "MDG.WA|neg": "2026-11-19T08:39:17.729431Z",
   "MRB.WA|pos": "2026-11-19T08:39:17.729431Z",
-  "PZU.WA|neg": "2026-11-24T10:46:38.796598Z",
+  "PZU.WA|neg": "2026-11-30T09:45:41.570869Z",
   "AMD|neg": "2026-11-19T17:38:27.262817Z",
   "AON|neg": "2026-11-19T17:38:27.262817Z",
   "CAH|neg": "2026-11-19T17:38:27.262817Z",
@@ -7973,7 +7946,7 @@
   "CPS.WA|neg": "2026-11-20T13:25:38.212618Z",
   "MAB.WA|kup": "2026-11-22T02:24:47.049298Z",
   "MBR.WA|neg": "2026-11-24T00:58:33.658524Z",
-  "RBW.WA|neg": "2026-11-28T04:41:58.570098Z",
+  "RBW.WA|neg": "2026-11-30T09:45:41.570869Z",
   "AXP|neg": "2026-11-21T02:41:15.263019Z",
   "BDX|neg": "2026-11-21T02:41:15.263019Z",
   "BKR|neg": "2026-11-21T02:41:15.263019Z",
@@ -8005,8 +7978,8 @@
   "BFT.WA|pos": "2026-11-22T02:24:47.049298Z",
   "MIL.WA|neg": "2026-11-26T14:21:03.389181Z",
   "SEL.WA|pos": "2026-11-22T02:24:47.049298Z",
-  "DB1.DE|neg": "2026-11-23T13:14:46.854853Z",
-  "MIL.WA|pos": "2026-11-26T04:32:58.493574Z",
+  "DB1.DE|neg": "2026-11-30T09:45:41.570869Z",
+  "MIL.WA|pos": "2026-11-30T09:45:41.570869Z",
   "ZAB.WA|pos": "2026-11-23T13:14:46.854853Z",
   "BDX|pos": "2026-11-24T00:58:33.658524Z",
   "GWW|pos": "2026-11-24T00:58:33.658524Z",
