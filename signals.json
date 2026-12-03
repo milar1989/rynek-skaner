@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-02T09:22:53.828764Z",
+ "updated": "2026-12-03T11:51:27.575593Z",
  "top": [
-  {
-   "s": "AMT",
-   "n": "American Tower Corporation (REI",
-   "sig": "kup",
-   "score": 4.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień potwierdza"
-   ]
-  },
   {
    "s": "META",
    "n": "Meta Platforms, Inc.",
@@ -30,8 +16,8 @@
    ]
   },
   {
-   "s": "ABT",
-   "n": "Abbott Laboratories",
+   "s": "AMT",
+   "n": "American Tower Corporation (REI",
    "sig": "kup",
    "score": 4.0,
    "wok": true,
@@ -96,19 +82,6 @@
    ]
   },
   {
-   "s": "APO",
-   "n": "Apollo Global Management, Inc. ",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "APP",
    "n": "Applovin Corporation",
    "sig": "kup",
@@ -122,60 +95,8 @@
    ]
   },
   {
-   "s": "ZAL.DE",
-   "n": "Zalando SE                    I",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "HPQ",
-   "n": "HP Inc.",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "TXT.WA",
-   "n": "TXT C.XWAR PLN",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "DOC",
    "n": "Healthpeak Properties, Inc.",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "RMD",
-   "n": "ResMed Inc.",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -213,15 +134,50 @@
    ]
   },
   {
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "kup",
-   "score": 2.0,
+   "score": 2.5,
    "wok": true,
    "why": [
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "APO",
+   "n": "Apollo Global Management, Inc. ",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "TXT.WA",
+   "n": "TXT C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -255,6 +211,17 @@
    "n": "ELT C.XWAR PLN",
    "sig": "kup",
    "score": 1.5,
+   "wok": false,
+   "why": [
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "BX",
+   "n": "Blackstone Inc.",
+   "sig": "kup",
+   "score": 1.5,
    "wok": true,
    "why": [
     "duże ruchy (szeroki stop)",
@@ -274,6 +241,29 @@
    ]
   },
   {
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
+   "sig": "kup",
+   "score": 1.0,
+   "wok": false,
+   "why": [
+    "tu działało 2/2",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "TEL",
+   "n": "TE Connectivity plc",
+   "sig": "kup",
+   "score": 1.0,
+   "wok": true,
+   "why": [
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "BOS.WA",
    "n": "BOS C.XWAR PLN",
    "sig": "kup",
@@ -284,58 +274,25 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
-   ]
-  },
-  {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "MRSH",
-   "n": "Marsh",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "NTAP",
-   "n": "NetApp, Inc.",
+   "s": "KMI",
+   "n": "Kinder Morgan, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "^GDAXI",
+   "n": "DAX                           P",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -372,17 +329,6 @@
    ]
   },
   {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "DXCM",
    "n": "DexCom, Inc.",
    "sig": "obserwuj",
@@ -405,14 +351,14 @@
    ]
   },
   {
-   "s": "KMI",
-   "n": "Kinder Morgan, Inc.",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 3/3"
    ]
   },
   {
@@ -449,68 +395,63 @@
    ]
   },
   {
-   "s": "VWCE.DE",
-   "n": "Vanguard FTSE All-World U.ETF R",
+   "s": "NTAP",
+   "n": "NetApp, Inc.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "PYPL",
-   "n": "PayPal Holdings, Inc.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "JKHY",
-   "n": "Jack Henry & Associates, Inc.",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "AMP",
-   "n": "Ameriprise Financial, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "NEU.WA",
-   "n": "NEU C.XWAR PLN",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -529,18 +470,8 @@
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -589,8 +520,8 @@
    ]
   },
   {
-   "s": "EUNL.DE",
-   "n": "iShsIII-Core MSCI World U.ETF R",
+   "s": "RMD",
+   "n": "ResMed Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -619,16 +550,6 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "ADSK",
    "n": "Autodesk, Inc.",
    "sig": "obserwuj",
@@ -639,54 +560,103 @@
    ]
   },
   {
-   "s": "CNP",
-   "n": "CenterPoint Energy, Inc (Holdin",
+   "s": "AMP",
+   "n": "Ameriprise Financial, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "ZAL.DE",
+   "n": "Zalando SE                    I",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "NWSA",
-   "n": "News Corporation",
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "ZBH",
-   "n": "Zimmer Biomet Holdings, Inc.",
+   "s": "EUNL.DE",
+   "n": "iShsIII-Core MSCI World U.ETF R",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "DVN",
-   "n": "Devon Energy Corporation",
+   "s": "PYPL",
+   "n": "PayPal Holdings, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "GPP.WA",
+   "n": "GPP C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "OKE",
+   "n": "ONEOK, Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "VWCE.DE",
+   "n": "Vanguard FTSE All-World U.ETF R",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "HPQ",
+   "n": "HP Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -700,54 +670,13 @@
    ]
   },
   {
-   "s": "PXM.WA",
-   "n": "PXM C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "CL=F",
-   "n": "Crude Oil Jan 27",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 3/3"
-   ]
-  },
-  {
-   "s": "NWS",
-   "n": "News Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/3"
    ]
   },
   {
@@ -823,16 +752,6 @@
    ]
   },
   {
-   "s": "MTX.DE",
-   "n": "MTU Aero Engines AG           N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
-   ]
-  },
-  {
    "s": "EQIX",
    "n": "Equinix, Inc.",
    "sig": "obserwuj",
@@ -904,13 +823,13 @@
    ]
   },
   {
-   "s": "MNST",
-   "n": "Monster Beverage Corporation",
+   "s": "CNP",
+   "n": "CenterPoint Energy, Inc (Holdin",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -965,8 +884,8 @@
    ]
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -986,14 +905,13 @@
    ]
   },
   {
-   "s": "TEL",
-   "n": "TE Connectivity plc",
+   "s": "NWSA",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1027,8 +945,28 @@
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "LYB",
+   "n": "LyondellBasell Industries NV",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/3"
+   ]
+  },
+  {
+   "s": "NWS",
+   "n": "News Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "CL=F",
+   "n": "Crude Oil Jan 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1037,84 +975,89 @@
    ]
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "MSFT",
+   "n": "Microsoft Corporation",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
-   "s": "CIG.WA",
-   "n": "CIG C.XWAR PLN",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
-   "s": "DTE",
-   "n": "DTE Energy Company",
+   "s": "PXM.WA",
+   "n": "PXM C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "CF",
+   "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "DOV",
+   "n": "Dover Corporation",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 1/3"
+   ]
   },
   {
-   "s": "LVS",
-   "n": "Las Vegas Sands Corp.",
+   "s": "DVN",
+   "n": "Devon Energy Corporation",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "ZBH",
+   "n": "Zimmer Biomet Holdings, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
-  },
-  {
-   "s": "IMC.WA",
-   "n": "IMC C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "ETN",
-   "n": "Eaton Corporation, PLC",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "ASML",
@@ -1197,16 +1140,16 @@
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "ETN",
+   "n": "Eaton Corporation, PLC",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "IMC.WA",
+   "n": "IMC C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1253,8 +1196,8 @@
    "why": []
   },
   {
-   "s": "DOM.WA",
-   "n": "DOM C.XWAR PLN",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1269,8 +1212,8 @@
    "why": []
   },
   {
-   "s": "OKE",
-   "n": "ONEOK, Inc.",
+   "s": "LVS",
+   "n": "Las Vegas Sands Corp.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1325,22 +1268,6 @@
    "why": []
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "REG",
-   "n": "Regency Centers Corporation",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
    "s": "PLD",
    "n": "Prologis, Inc.",
    "sig": "obserwuj",
@@ -1367,14 +1294,6 @@
   {
    "s": "ADI",
    "n": "Analog Devices, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "ASE.WA",
-   "n": "ASE C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1437,8 +1356,8 @@
    "why": []
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1453,94 +1372,68 @@
    "why": []
   },
   {
-   "s": "WYNN",
-   "n": "Wynn Resorts, Limited",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/3"
-   ]
+   "why": []
   },
   {
-   "s": "IFX.DE",
-   "n": "INFINEON TECHNOLOGIES AG      N",
+   "s": "DTE",
+   "n": "DTE Energy Company",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/3"
-   ]
+   "why": []
   },
   {
-   "s": "ETH-USD",
-   "n": "Ethereum USD",
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
-   "s": "XTB.WA",
-   "n": "XTB C.XWAR PLN",
+   "s": "MCD",
+   "n": "McDonald's Corporation",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
-   "s": "TT",
-   "n": "Trane Technologies plc",
+   "s": "CIG.WA",
+   "n": "CIG C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 1/4"
-   ]
+   "why": []
   },
   {
-   "s": "CDNS",
-   "n": "Cadence Design Systems, Inc.",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
-   "s": "DASH",
-   "n": "DoorDash, Inc.",
+   "s": "DOM.WA",
+   "n": "DOM C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/2"
-   ]
+   "why": []
   },
   {
-   "s": "UBER",
-   "n": "Uber Technologies, Inc.",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "SNPS",
-   "n": "Synopsys, Inc.",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "STX",
@@ -1633,16 +1526,6 @@
    ]
   },
   {
-   "s": "HSY",
-   "n": "The Hershey Company",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
-  },
-  {
    "s": "GFS",
    "n": "GlobalFoundries Inc.",
    "sig": "obserwuj",
@@ -1653,13 +1536,13 @@
    ]
   },
   {
-   "s": "DOV",
-   "n": "Dover Corporation",
+   "s": "UBER",
+   "n": "Uber Technologies, Inc.",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
    "why": [
-    "tu słabo: 1/3"
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1671,13 +1554,103 @@
    "why": [
     "tu słabo: 0/2"
    ]
+  },
+  {
+   "s": "DASH",
+   "n": "DoorDash, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/2"
+   ]
+  },
+  {
+   "s": "CARR",
+   "n": "Carrier Global Corporation",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "CDNS",
+   "n": "Cadence Design Systems, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "TT",
+   "n": "Trane Technologies plc",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/4"
+   ]
+  },
+  {
+   "s": "XTB.WA",
+   "n": "XTB C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "IFX.DE",
+   "n": "INFINEON TECHNOLOGIES AG      N",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/3"
+   ]
+  },
+  {
+   "s": "WYNN",
+   "n": "Wynn Resorts, Limited",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/3"
+   ]
+  },
+  {
+   "s": "MDB",
+   "n": "MongoDB, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "SNPS",
+   "n": "Synopsys, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
   }
  ],
  "hist": {
   "GC=F": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ADP": {
    "w": 0,
@@ -1687,7 +1660,7 @@
   "ADSK": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "AIG": {
    "w": 0,
@@ -1702,22 +1675,22 @@
   "ALB": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "AMAT": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "AMT": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "AMP": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "AON": {
    "w": 0,
@@ -1727,7 +1700,7 @@
   "AOS": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "APD": {
    "w": 1,
@@ -1737,22 +1710,22 @@
   "APP": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "APO": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ARES": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ATO": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "AVGO": {
    "w": 0,
@@ -1767,42 +1740,42 @@
   "BA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "BF-B": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "BG": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "BKR": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CDNS": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CF": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CHRW": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CI": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CLX": {
    "w": 0,
@@ -1812,32 +1785,32 @@
   "COHR": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CNP": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CVNA": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CVS": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "D": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DASH": {
    "w": 0,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DELL": {
    "w": 0,
@@ -1847,52 +1820,52 @@
   "DHI": {
    "w": 0,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DHR": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DLR": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DOV": {
    "w": 1,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DTE": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DVN": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DXCM": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ECHO": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "EME": {
    "w": 2,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "EQIX": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "EQT": {
    "w": 0,
@@ -1902,17 +1875,17 @@
   "ESS": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ETN": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "F": {
    "w": 2,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "FIX": {
    "w": 0,
@@ -1922,27 +1895,27 @@
   "FTNT": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "GE": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "GEHC": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "GEV": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "GLW": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "GOOG": {
    "w": 1,
@@ -1952,12 +1925,12 @@
   "HII": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "HOOD": {
    "w": 0,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "HPE": {
    "w": 1,
@@ -1967,27 +1940,27 @@
   "HPQ": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "HUBB": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "HWM": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ILMN": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "INTC": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ISRG": {
    "w": 0,
@@ -1997,12 +1970,12 @@
   "IRM": {
    "w": 0,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "JKHY": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "JCI": {
    "w": 0,
@@ -2012,27 +1985,27 @@
   "KKR": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "KMI": {
    "w": 2,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "LDOS": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "LHX": {
    "w": 2,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "LITE": {
    "w": 2,
    "n": 4,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "LRCX": {
    "w": 0,
@@ -2042,12 +2015,12 @@
   "LVS": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "LYB": {
    "w": 2,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "MCHP": {
    "w": 0,
@@ -2057,12 +2030,12 @@
   "META": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "MGM": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "MLM": {
    "w": 1,
@@ -2072,12 +2045,12 @@
   "MNST": {
    "w": 2,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "MPC": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "MU": {
    "w": 0,
@@ -2087,7 +2060,7 @@
   "NOW": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "NSC": {
    "w": 1,
@@ -2097,22 +2070,22 @@
   "NTRS": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "NTAP": {
    "w": 2,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "NWS": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "NWSA": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "NXPI": {
    "w": 0,
@@ -2122,7 +2095,7 @@
   "ODFL": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ORLY": {
    "w": 0,
@@ -2137,7 +2110,7 @@
   "OXY": {
    "w": 2,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "PANW": {
    "w": 0,
@@ -2157,42 +2130,42 @@
   "PLD": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "PPL": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "PSX": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "PYPL": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "Q": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "QCOM": {
    "w": 1,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "RCL": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "RMD": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ROK": {
    "w": 0,
@@ -2217,27 +2190,27 @@
   "SNPS": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "SNA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "SOLV": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "SPGI": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "STX": {
    "w": 0,
    "n": 4,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "SYY": {
    "w": 1,
@@ -2247,12 +2220,12 @@
   "T": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "TEL": {
    "w": 0,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "TER": {
    "w": 0,
@@ -2262,32 +2235,32 @@
   "TJX": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "TT": {
    "w": 1,
    "n": 4,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "TXT": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "TXN": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "UBER": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "UNP": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "VMC": {
    "w": 0,
@@ -2302,17 +2275,17 @@
   "VTR": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "WMB": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "WMT": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "WTW": {
    "w": 0,
@@ -2322,7 +2295,7 @@
   "WYNN": {
    "w": 0,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ZBRA": {
    "w": 1,
@@ -2332,12 +2305,12 @@
   "ZBH": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "TEAM": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ZS": {
    "w": 0,
@@ -2347,22 +2320,22 @@
   "MDB": {
    "w": 0,
    "n": 1,
-   "d": "2026-11-23"
+   "d": "2026-12-03"
   },
   "GFS": {
    "w": 1,
    "n": 4,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "BNR.DE": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ENR.DE": {
    "w": 1,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DTG.DE": {
    "w": 1,
@@ -2372,7 +2345,7 @@
   "IFX.DE": {
    "w": 0,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "SIE.DE": {
    "w": 0,
@@ -2382,22 +2355,22 @@
   "ZAL.DE": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "APR.WA": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "BOS.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CIG.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CPS.WA": {
    "w": 1,
@@ -2412,32 +2385,32 @@
   "DCR.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DOM.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "GPP.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-11-21"
+   "d": "2026-12-03"
   },
   "GRX.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "IMC.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "JSW.WA": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "KGH.WA": {
    "w": 0,
@@ -2457,47 +2430,47 @@
   "PXM.WA": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "RBW.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "TOR.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "WWL.WA": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "XTB.WA": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "SPY": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "AJG": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "BX": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "MCD": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-01"
+   "d": "2026-12-03"
   },
   "NEU.WA": {
    "w": 0,
@@ -2517,12 +2490,12 @@
   "SKA.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "TXT.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ENT.WA": {
    "w": 0,
@@ -2532,17 +2505,17 @@
   "CL=F": {
    "w": 3,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "COF": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DOC": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "HSY": {
    "w": 0,
@@ -2572,22 +2545,22 @@
   "MRSH": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "OKE": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "BXP": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "CARR": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-01"
+   "d": "2026-12-03"
   },
   "TRMB": {
    "w": 0,
@@ -2597,12 +2570,12 @@
   "SCHW": {
    "w": 1,
    "n": 1,
-   "d": "2026-11-24"
+   "d": "2026-12-03"
   },
   "DVA": {
    "w": 2,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "PGR": {
    "w": 0,
@@ -2617,7 +2590,7 @@
   "DTE.DE": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "APT.WA": {
    "w": 2,
@@ -2632,12 +2605,12 @@
   "RVTY": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "^GSPC": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ABT": {
    "w": 1,
@@ -2647,17 +2620,17 @@
   "GPC": {
    "w": 0,
    "n": 0,
-   "d": "2026-11-25"
+   "d": "2026-12-03"
   },
   "HBAN": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "NVDA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "TPR": {
    "w": 0,
@@ -2667,7 +2640,7 @@
   "TWLO": {
    "w": 3,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "WAT": {
    "w": 1,
@@ -2677,12 +2650,12 @@
   "CCI": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ELV": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "KDP": {
    "w": 1,
@@ -2692,7 +2665,7 @@
   "VEEV": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "WFC": {
    "w": 0,
@@ -2702,12 +2675,12 @@
   "CNC": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "GL": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "MCO": {
    "w": 1,
@@ -2722,7 +2695,7 @@
   "VOO": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "EEM": {
    "w": 0,
@@ -2752,7 +2725,7 @@
   "SYF": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "G24.DE": {
    "w": 0,
@@ -2772,17 +2745,17 @@
   "VWCE.DE": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "EUNL.DE": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "APH": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "AVY": {
    "w": 0,
@@ -2792,12 +2765,12 @@
   "DOW": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "FFIV": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "GS": {
    "w": 1,
@@ -2812,17 +2785,17 @@
   "IVZ": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ROST": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "URI": {
    "w": 3,
    "n": 3,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ARM": {
    "w": 0,
@@ -2842,12 +2815,12 @@
   "ELT.WA": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ADI": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "DE": {
    "w": 1,
@@ -2857,22 +2830,22 @@
   "ASML": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "VOX.WA": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "IS3N.DE": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "PDD": {
    "w": 0,
    "n": 2,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "MIL.WA": {
    "w": 0,
@@ -2882,7 +2855,7 @@
   "BEI.DE": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "ACN": {
    "w": 0,
@@ -2892,263 +2865,31 @@
   "TPL": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
   },
   "UHS": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-02"
+   "d": "2026-12-03"
+  },
+  "^GDAXI": {
+   "w": 1,
+   "n": 1,
+   "d": "2026-12-03"
+  },
+  "MSFT": {
+   "w": 0,
+   "n": 1,
+   "d": "2026-12-03"
+  },
+  "VRTX": {
+   "w": 1,
+   "n": 1,
+   "d": "2026-12-03"
   }
  },
- "nextId": 601,
+ "nextId": 623,
  "events": [
-  {
-   "id": 301,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 109.22000122070312,
-   "h": "Korekta trwa (A). Strefa zakupu 92.28–93.20; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 302,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "ALLE",
-   "n": "Allegion plc",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 186.77000427246094,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 303,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "AMGN",
-   "n": "Amgen Inc.",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 457.92999267578125,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 304,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "AMZN",
-   "n": "Amazon.com, Inc.",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 257.8900146484375,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 305,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "BRK-B",
-   "n": "Berkshire Hathaway Inc. New",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 586.760009765625,
-   "h": "Trwa wzrost - nie gonię ceny. Okazja pojawi się po korekcie trójfalowej do strefy 556.01–559.61."
-  },
-  {
-   "id": 306,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 119.33999633789062,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i impuls 5 fal w górę od dołka. Dodatkowo zgodne: 0 z 4 (informacyjnie).",
-   "score": 2.0,
-   "wok": true,
-   "st": 99.69299697875977,
-   "t1": 139.4499969482422,
-   "t2": 188.75267176552816
-  },
-  {
-   "id": 307,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "CTAS",
-   "n": "Cintas Corporation",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 222.1999969482422,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 308,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "EVRG",
-   "n": "Evergy, Inc.",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 87.04000091552734,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 309,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 316.1000061035156,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 310,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "FTV",
-   "n": "Fortive Corporation",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 66.06999969482422,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 311,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "GDDY",
-   "n": "GoDaddy Inc.",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 106.70999908447266,
-   "h": "Korekta trwa (A). Strefa zakupu 88.11–91.84; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 312,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "GPC",
-   "n": "Genuine Parts Company",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 120.5999984741211,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
-   "score": 3.5,
-   "wok": true,
-   "st": 89.8721987915039,
-   "t1": 151.57000732421875,
-   "t2": 175.01886017083635
-  },
-  {
-   "id": 313,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "HCA",
-   "n": "HCA Healthcare, Inc.",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 501.19000244140625,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 314,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "ISRG",
-   "n": "Intuitive Surgical, Inc.",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 430.5299987792969,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i impuls 5 fal w górę od dołka. Dodatkowo zgodne: 3 z 4 (informacyjnie).",
-   "score": 2.5,
-   "wok": false,
-   "st": 325.28430725097655,
-   "t1": 603.8800048828125,
-   "t2": 690.6042184878893
-  },
-  {
-   "id": 315,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "MA",
-   "n": "Mastercard Incorporated",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 645.72998046875,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 316,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "MCK",
-   "n": "McKesson Corporation",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 1091.6700439453125,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 317,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "MCD",
-   "n": "McDonald's Corporation",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 275.82000732421875,
-   "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
-   "score": 0.5,
-   "wok": null
-  },
-  {
-   "id": 318,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "MPC",
-   "n": "Marathon Petroleum Corporation",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 395.6099853515625,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
-   "score": 1.5,
-   "wok": true,
-   "st": 364.0428012084961,
-   "t1": 478.3699951171875,
-   "t2": 684.0908067691632
-  },
-  {
-   "id": 319,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "MRNA",
-   "n": "Moderna, Inc.",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 206.8000030517578,
-   "h": "Korekta trwa (A). Strefa zakupu 179.53–179.53; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 320,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "PM",
-   "n": "Philip Morris International Inc",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 194.3800048828125,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 321,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "PSX",
-   "n": "Phillips 66",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 256.92999267578125,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 0 z 4 (informacyjnie).",
-   "score": 1.5,
-   "wok": false,
-   "st": 238.52069274902342,
-   "t1": 294.5,
-   "t2": 386.3492924090256
-  },
-  {
-   "id": 322,
-   "at": "2026-11-19T01:00:41.712392Z",
-   "s": "REGN",
-   "n": "Regeneron Pharmaceuticals, Inc.",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 957.760009765625,
-   "h": "Korekta trwa (A). Strefa zakupu 722.02–749.53; kupuję dopiero po A-B-C i impulsie w górę."
-  },
   {
    "id": 323,
    "at": "2026-11-19T01:00:41.712392Z",
@@ -6329,15 +6070,270 @@
    "st": 50.68800075531006,
    "t1": 69.0,
    "t2": 95.33980445515229
+  },
+  {
+   "id": 601,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 25792.130859375,
+   "h": "Cena w strefie, ale to dopiero A-B - jedno narzędzie (wsparcie) to za mało. Czekam na ruch trójfalowy.",
+   "score": 2.0,
+   "wok": null
+  },
+  {
+   "id": 602,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "ETH-USD",
+   "n": "Ethereum USD",
+   "t": "neg",
+   "why": "scenariusz zanegowany",
+   "p": 1524.760009765625,
+   "h": "Cena poniżej 1603 (0.886 całego ruchu) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
+  },
+  {
+   "id": 603,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "BRK-B",
+   "n": "Berkshire Hathaway Inc. New",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 575.9600219726562,
+   "h": "Korekta trwa (A). Strefa zakupu 556.01–559.61; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 604,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "BX",
+   "n": "Blackstone Inc.",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 122.48999786376953,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 1.5,
+   "wok": true,
+   "st": 100.71270332336425,
+   "t1": 163.88999938964844,
+   "t2": 229.8188872182563
+  },
+  {
+   "id": 605,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "CARR",
+   "n": "Carrier Global Corporation",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 54.630001068115234,
+   "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
+   "score": 0.0,
+   "wok": null
+  },
+  {
+   "id": 606,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "CHD",
+   "n": "Church & Dwight Company, Inc.",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 112.87000274658203,
+   "h": "Korekta trwa (A). Strefa zakupu 92.98–93.04; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 607,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "EXPD",
+   "n": "Expeditors International of Was",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 207.39999389648438,
+   "h": "Trwa wzrost - nie gonię ceny. Okazja pojawi się po korekcie trójfalowej do strefy 184.22–184.22."
+  },
+  {
+   "id": 608,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "ICE",
+   "n": "Intercontinental Exchange Inc.",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 179.86000061035156,
+   "h": "Trwa wzrost - nie gonię ceny. Okazja pojawi się po korekcie trójfalowej do strefy 167.71–169.20."
+  },
+  {
+   "id": 609,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 215.52999877929688,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 2.5,
+   "wok": true,
+   "st": 189.3375,
+   "t1": 294.2099914550781,
+   "t2": 549.6479493026487
+  },
+  {
+   "id": 610,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "LLY",
+   "n": "Eli Lilly and Company",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 1410.550048828125,
+   "h": "Korekta trwa (A). Strefa zakupu 1113–1113; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 611,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "MCD",
+   "n": "McDonald's Corporation",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 278.6000061035156,
+   "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
+   "score": 0.5,
+   "wok": null
+  },
+  {
+   "id": 612,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 43.66999816894531,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 1.0,
+   "wok": false,
+   "st": 40.639499244689944,
+   "t1": 49.64500045776367,
+   "t2": 63.241922589792146
+  },
+  {
+   "id": 613,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "PG",
+   "n": "Procter & Gamble Company (The)",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 174.32000732421875,
+   "h": "Trwa wzrost - nie gonię ceny. Okazja pojawi się po korekcie trójfalowej do strefy 160.54–162.13."
+  },
+  {
+   "id": 614,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "TEL",
+   "n": "TE Connectivity plc",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 212.97999572753906,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 1.0,
+   "wok": true,
+   "st": 188.36730422973633,
+   "t1": 252.55999755859375,
+   "t2": 339.6380767940957
+  },
+  {
+   "id": 615,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 539.8699951171875,
+   "h": "Cena w strefie, ale to dopiero A-B - jedno narzędzie (wsparcie) to za mało. Czekam na ruch trójfalowy.",
+   "score": 2.0,
+   "wok": null
+  },
+  {
+   "id": 616,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 88.29000091552734,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 3 narzędzi i młotek przy dołku C. Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 2.5,
+   "wok": true,
+   "st": 75.9825,
+   "t1": 101.5999984741211,
+   "t2": 126.97461216913275
+  },
+  {
+   "id": 617,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 19.760000228881836,
+   "h": "Korekta trwa (A). Strefa zakupu 15.88–15.88; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 618,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "DB1.DE",
+   "n": "DEUTSCHE BOERSE AG            N",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 312.20001220703125,
+   "h": "Korekta trwa (A). Strefa zakupu 268.47–272.10; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 619,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "G24.DE",
+   "n": "Scout24 SE                    N",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 85.0,
+   "h": "Korekta trwa (A). Strefa zakupu 80.32–80.32; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 620,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "GPP.WA",
+   "n": "GPP C.XWAR PLN",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 55.599998474121094,
+   "h": "Korekta A-B-C i potwierdzenie są, ale cena już blisko oporu - stosunek zysku do ryzyka za słaby. Czekam na lepsze miejsce.",
+   "score": 1.5,
+   "wok": null
+  },
+  {
+   "id": 621,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 22.530000686645508,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 622,
+   "at": "2026-12-03T11:51:27.575593Z",
+   "s": "OPL.WA",
+   "n": "OPL C.XWAR PLN",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 17.139999389648438,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
   }
  ],
  "sig": {
   "^NDX": "czekaj",
   "^DJI": "czekaj",
-  "^GDAXI": "uwaga",
+  "^GDAXI": "obserwuj",
   "^GSPC": "obserwuj",
   "BTC-USD": "nie",
-  "ETH-USD": "obserwuj",
+  "ETH-USD": "nie",
   "SOL-USD": "nie",
   "SI=F": "nie",
   "CL=F": "obserwuj",
@@ -6347,9 +6343,9 @@
   "AAPL": "uwaga",
   "GC=F": "obserwuj",
   "ACGL": "czekaj",
-  "ABT": "kup",
+  "ABT": "czekaj",
   "ADBE": "nie",
-  "ACN": "obserwuj",
+  "ACN": "czekaj",
   "ADI": "obserwuj",
   "ADM": "uwaga",
   "ADP": "czekaj",
@@ -6383,7 +6379,7 @@
   "APO": "kup",
   "APP": "kup",
   "APTV": "nie",
-  "APD": "obserwuj",
+  "APD": "czekaj",
   "ARES": "kup",
   "AXON": "nie",
   "AWK": "czekaj",
@@ -6410,13 +6406,13 @@
   "BMY": "czekaj",
   "BR": "nie",
   "BNY": "czekaj",
-  "BRK-B": "uwaga",
+  "BRK-B": "czekaj",
   "BSX": "nie",
   "BRO": "czekaj",
   "BXP": "kup",
-  "BX": "obserwuj",
+  "BX": "kup",
   "C": "czekaj",
-  "CARR": "nie",
+  "CARR": "obserwuj",
   "CAH": "czekaj",
   "CASY": "czekaj",
   "CBRE": "nie",
@@ -6426,9 +6422,9 @@
   "CCL": "nie",
   "CDW": "czekaj",
   "CDNS": "obserwuj",
-  "CF": "kup",
+  "CF": "obserwuj",
   "CEG": "nie",
-  "CHD": "uwaga",
+  "CHD": "czekaj",
   "CFG": "czekaj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
@@ -6515,7 +6511,7 @@
   "EXE": "nie",
   "EXC": "nie",
   "EXPE": "czekaj",
-  "EXPD": "uwaga",
+  "EXPD": "czekaj",
   "EXR": "czekaj",
   "FANG": "czekaj",
   "F": "obserwuj",
@@ -6552,7 +6548,7 @@
   "GNRC": "czekaj",
   "GOOG": "nie",
   "GOOGL": "czekaj",
-  "GPC": "czekaj",
+  "GPC": "obserwuj",
   "GPN": "czekaj",
   "GRMN": "czekaj",
   "GS": "czekaj",
@@ -6568,19 +6564,19 @@
   "HOOD": "obserwuj",
   "HPE": "czekaj",
   "HON": "nie",
-  "HPQ": "kup",
+  "HPQ": "obserwuj",
   "HRL": "nie",
   "HSIC": "czekaj",
   "HST": "czekaj",
-  "HSY": "obserwuj",
+  "HSY": "czekaj",
   "HUBB": "obserwuj",
   "HUM": "czekaj",
   "HWM": "obserwuj",
   "IBKR": "czekaj",
-  "ICE": "uwaga",
+  "ICE": "czekaj",
   "IBM": "nie",
   "IDXX": "nie",
-  "ILMN": "obserwuj",
+  "ILMN": "kup",
   "INCY": "czekaj",
   "IFF": "czekaj",
   "IEX": "czekaj",
@@ -6601,7 +6597,7 @@
   "JKHY": "obserwuj",
   "JCI": "czekaj",
   "JNJ": "uwaga",
-  "KDP": "obserwuj",
+  "KDP": "czekaj",
   "JPM": "czekaj",
   "KEY": "czekaj",
   "KEYS": "nie",
@@ -6621,7 +6617,7 @@
   "LII": "nie",
   "LIN": "czekaj",
   "LITE": "obserwuj",
-  "LLY": "uwaga",
+  "LLY": "czekaj",
   "LNT": "czekaj",
   "LMT": "czekaj",
   "LOW": "nie",
@@ -6636,7 +6632,7 @@
   "MAR": "czekaj",
   "MAS": "czekaj",
   "MCHP": "czekaj",
-  "MCD": "nie",
+  "MCD": "obserwuj",
   "MDLZ": "czekaj",
   "MCO": "czekaj",
   "MCK": "czekaj",
@@ -6646,7 +6642,7 @@
   "MGM": "obserwuj",
   "MKC": "nie",
   "MLM": "nie",
-  "MNST": "obserwuj",
+  "MNST": "kup",
   "MMM": "czekaj",
   "MOS": "nie",
   "MPC": "obserwuj",
@@ -6657,7 +6653,7 @@
   "MRK": "czekaj",
   "MRSH": "obserwuj",
   "MSCI": "czekaj",
-  "MSFT": "czekaj",
+  "MSFT": "obserwuj",
   "MS": "czekaj",
   "MSI": "czekaj",
   "MTD": "czekaj",
@@ -6702,7 +6698,7 @@
   "PFE": "czekaj",
   "PEP": "nie",
   "PFG": "czekaj",
-  "PG": "uwaga",
+  "PG": "czekaj",
   "PGR": "nie",
   "PKG": "czekaj",
   "PH": "czekaj",
@@ -6726,12 +6722,12 @@
   "QCOM": "obserwuj",
   "RDDT": "nie",
   "RCL": "obserwuj",
-  "REG": "obserwuj",
+  "REG": "czekaj",
   "REGN": "czekaj",
   "RF": "czekaj",
   "RL": "czekaj",
   "RJF": "czekaj",
-  "RMD": "kup",
+  "RMD": "obserwuj",
   "ROK": "nie",
   "ROL": "nie",
   "ROP": "nie",
@@ -6741,7 +6737,7 @@
   "RVTY": "obserwuj",
   "SBUX": "czekaj",
   "SBAC": "nie",
-  "SCHW": "czekaj",
+  "SCHW": "obserwuj",
   "SHW": "czekaj",
   "SJM": "czekaj",
   "SKYD": "nie",
@@ -6770,7 +6766,7 @@
   "T": "obserwuj",
   "TDY": "czekaj",
   "TECH": "czekaj",
-  "TEL": "obserwuj",
+  "TEL": "kup",
   "TER": "czekaj",
   "TFC": "czekaj",
   "TGT": "czekaj",
@@ -6812,11 +6808,11 @@
   "VRSK": "nie",
   "VLO": "czekaj",
   "VRSN": "czekaj",
-  "VRTX": "uwaga",
+  "VRTX": "obserwuj",
   "VST": "czekaj",
-  "VTR": "obserwuj",
+  "VTR": "kup",
   "VRT": "nie",
-  "VTRS": "uwaga",
+  "VTRS": "czekaj",
   "VZ": "czekaj",
   "WAT": "czekaj",
   "WAB": "czekaj",
@@ -6825,7 +6821,7 @@
   "WEC": "uwaga",
   "WELL": "czekaj",
   "WM": "czekaj",
-  "WFC": "obserwuj",
+  "WFC": "czekaj",
   "WMB": "obserwuj",
   "WMT": "obserwuj",
   "WRB": "czekaj",
@@ -6850,7 +6846,7 @@
   "ZS": "czekaj",
   "AZN": "nie",
   "CCEP": "czekaj",
-  "MDB": "czekaj",
+  "MDB": "obserwuj",
   "TTD": "nie",
   "GFS": "obserwuj",
   "SHOP": "czekaj",
@@ -6864,7 +6860,7 @@
   "BNR.DE": "obserwuj",
   "CBK.DE": "uwaga",
   "CON.DE": "czekaj",
-  "DB1.DE": "uwaga",
+  "DB1.DE": "czekaj",
   "DBK.DE": "czekaj",
   "DHL.DE": "czekaj",
   "DTG.DE": "czekaj",
@@ -6874,14 +6870,14 @@
   "G1A.DE": "czekaj",
   "FRE.DE": "uwaga",
   "FME.DE": "nie",
-  "G24.DE": "uwaga",
+  "G24.DE": "czekaj",
   "HEN3.DE": "czekaj",
   "HNR1.DE": "czekaj",
   "HEI.DE": "nie",
   "IFX.DE": "obserwuj",
   "MBG.DE": "nie",
   "MRK.DE": "czekaj",
-  "MTX.DE": "obserwuj",
+  "MTX.DE": "czekaj",
   "MUV2.DE": "nie",
   "QIA.DE": "czekaj",
   "PAH3.DE": "nie",
@@ -6893,7 +6889,7 @@
   "SY1.DE": "czekaj",
   "VNA.DE": "nie",
   "VOW3.DE": "nie",
-  "ZAL.DE": "kup",
+  "ZAL.DE": "obserwuj",
   "11B.WA": "nie",
   "ABE.WA": "uwaga",
   "ACT.WA": "czekaj",
@@ -6907,7 +6903,7 @@
   "ARH.WA": "czekaj",
   "APT.WA": "uwaga",
   "ASB.WA": "czekaj",
-  "ASE.WA": "obserwuj",
+  "ASE.WA": "czekaj",
   "ATC.WA": "nie",
   "ATT.WA": "nie",
   "BDX.WA": "czekaj",
@@ -6937,7 +6933,7 @@
   "ERB.WA": "nie",
   "EUR.WA": "nie",
   "FTE.WA": "nie",
-  "GPP.WA": "nie",
+  "GPP.WA": "obserwuj",
   "GPW.WA": "czekaj",
   "GRX.WA": "obserwuj",
   "HUG.WA": "czekaj",
@@ -6956,14 +6952,14 @@
   "MBR.WA": "czekaj",
   "MCI.WA": "czekaj",
   "MDG.WA": "nie",
-  "MIL.WA": "obserwuj",
+  "MIL.WA": "uwaga",
   "MLS.WA": "nie",
   "MNC.WA": "nie",
   "MRB.WA": "czekaj",
   "MRC.WA": "nie",
-  "NEU.WA": "obserwuj",
+  "NEU.WA": "czekaj",
   "OND.WA": "nie",
-  "OPL.WA": "czekaj",
+  "OPL.WA": "uwaga",
   "PBX.WA": "nie",
   "OPN.WA": "czekaj",
   "PCO.WA": "czekaj",
@@ -7020,697 +7016,697 @@
   "FDXF": "nie"
  },
  "seen": {
-  "^NDX": "2026-12-02",
-  "^DJI": "2026-12-02",
-  "^GDAXI": "2026-12-02",
-  "^GSPC": "2026-12-02",
-  "BTC-USD": "2026-12-02",
-  "ETH-USD": "2026-12-02",
-  "SOL-USD": "2026-12-02",
-  "SI=F": "2026-12-02",
-  "CL=F": "2026-12-02",
-  "ABNB": "2026-12-02",
-  "A": "2026-12-02",
-  "ABBV": "2026-12-02",
-  "AAPL": "2026-12-02",
-  "GC=F": "2026-12-02",
-  "ACGL": "2026-12-02",
-  "ABT": "2026-12-02",
-  "ADBE": "2026-12-02",
-  "ACN": "2026-12-02",
-  "ADI": "2026-12-02",
-  "ADM": "2026-12-02",
-  "ADP": "2026-12-02",
-  "ADSK": "2026-12-02",
-  "AEE": "2026-12-02",
+  "^NDX": "2026-12-03",
+  "^DJI": "2026-12-03",
+  "^GDAXI": "2026-12-03",
+  "^GSPC": "2026-12-03",
+  "BTC-USD": "2026-12-03",
+  "ETH-USD": "2026-12-03",
+  "SOL-USD": "2026-12-03",
+  "SI=F": "2026-12-03",
+  "CL=F": "2026-12-03",
+  "ABNB": "2026-12-03",
+  "A": "2026-12-03",
+  "ABBV": "2026-12-03",
+  "AAPL": "2026-12-03",
+  "GC=F": "2026-12-03",
+  "ACGL": "2026-12-03",
+  "ABT": "2026-12-03",
+  "ADBE": "2026-12-03",
+  "ACN": "2026-12-03",
+  "ADI": "2026-12-03",
+  "ADM": "2026-12-03",
+  "ADP": "2026-12-03",
+  "ADSK": "2026-12-03",
+  "AEE": "2026-12-03",
   "AES": "2026-12-02",
-  "AEP": "2026-12-02",
-  "AFL": "2026-12-02",
-  "AIG": "2026-12-02",
-  "XRP-USD": "2026-12-02",
-  "AKAM": "2026-12-02",
-  "AIZ": "2026-12-02",
-  "AJG": "2026-12-02",
-  "ALGN": "2026-12-02",
-  "ALB": "2026-12-02",
-  "ALL": "2026-12-02",
-  "ALLE": "2026-12-02",
-  "AMAT": "2026-12-02",
-  "AMD": "2026-12-02",
-  "AMCR": "2026-12-02",
-  "AMGN": "2026-12-02",
-  "AME": "2026-12-02",
-  "AMP": "2026-12-02",
-  "AMZN": "2026-12-02",
-  "AMT": "2026-12-02",
-  "ANET": "2026-12-02",
-  "AON": "2026-12-02",
-  "AOS": "2026-12-02",
-  "APH": "2026-12-02",
-  "APA": "2026-12-02",
-  "APO": "2026-12-02",
-  "APP": "2026-12-02",
-  "APTV": "2026-12-02",
-  "APD": "2026-12-02",
-  "ARES": "2026-12-02",
-  "AXON": "2026-12-02",
-  "AWK": "2026-12-02",
-  "AVGO": "2026-12-02",
-  "ATO": "2026-12-02",
-  "AVY": "2026-12-02",
-  "AXP": "2026-12-02",
-  "ARE": "2026-12-02",
-  "AZO": "2026-12-02",
-  "BAC": "2026-12-02",
-  "BA": "2026-12-02",
-  "BALL": "2026-12-02",
-  "BAX": "2026-12-02",
-  "BBY": "2026-12-02",
-  "BDX": "2026-12-02",
-  "BE": "2026-12-02",
-  "BEN": "2026-12-02",
-  "BIIB": "2026-12-02",
-  "BF-B": "2026-12-02",
-  "BG": "2026-12-02",
-  "BKR": "2026-12-02",
-  "BKNG": "2026-12-02",
-  "BLK": "2026-12-02",
-  "BMY": "2026-12-02",
-  "BR": "2026-12-02",
-  "BNY": "2026-12-02",
-  "BRK-B": "2026-12-02",
-  "BSX": "2026-12-02",
-  "BRO": "2026-12-02",
-  "BXP": "2026-12-02",
-  "BX": "2026-12-02",
-  "C": "2026-12-02",
-  "CARR": "2026-12-02",
-  "CAH": "2026-12-02",
-  "CASY": "2026-12-02",
-  "CBRE": "2026-12-02",
-  "CB": "2026-12-02",
-  "CAT": "2026-12-02",
-  "CCI": "2026-12-02",
-  "CCL": "2026-12-02",
-  "CDW": "2026-12-02",
-  "CDNS": "2026-12-02",
-  "CF": "2026-12-02",
-  "CEG": "2026-12-02",
-  "CHD": "2026-12-02",
-  "CFG": "2026-12-02",
-  "CHRW": "2026-12-02",
-  "CHTR": "2026-12-02",
-  "CIEN": "2026-12-02",
-  "CI": "2026-12-02",
-  "CINF": "2026-12-02",
-  "CL": "2026-12-02",
-  "CLX": "2026-12-02",
-  "CMCSA": "2026-12-02",
-  "CME": "2026-12-02",
-  "CMG": "2026-12-02",
-  "CMI": "2026-12-02",
-  "CNC": "2026-12-02",
-  "CMS": "2026-12-02",
-  "COIN": "2026-12-02",
-  "COHR": "2026-12-02",
-  "COF": "2026-12-02",
-  "COO": "2026-12-02",
-  "COP": "2026-12-02",
-  "COR": "2026-12-02",
-  "COST": "2026-12-02",
-  "CPAY": "2026-12-02",
-  "CPRT": "2026-12-02",
-  "CPT": "2026-12-02",
-  "CRH": "2026-12-02",
-  "CNP": "2026-12-02",
-  "CRL": "2026-12-02",
-  "CRM": "2026-12-02",
-  "CRWD": "2026-12-02",
-  "CSGP": "2026-12-02",
-  "CSCO": "2026-12-02",
-  "CSX": "2026-12-02",
-  "CTAS": "2026-12-02",
-  "CTSH": "2026-12-02",
-  "CVNA": "2026-12-02",
-  "CVS": "2026-12-02",
-  "CVX": "2026-12-02",
-  "D": "2026-12-02",
-  "DAL": "2026-12-02",
-  "DASH": "2026-12-02",
-  "DDOG": "2026-12-02",
-  "DD": "2026-12-02",
-  "DE": "2026-12-02",
-  "DECK": "2026-12-02",
-  "DELL": "2026-12-02",
-  "DG": "2026-12-02",
-  "DGX": "2026-12-02",
-  "DHI": "2026-12-02",
-  "DHR": "2026-12-02",
-  "DLR": "2026-12-02",
-  "DIS": "2026-12-02",
-  "DLTR": "2026-12-02",
-  "DOC": "2026-12-02",
-  "DOW": "2026-12-02",
-  "DOV": "2026-12-02",
-  "DPZ": "2026-12-02",
-  "DRI": "2026-12-02",
-  "DVA": "2026-12-02",
-  "DUK": "2026-12-02",
-  "DTE": "2026-12-02",
-  "DXCM": "2026-12-02",
-  "EBAY": "2026-12-02",
-  "DVN": "2026-12-02",
-  "ECHO": "2026-12-02",
-  "ECL": "2026-12-02",
-  "ED": "2026-12-02",
-  "ELV": "2026-12-02",
-  "EFX": "2026-12-02",
-  "EL": "2026-12-02",
-  "EIX": "2026-12-02",
-  "EG": "2026-12-02",
-  "EME": "2026-12-02",
-  "EMR": "2026-12-02",
-  "EQIX": "2026-12-02",
-  "EOG": "2026-12-02",
-  "ERIE": "2026-12-02",
-  "EQT": "2026-12-02",
-  "ES": "2026-12-02",
-  "ESS": "2026-12-02",
-  "ETN": "2026-12-02",
-  "ETR": "2026-12-02",
-  "EW": "2026-12-02",
-  "EVRG": "2026-12-02",
-  "EXE": "2026-12-02",
-  "EXC": "2026-12-02",
-  "EXPE": "2026-12-02",
-  "EXPD": "2026-12-02",
-  "EXR": "2026-12-02",
-  "FANG": "2026-12-02",
-  "F": "2026-12-02",
-  "FAST": "2026-12-02",
-  "FCX": "2026-12-02",
-  "FDS": "2026-12-02",
-  "FDX": "2026-12-02",
-  "FE": "2026-12-02",
-  "FFIV": "2026-12-02",
-  "FERG": "2026-12-02",
-  "FISV": "2026-12-02",
-  "FIS": "2026-12-02",
-  "FICO": "2026-12-02",
-  "FIX": "2026-12-02",
-  "FITB": "2026-12-02",
-  "FLEX": "2026-12-02",
-  "FOX": "2026-12-02",
-  "FOXA": "2026-12-02",
-  "FSLR": "2026-12-02",
-  "FTNT": "2026-12-02",
-  "FRT": "2026-12-02",
-  "FTV": "2026-12-02",
-  "GDDY": "2026-12-02",
-  "GD": "2026-12-02",
-  "GEHC": "2026-12-02",
-  "GEV": "2026-12-02",
-  "GEN": "2026-12-02",
-  "GE": "2026-12-02",
-  "GILD": "2026-12-02",
-  "GIS": "2026-12-02",
-  "GL": "2026-12-02",
-  "GLW": "2026-12-02",
-  "GM": "2026-12-02",
-  "GNRC": "2026-12-02",
-  "GOOG": "2026-12-02",
-  "GOOGL": "2026-12-02",
-  "GPC": "2026-12-02",
-  "GPN": "2026-12-02",
-  "GRMN": "2026-12-02",
-  "GS": "2026-12-02",
-  "GWW": "2026-12-02",
-  "HAS": "2026-12-02",
-  "HBAN": "2026-12-02",
-  "HAL": "2026-12-02",
-  "HCA": "2026-12-02",
-  "HD": "2026-12-02",
-  "HIG": "2026-12-02",
-  "HII": "2026-12-02",
-  "HLT": "2026-12-02",
-  "HOOD": "2026-12-02",
-  "HPE": "2026-12-02",
-  "HON": "2026-12-02",
-  "HPQ": "2026-12-02",
-  "HRL": "2026-12-02",
-  "HSIC": "2026-12-02",
-  "HST": "2026-12-02",
-  "HSY": "2026-12-02",
-  "HUBB": "2026-12-02",
-  "HUM": "2026-12-02",
-  "HWM": "2026-12-02",
-  "IBKR": "2026-12-02",
-  "ICE": "2026-12-02",
-  "IBM": "2026-12-02",
-  "IDXX": "2026-12-02",
-  "ILMN": "2026-12-02",
-  "INCY": "2026-12-02",
-  "IFF": "2026-12-02",
-  "IEX": "2026-12-02",
-  "INTC": "2026-12-02",
-  "INVH": "2026-12-02",
-  "INTU": "2026-12-02",
-  "IP": "2026-12-02",
-  "IQV": "2026-12-02",
-  "IR": "2026-12-02",
-  "ISRG": "2026-12-02",
-  "IRM": "2026-12-02",
-  "IT": "2026-12-02",
-  "IVZ": "2026-12-02",
-  "ITW": "2026-12-02",
-  "J": "2026-12-02",
-  "JBHT": "2026-12-02",
-  "JBL": "2026-12-02",
-  "JKHY": "2026-12-02",
-  "JCI": "2026-12-02",
-  "JNJ": "2026-12-02",
-  "KDP": "2026-12-02",
-  "JPM": "2026-12-02",
-  "KEY": "2026-12-02",
-  "KEYS": "2026-12-02",
-  "KHC": "2026-12-02",
-  "KKR": "2026-12-02",
-  "KIM": "2026-12-02",
-  "KLAC": "2026-12-02",
-  "KMB": "2026-12-02",
-  "KMI": "2026-12-02",
-  "KO": "2026-12-02",
-  "KR": "2026-12-02",
-  "L": "2026-12-02",
-  "LDOS": "2026-12-02",
-  "LEN": "2026-12-02",
-  "LH": "2026-12-02",
-  "LHX": "2026-12-02",
-  "LII": "2026-12-02",
-  "LIN": "2026-12-02",
-  "LITE": "2026-12-02",
-  "LLY": "2026-12-02",
-  "LNT": "2026-12-02",
-  "LMT": "2026-12-02",
-  "LOW": "2026-12-02",
-  "LRCX": "2026-12-02",
-  "LULU": "2026-12-02",
-  "LYV": "2026-12-02",
-  "LYB": "2026-12-02",
-  "LVS": "2026-12-02",
-  "LUV": "2026-12-02",
-  "MA": "2026-12-02",
-  "MAA": "2026-12-02",
-  "MAR": "2026-12-02",
-  "MAS": "2026-12-02",
-  "MCHP": "2026-12-02",
-  "MCD": "2026-12-02",
-  "MDLZ": "2026-12-02",
-  "MCO": "2026-12-02",
-  "MCK": "2026-12-02",
-  "MDT": "2026-12-02",
-  "MET": "2026-12-02",
-  "META": "2026-12-02",
-  "MGM": "2026-12-02",
-  "MKC": "2026-12-02",
-  "MLM": "2026-12-02",
-  "MNST": "2026-12-02",
-  "MMM": "2026-12-02",
-  "MOS": "2026-12-02",
-  "MPC": "2026-12-02",
-  "MO": "2026-12-02",
-  "MPWR": "2026-12-02",
-  "MRNA": "2026-12-02",
-  "MRVL": "2026-12-02",
-  "MRK": "2026-12-02",
-  "MRSH": "2026-12-02",
-  "MSCI": "2026-12-02",
-  "MSFT": "2026-12-02",
-  "MS": "2026-12-02",
-  "MSI": "2026-12-02",
-  "MTD": "2026-12-02",
-  "NCLH": "2026-12-02",
-  "MTB": "2026-12-02",
-  "MU": "2026-12-02",
-  "NDAQ": "2026-12-02",
-  "NDSN": "2026-12-02",
-  "NEE": "2026-12-02",
-  "NFLX": "2026-12-02",
-  "NEM": "2026-12-02",
-  "NI": "2026-12-02",
-  "NKE": "2026-12-02",
-  "NOC": "2026-12-02",
-  "NOW": "2026-12-02",
-  "NRG": "2026-12-02",
-  "NSC": "2026-12-02",
-  "NTAP": "2026-12-02",
-  "NUE": "2026-12-02",
-  "NTRS": "2026-12-02",
-  "NVDA": "2026-12-02",
-  "NVR": "2026-12-02",
-  "NWS": "2026-12-02",
-  "NXPI": "2026-12-02",
-  "NWSA": "2026-12-02",
-  "O": "2026-12-02",
-  "OKTA": "2026-12-02",
-  "OKE": "2026-12-02",
-  "ODFL": "2026-12-02",
-  "OMC": "2026-12-02",
-  "ON": "2026-12-02",
-  "ORCL": "2026-12-02",
-  "ORLY": "2026-12-02",
-  "PANW": "2026-12-02",
-  "OTIS": "2026-12-02",
-  "P": "2026-12-02",
-  "PAYX": "2026-12-02",
-  "PCAR": "2026-12-02",
-  "PCG": "2026-12-02",
-  "PEG": "2026-12-02",
-  "OXY": "2026-12-02",
-  "PFE": "2026-12-02",
-  "PEP": "2026-12-02",
-  "PFG": "2026-12-02",
-  "PG": "2026-12-02",
-  "PGR": "2026-12-02",
-  "PKG": "2026-12-02",
-  "PH": "2026-12-02",
-  "PHM": "2026-12-02",
-  "PLTR": "2026-12-02",
-  "PLD": "2026-12-02",
-  "PM": "2026-12-02",
-  "PNC": "2026-12-02",
-  "PNR": "2026-12-02",
-  "PODD": "2026-12-02",
-  "PPG": "2026-12-02",
-  "PNW": "2026-12-02",
-  "PRU": "2026-12-02",
-  "PPL": "2026-12-02",
-  "PSA": "2026-12-02",
-  "PSX": "2026-12-02",
-  "PTC": "2026-12-02",
-  "PWR": "2026-12-02",
-  "PYPL": "2026-12-02",
-  "Q": "2026-12-02",
-  "QCOM": "2026-12-02",
-  "RDDT": "2026-12-02",
-  "RCL": "2026-12-02",
-  "REG": "2026-12-02",
-  "REGN": "2026-12-02",
-  "RF": "2026-12-02",
-  "RL": "2026-12-02",
-  "RJF": "2026-12-02",
-  "RMD": "2026-12-02",
-  "ROK": "2026-12-02",
-  "ROL": "2026-12-02",
-  "ROP": "2026-12-02",
-  "ROST": "2026-12-02",
-  "RSG": "2026-12-02",
-  "RTX": "2026-12-02",
-  "RVTY": "2026-12-02",
-  "SBUX": "2026-12-02",
-  "SBAC": "2026-12-02",
-  "SCHW": "2026-12-02",
-  "SHW": "2026-12-02",
-  "SJM": "2026-12-02",
-  "SKYD": "2026-12-02",
-  "SMCI": "2026-12-02",
-  "SLB": "2026-12-02",
-  "SNDK": "2026-12-02",
-  "SNA": "2026-12-02",
-  "SNPS": "2026-12-02",
-  "SO": "2026-12-02",
-  "SOLV": "2026-12-02",
-  "SPG": "2026-12-02",
-  "SRE": "2026-12-02",
-  "SPGI": "2026-12-02",
-  "STE": "2026-12-02",
-  "STLD": "2026-12-02",
-  "STT": "2026-12-02",
-  "STZ": "2026-12-02",
-  "STX": "2026-12-02",
-  "SW": "2026-12-02",
-  "SWKS": "2026-12-02",
-  "SWK": "2026-12-02",
-  "SYF": "2026-12-02",
-  "SYK": "2026-12-02",
-  "SYY": "2026-12-02",
-  "TDG": "2026-12-02",
-  "T": "2026-12-02",
-  "TDY": "2026-12-02",
-  "TECH": "2026-12-02",
-  "TEL": "2026-12-02",
-  "TER": "2026-12-02",
-  "TFC": "2026-12-02",
-  "TGT": "2026-12-02",
-  "TJX": "2026-12-02",
-  "TMO": "2026-12-02",
-  "TMUS": "2026-12-02",
-  "TPL": "2026-12-02",
-  "TKO": "2026-12-02",
-  "TPR": "2026-12-02",
-  "TRGP": "2026-12-02",
-  "TRMB": "2026-12-02",
-  "TRV": "2026-12-02",
-  "TROW": "2026-12-02",
-  "TSCO": "2026-12-02",
-  "TSLA": "2026-12-02",
-  "TSN": "2026-12-02",
-  "TTWO": "2026-12-02",
-  "TT": "2026-12-02",
-  "TWLO": "2026-12-02",
-  "TYL": "2026-12-02",
-  "UAL": "2026-12-02",
-  "TXN": "2026-12-02",
-  "TXT": "2026-12-02",
-  "UBER": "2026-12-02",
-  "UDR": "2026-12-02",
-  "UHS": "2026-12-02",
-  "ULTA": "2026-12-02",
-  "UNH": "2026-12-02",
-  "UPS": "2026-12-02",
-  "URI": "2026-12-02",
-  "UNP": "2026-12-02",
-  "USB": "2026-12-02",
-  "V": "2026-12-02",
-  "VEEV": "2026-12-02",
-  "VICI": "2026-12-02",
-  "VLTO": "2026-12-02",
-  "VMC": "2026-12-02",
-  "VMRK": "2026-12-02",
-  "VRSK": "2026-12-02",
-  "VLO": "2026-12-02",
-  "VRSN": "2026-12-02",
-  "VRTX": "2026-12-02",
-  "VST": "2026-12-02",
-  "VTR": "2026-12-02",
-  "VRT": "2026-12-02",
-  "VTRS": "2026-12-02",
-  "VZ": "2026-12-02",
-  "WAT": "2026-12-02",
-  "WAB": "2026-12-02",
-  "WDAY": "2026-12-02",
-  "WDC": "2026-12-02",
-  "WEC": "2026-12-02",
-  "WELL": "2026-12-02",
-  "WM": "2026-12-02",
-  "WFC": "2026-12-02",
-  "WMB": "2026-12-02",
-  "WMT": "2026-12-02",
-  "WRB": "2026-12-02",
-  "WSM": "2026-12-02",
-  "WST": "2026-12-02",
-  "WTW": "2026-12-02",
-  "WYNN": "2026-12-02",
-  "WY": "2026-12-02",
-  "XEL": "2026-12-02",
-  "XOM": "2026-12-02",
-  "XYL": "2026-12-02",
-  "XYZ": "2026-12-02",
-  "YUM": "2026-12-02",
-  "ZBH": "2026-12-02",
-  "ZBRA": "2026-12-02",
-  "ZTS": "2026-12-02",
-  "ARM": "2026-12-02",
-  "ASML": "2026-12-02",
-  "PDD": "2026-12-02",
-  "MELI": "2026-12-02",
-  "TEAM": "2026-12-02",
-  "ZS": "2026-12-02",
-  "AZN": "2026-12-02",
-  "CCEP": "2026-12-02",
-  "MDB": "2026-12-02",
-  "TTD": "2026-12-02",
-  "GFS": "2026-12-02",
-  "SHOP": "2026-12-02",
-  "MSTR": "2026-12-02",
-  "ADS.DE": "2026-12-02",
-  "ALV.DE": "2026-12-02",
-  "BAS.DE": "2026-12-02",
-  "BAYN.DE": "2026-12-02",
-  "BEI.DE": "2026-12-02",
-  "BMW.DE": "2026-12-02",
-  "BNR.DE": "2026-12-02",
-  "CBK.DE": "2026-12-02",
-  "CON.DE": "2026-12-02",
-  "DB1.DE": "2026-12-02",
-  "DBK.DE": "2026-12-02",
-  "DHL.DE": "2026-12-02",
-  "DTG.DE": "2026-12-02",
-  "DTE.DE": "2026-12-02",
-  "ENR.DE": "2026-12-02",
-  "EOAN.DE": "2026-12-02",
-  "G1A.DE": "2026-12-02",
-  "FRE.DE": "2026-12-02",
-  "FME.DE": "2026-12-02",
-  "G24.DE": "2026-12-02",
-  "HEN3.DE": "2026-12-02",
-  "HNR1.DE": "2026-12-02",
-  "HEI.DE": "2026-12-02",
-  "IFX.DE": "2026-12-02",
-  "MBG.DE": "2026-12-02",
-  "MRK.DE": "2026-12-02",
-  "MTX.DE": "2026-12-02",
-  "MUV2.DE": "2026-12-02",
-  "QIA.DE": "2026-12-02",
-  "PAH3.DE": "2026-12-02",
-  "RHM.DE": "2026-12-02",
-  "RWE.DE": "2026-12-02",
-  "SHL.DE": "2026-12-02",
-  "SIE.DE": "2026-12-02",
-  "SAP.DE": "2026-12-02",
-  "SY1.DE": "2026-12-02",
-  "VNA.DE": "2026-12-02",
-  "VOW3.DE": "2026-12-02",
-  "ZAL.DE": "2026-12-02",
-  "11B.WA": "2026-12-02",
-  "ABE.WA": "2026-12-02",
-  "ACT.WA": "2026-12-02",
-  "ACP.WA": "2026-12-02",
-  "ALE.WA": "2026-12-02",
-  "ALR.WA": "2026-12-02",
-  "AGO.WA": "2026-12-02",
-  "AMB.WA": "2026-12-02",
-  "AMC.WA": "2026-12-02",
-  "APR.WA": "2026-12-02",
-  "ARH.WA": "2026-12-02",
-  "APT.WA": "2026-12-02",
-  "ASB.WA": "2026-12-02",
-  "ASE.WA": "2026-12-02",
-  "ATC.WA": "2026-12-02",
-  "ATT.WA": "2026-12-02",
-  "BDX.WA": "2026-12-02",
-  "BFT.WA": "2026-12-02",
-  "BIO.WA": "2026-12-02",
-  "BHW.WA": "2026-12-02",
-  "BNP.WA": "2026-12-02",
-  "BOS.WA": "2026-12-02",
-  "BRS.WA": "2026-12-02",
-  "CAR.WA": "2026-12-02",
-  "CDR.WA": "2026-12-02",
-  "CLN.WA": "2026-12-02",
-  "CIG.WA": "2026-12-02",
-  "COG.WA": "2026-12-02",
-  "CPS.WA": "2026-12-02",
-  "CRI.WA": "2026-12-02",
-  "DAT.WA": "2026-12-02",
-  "DNP.WA": "2026-12-02",
-  "DCR.WA": "2026-12-02",
-  "DOM.WA": "2026-12-02",
-  "DVL.WA": "2026-12-02",
-  "EAT.WA": "2026-12-02",
-  "ECH.WA": "2026-12-02",
-  "ELT.WA": "2026-12-02",
-  "ENA.WA": "2026-12-02",
-  "ENT.WA": "2026-12-02",
-  "ERB.WA": "2026-12-02",
-  "EUR.WA": "2026-12-02",
-  "FTE.WA": "2026-12-02",
-  "GPP.WA": "2026-12-02",
-  "GPW.WA": "2026-12-02",
-  "GRX.WA": "2026-12-02",
-  "HUG.WA": "2026-12-02",
-  "IMC.WA": "2026-12-02",
-  "ING.WA": "2026-12-02",
-  "KER.WA": "2026-12-02",
-  "JSW.WA": "2026-12-02",
-  "KGH.WA": "2026-12-02",
-  "KGN.WA": "2026-12-02",
-  "KRU.WA": "2026-12-02",
-  "KTY.WA": "2026-12-02",
-  "LBW.WA": "2026-12-02",
-  "LPP.WA": "2026-12-02",
-  "MAB.WA": "2026-12-02",
-  "MBK.WA": "2026-12-02",
-  "MBR.WA": "2026-12-02",
-  "MCI.WA": "2026-12-02",
-  "MDG.WA": "2026-12-02",
-  "MIL.WA": "2026-12-02",
-  "MLS.WA": "2026-12-02",
-  "MNC.WA": "2026-12-02",
-  "MRB.WA": "2026-12-02",
-  "MRC.WA": "2026-12-02",
-  "NEU.WA": "2026-12-02",
-  "OND.WA": "2026-12-02",
-  "OPL.WA": "2026-12-02",
-  "PBX.WA": "2026-12-02",
-  "OPN.WA": "2026-12-02",
-  "PCO.WA": "2026-12-02",
-  "PCR.WA": "2026-12-02",
-  "PEN.WA": "2026-12-02",
-  "PEO.WA": "2026-12-02",
-  "PEP.WA": "2026-12-02",
-  "PGE.WA": "2026-12-02",
-  "PHN.WA": "2026-12-02",
-  "PKN.WA": "2026-12-02",
-  "PLW.WA": "2026-12-02",
-  "PKO.WA": "2026-12-02",
-  "PXM.WA": "2026-12-02",
-  "PZU.WA": "2026-12-02",
-  "QRS.WA": "2026-12-02",
-  "RBW.WA": "2026-12-02",
-  "RVU.WA": "2026-12-02",
-  "SGN.WA": "2026-12-02",
-  "SEL.WA": "2026-12-02",
-  "SKA.WA": "2026-12-02",
-  "SLV.WA": "2026-12-02",
-  "SNT.WA": "2026-12-02",
-  "STP.WA": "2026-12-02",
-  "STX.WA": "2026-12-02",
-  "TEN.WA": "2026-12-02",
-  "TOR.WA": "2026-12-02",
-  "TXT.WA": "2026-12-02",
-  "UNI.WA": "2026-12-02",
-  "VGO.WA": "2026-12-02",
-  "VOX.WA": "2026-12-02",
-  "WPL.WA": "2026-12-02",
-  "VRG.WA": "2026-12-02",
-  "WTN.WA": "2026-12-02",
-  "WWL.WA": "2026-12-02",
-  "XTB.WA": "2026-12-02",
-  "XTP.WA": "2026-12-02",
-  "ZAB.WA": "2026-12-02",
-  "SPY": "2026-12-02",
-  "QQQ": "2026-12-02",
-  "IWM": "2026-12-02",
-  "DIA": "2026-12-02",
-  "VOO": "2026-12-02",
-  "VTI": "2026-12-02",
-  "GLD": "2026-12-02",
-  "SLV": "2026-12-02",
-  "VWCE.DE": "2026-12-02",
-  "EUNL.DE": "2026-12-02",
-  "SXR8.DE": "2026-12-02",
-  "EEM": "2026-12-02",
-  "IS3N.DE": "2026-12-02",
-  "ETFBW20TR.WA": "2026-12-02",
-  "TLT": "2026-12-02",
-  "ETFBS80TR.WA": "2026-12-02",
-  "FDXF": "2026-12-02"
+  "AEP": "2026-12-03",
+  "AFL": "2026-12-03",
+  "AIG": "2026-12-03",
+  "XRP-USD": "2026-12-03",
+  "AKAM": "2026-12-03",
+  "AIZ": "2026-12-03",
+  "AJG": "2026-12-03",
+  "ALGN": "2026-12-03",
+  "ALB": "2026-12-03",
+  "ALL": "2026-12-03",
+  "ALLE": "2026-12-03",
+  "AMAT": "2026-12-03",
+  "AMD": "2026-12-03",
+  "AMCR": "2026-12-03",
+  "AMGN": "2026-12-03",
+  "AME": "2026-12-03",
+  "AMP": "2026-12-03",
+  "AMZN": "2026-12-03",
+  "AMT": "2026-12-03",
+  "ANET": "2026-12-03",
+  "AON": "2026-12-03",
+  "AOS": "2026-12-03",
+  "APH": "2026-12-03",
+  "APA": "2026-12-03",
+  "APO": "2026-12-03",
+  "APP": "2026-12-03",
+  "APTV": "2026-12-03",
+  "APD": "2026-12-03",
+  "ARES": "2026-12-03",
+  "AXON": "2026-12-03",
+  "AWK": "2026-12-03",
+  "AVGO": "2026-12-03",
+  "ATO": "2026-12-03",
+  "AVY": "2026-12-03",
+  "AXP": "2026-12-03",
+  "ARE": "2026-12-03",
+  "AZO": "2026-12-03",
+  "BAC": "2026-12-03",
+  "BA": "2026-12-03",
+  "BALL": "2026-12-03",
+  "BAX": "2026-12-03",
+  "BBY": "2026-12-03",
+  "BDX": "2026-12-03",
+  "BE": "2026-12-03",
+  "BEN": "2026-12-03",
+  "BIIB": "2026-12-03",
+  "BF-B": "2026-12-03",
+  "BG": "2026-12-03",
+  "BKR": "2026-12-03",
+  "BKNG": "2026-12-03",
+  "BLK": "2026-12-03",
+  "BMY": "2026-12-03",
+  "BR": "2026-12-03",
+  "BNY": "2026-12-03",
+  "BRK-B": "2026-12-03",
+  "BSX": "2026-12-03",
+  "BRO": "2026-12-03",
+  "BXP": "2026-12-03",
+  "BX": "2026-12-03",
+  "C": "2026-12-03",
+  "CARR": "2026-12-03",
+  "CAH": "2026-12-03",
+  "CASY": "2026-12-03",
+  "CBRE": "2026-12-03",
+  "CB": "2026-12-03",
+  "CAT": "2026-12-03",
+  "CCI": "2026-12-03",
+  "CCL": "2026-12-03",
+  "CDW": "2026-12-03",
+  "CDNS": "2026-12-03",
+  "CF": "2026-12-03",
+  "CEG": "2026-12-03",
+  "CHD": "2026-12-03",
+  "CFG": "2026-12-03",
+  "CHRW": "2026-12-03",
+  "CHTR": "2026-12-03",
+  "CIEN": "2026-12-03",
+  "CI": "2026-12-03",
+  "CINF": "2026-12-03",
+  "CL": "2026-12-03",
+  "CLX": "2026-12-03",
+  "CMCSA": "2026-12-03",
+  "CME": "2026-12-03",
+  "CMG": "2026-12-03",
+  "CMI": "2026-12-03",
+  "CNC": "2026-12-03",
+  "CMS": "2026-12-03",
+  "COIN": "2026-12-03",
+  "COHR": "2026-12-03",
+  "COF": "2026-12-03",
+  "COO": "2026-12-03",
+  "COP": "2026-12-03",
+  "COR": "2026-12-03",
+  "COST": "2026-12-03",
+  "CPAY": "2026-12-03",
+  "CPRT": "2026-12-03",
+  "CPT": "2026-12-03",
+  "CRH": "2026-12-03",
+  "CNP": "2026-12-03",
+  "CRL": "2026-12-03",
+  "CRM": "2026-12-03",
+  "CRWD": "2026-12-03",
+  "CSGP": "2026-12-03",
+  "CSCO": "2026-12-03",
+  "CSX": "2026-12-03",
+  "CTAS": "2026-12-03",
+  "CTSH": "2026-12-03",
+  "CVNA": "2026-12-03",
+  "CVS": "2026-12-03",
+  "CVX": "2026-12-03",
+  "D": "2026-12-03",
+  "DAL": "2026-12-03",
+  "DASH": "2026-12-03",
+  "DDOG": "2026-12-03",
+  "DD": "2026-12-03",
+  "DE": "2026-12-03",
+  "DECK": "2026-12-03",
+  "DELL": "2026-12-03",
+  "DG": "2026-12-03",
+  "DGX": "2026-12-03",
+  "DHI": "2026-12-03",
+  "DHR": "2026-12-03",
+  "DLR": "2026-12-03",
+  "DIS": "2026-12-03",
+  "DLTR": "2026-12-03",
+  "DOC": "2026-12-03",
+  "DOW": "2026-12-03",
+  "DOV": "2026-12-03",
+  "DPZ": "2026-12-03",
+  "DRI": "2026-12-03",
+  "DVA": "2026-12-03",
+  "DUK": "2026-12-03",
+  "DTE": "2026-12-03",
+  "DXCM": "2026-12-03",
+  "EBAY": "2026-12-03",
+  "DVN": "2026-12-03",
+  "ECHO": "2026-12-03",
+  "ECL": "2026-12-03",
+  "ED": "2026-12-03",
+  "ELV": "2026-12-03",
+  "EFX": "2026-12-03",
+  "EL": "2026-12-03",
+  "EIX": "2026-12-03",
+  "EG": "2026-12-03",
+  "EME": "2026-12-03",
+  "EMR": "2026-12-03",
+  "EQIX": "2026-12-03",
+  "EOG": "2026-12-03",
+  "ERIE": "2026-12-03",
+  "EQT": "2026-12-03",
+  "ES": "2026-12-03",
+  "ESS": "2026-12-03",
+  "ETN": "2026-12-03",
+  "ETR": "2026-12-03",
+  "EW": "2026-12-03",
+  "EVRG": "2026-12-03",
+  "EXE": "2026-12-03",
+  "EXC": "2026-12-03",
+  "EXPE": "2026-12-03",
+  "EXPD": "2026-12-03",
+  "EXR": "2026-12-03",
+  "FANG": "2026-12-03",
+  "F": "2026-12-03",
+  "FAST": "2026-12-03",
+  "FCX": "2026-12-03",
+  "FDS": "2026-12-03",
+  "FDX": "2026-12-03",
+  "FE": "2026-12-03",
+  "FFIV": "2026-12-03",
+  "FERG": "2026-12-03",
+  "FISV": "2026-12-03",
+  "FIS": "2026-12-03",
+  "FICO": "2026-12-03",
+  "FIX": "2026-12-03",
+  "FITB": "2026-12-03",
+  "FLEX": "2026-12-03",
+  "FOX": "2026-12-03",
+  "FOXA": "2026-12-03",
+  "FSLR": "2026-12-03",
+  "FTNT": "2026-12-03",
+  "FRT": "2026-12-03",
+  "FTV": "2026-12-03",
+  "GDDY": "2026-12-03",
+  "GD": "2026-12-03",
+  "GEHC": "2026-12-03",
+  "GEV": "2026-12-03",
+  "GEN": "2026-12-03",
+  "GE": "2026-12-03",
+  "GILD": "2026-12-03",
+  "GIS": "2026-12-03",
+  "GL": "2026-12-03",
+  "GLW": "2026-12-03",
+  "GM": "2026-12-03",
+  "GNRC": "2026-12-03",
+  "GOOG": "2026-12-03",
+  "GOOGL": "2026-12-03",
+  "GPC": "2026-12-03",
+  "GPN": "2026-12-03",
+  "GRMN": "2026-12-03",
+  "GS": "2026-12-03",
+  "GWW": "2026-12-03",
+  "HAS": "2026-12-03",
+  "HBAN": "2026-12-03",
+  "HAL": "2026-12-03",
+  "HCA": "2026-12-03",
+  "HD": "2026-12-03",
+  "HIG": "2026-12-03",
+  "HII": "2026-12-03",
+  "HLT": "2026-12-03",
+  "HOOD": "2026-12-03",
+  "HPE": "2026-12-03",
+  "HON": "2026-12-03",
+  "HPQ": "2026-12-03",
+  "HRL": "2026-12-03",
+  "HSIC": "2026-12-03",
+  "HST": "2026-12-03",
+  "HSY": "2026-12-03",
+  "HUBB": "2026-12-03",
+  "HUM": "2026-12-03",
+  "HWM": "2026-12-03",
+  "IBKR": "2026-12-03",
+  "ICE": "2026-12-03",
+  "IBM": "2026-12-03",
+  "IDXX": "2026-12-03",
+  "ILMN": "2026-12-03",
+  "INCY": "2026-12-03",
+  "IFF": "2026-12-03",
+  "IEX": "2026-12-03",
+  "INTC": "2026-12-03",
+  "INVH": "2026-12-03",
+  "INTU": "2026-12-03",
+  "IP": "2026-12-03",
+  "IQV": "2026-12-03",
+  "IR": "2026-12-03",
+  "ISRG": "2026-12-03",
+  "IRM": "2026-12-03",
+  "IT": "2026-12-03",
+  "IVZ": "2026-12-03",
+  "ITW": "2026-12-03",
+  "J": "2026-12-03",
+  "JBHT": "2026-12-03",
+  "JBL": "2026-12-03",
+  "JKHY": "2026-12-03",
+  "JCI": "2026-12-03",
+  "JNJ": "2026-12-03",
+  "KDP": "2026-12-03",
+  "JPM": "2026-12-03",
+  "KEY": "2026-12-03",
+  "KEYS": "2026-12-03",
+  "KHC": "2026-12-03",
+  "KKR": "2026-12-03",
+  "KIM": "2026-12-03",
+  "KLAC": "2026-12-03",
+  "KMB": "2026-12-03",
+  "KMI": "2026-12-03",
+  "KO": "2026-12-03",
+  "KR": "2026-12-03",
+  "L": "2026-12-03",
+  "LDOS": "2026-12-03",
+  "LEN": "2026-12-03",
+  "LH": "2026-12-03",
+  "LHX": "2026-12-03",
+  "LII": "2026-12-03",
+  "LIN": "2026-12-03",
+  "LITE": "2026-12-03",
+  "LLY": "2026-12-03",
+  "LNT": "2026-12-03",
+  "LMT": "2026-12-03",
+  "LOW": "2026-12-03",
+  "LRCX": "2026-12-03",
+  "LULU": "2026-12-03",
+  "LYV": "2026-12-03",
+  "LYB": "2026-12-03",
+  "LVS": "2026-12-03",
+  "LUV": "2026-12-03",
+  "MA": "2026-12-03",
+  "MAA": "2026-12-03",
+  "MAR": "2026-12-03",
+  "MAS": "2026-12-03",
+  "MCHP": "2026-12-03",
+  "MCD": "2026-12-03",
+  "MDLZ": "2026-12-03",
+  "MCO": "2026-12-03",
+  "MCK": "2026-12-03",
+  "MDT": "2026-12-03",
+  "MET": "2026-12-03",
+  "META": "2026-12-03",
+  "MGM": "2026-12-03",
+  "MKC": "2026-12-03",
+  "MLM": "2026-12-03",
+  "MNST": "2026-12-03",
+  "MMM": "2026-12-03",
+  "MOS": "2026-12-03",
+  "MPC": "2026-12-03",
+  "MO": "2026-12-03",
+  "MPWR": "2026-12-03",
+  "MRNA": "2026-12-03",
+  "MRVL": "2026-12-03",
+  "MRK": "2026-12-03",
+  "MRSH": "2026-12-03",
+  "MSCI": "2026-12-03",
+  "MSFT": "2026-12-03",
+  "MS": "2026-12-03",
+  "MSI": "2026-12-03",
+  "MTD": "2026-12-03",
+  "NCLH": "2026-12-03",
+  "MTB": "2026-12-03",
+  "MU": "2026-12-03",
+  "NDAQ": "2026-12-03",
+  "NDSN": "2026-12-03",
+  "NEE": "2026-12-03",
+  "NFLX": "2026-12-03",
+  "NEM": "2026-12-03",
+  "NI": "2026-12-03",
+  "NKE": "2026-12-03",
+  "NOC": "2026-12-03",
+  "NOW": "2026-12-03",
+  "NRG": "2026-12-03",
+  "NSC": "2026-12-03",
+  "NTAP": "2026-12-03",
+  "NUE": "2026-12-03",
+  "NTRS": "2026-12-03",
+  "NVDA": "2026-12-03",
+  "NVR": "2026-12-03",
+  "NWS": "2026-12-03",
+  "NXPI": "2026-12-03",
+  "NWSA": "2026-12-03",
+  "O": "2026-12-03",
+  "OKTA": "2026-12-03",
+  "OKE": "2026-12-03",
+  "ODFL": "2026-12-03",
+  "OMC": "2026-12-03",
+  "ON": "2026-12-03",
+  "ORCL": "2026-12-03",
+  "ORLY": "2026-12-03",
+  "PANW": "2026-12-03",
+  "OTIS": "2026-12-03",
+  "P": "2026-12-03",
+  "PAYX": "2026-12-03",
+  "PCAR": "2026-12-03",
+  "PCG": "2026-12-03",
+  "PEG": "2026-12-03",
+  "OXY": "2026-12-03",
+  "PFE": "2026-12-03",
+  "PEP": "2026-12-03",
+  "PFG": "2026-12-03",
+  "PG": "2026-12-03",
+  "PGR": "2026-12-03",
+  "PKG": "2026-12-03",
+  "PH": "2026-12-03",
+  "PHM": "2026-12-03",
+  "PLTR": "2026-12-03",
+  "PLD": "2026-12-03",
+  "PM": "2026-12-03",
+  "PNC": "2026-12-03",
+  "PNR": "2026-12-03",
+  "PODD": "2026-12-03",
+  "PPG": "2026-12-03",
+  "PNW": "2026-12-03",
+  "PRU": "2026-12-03",
+  "PPL": "2026-12-03",
+  "PSA": "2026-12-03",
+  "PSX": "2026-12-03",
+  "PTC": "2026-12-03",
+  "PWR": "2026-12-03",
+  "PYPL": "2026-12-03",
+  "Q": "2026-12-03",
+  "QCOM": "2026-12-03",
+  "RDDT": "2026-12-03",
+  "RCL": "2026-12-03",
+  "REG": "2026-12-03",
+  "REGN": "2026-12-03",
+  "RF": "2026-12-03",
+  "RL": "2026-12-03",
+  "RJF": "2026-12-03",
+  "RMD": "2026-12-03",
+  "ROK": "2026-12-03",
+  "ROL": "2026-12-03",
+  "ROP": "2026-12-03",
+  "ROST": "2026-12-03",
+  "RSG": "2026-12-03",
+  "RTX": "2026-12-03",
+  "RVTY": "2026-12-03",
+  "SBUX": "2026-12-03",
+  "SBAC": "2026-12-03",
+  "SCHW": "2026-12-03",
+  "SHW": "2026-12-03",
+  "SJM": "2026-12-03",
+  "SKYD": "2026-12-03",
+  "SMCI": "2026-12-03",
+  "SLB": "2026-12-03",
+  "SNDK": "2026-12-03",
+  "SNA": "2026-12-03",
+  "SNPS": "2026-12-03",
+  "SO": "2026-12-03",
+  "SOLV": "2026-12-03",
+  "SPG": "2026-12-03",
+  "SRE": "2026-12-03",
+  "SPGI": "2026-12-03",
+  "STE": "2026-12-03",
+  "STLD": "2026-12-03",
+  "STT": "2026-12-03",
+  "STZ": "2026-12-03",
+  "STX": "2026-12-03",
+  "SW": "2026-12-03",
+  "SWKS": "2026-12-03",
+  "SWK": "2026-12-03",
+  "SYF": "2026-12-03",
+  "SYK": "2026-12-03",
+  "SYY": "2026-12-03",
+  "TDG": "2026-12-03",
+  "T": "2026-12-03",
+  "TDY": "2026-12-03",
+  "TECH": "2026-12-03",
+  "TEL": "2026-12-03",
+  "TER": "2026-12-03",
+  "TFC": "2026-12-03",
+  "TGT": "2026-12-03",
+  "TJX": "2026-12-03",
+  "TMO": "2026-12-03",
+  "TMUS": "2026-12-03",
+  "TPL": "2026-12-03",
+  "TKO": "2026-12-03",
+  "TPR": "2026-12-03",
+  "TRGP": "2026-12-03",
+  "TRMB": "2026-12-03",
+  "TRV": "2026-12-03",
+  "TROW": "2026-12-03",
+  "TSCO": "2026-12-03",
+  "TSLA": "2026-12-03",
+  "TSN": "2026-12-03",
+  "TTWO": "2026-12-03",
+  "TT": "2026-12-03",
+  "TWLO": "2026-12-03",
+  "TYL": "2026-12-03",
+  "UAL": "2026-12-03",
+  "TXN": "2026-12-03",
+  "TXT": "2026-12-03",
+  "UBER": "2026-12-03",
+  "UDR": "2026-12-03",
+  "UHS": "2026-12-03",
+  "ULTA": "2026-12-03",
+  "UNH": "2026-12-03",
+  "UPS": "2026-12-03",
+  "URI": "2026-12-03",
+  "UNP": "2026-12-03",
+  "USB": "2026-12-03",
+  "V": "2026-12-03",
+  "VEEV": "2026-12-03",
+  "VICI": "2026-12-03",
+  "VLTO": "2026-12-03",
+  "VMC": "2026-12-03",
+  "VMRK": "2026-12-03",
+  "VRSK": "2026-12-03",
+  "VLO": "2026-12-03",
+  "VRSN": "2026-12-03",
+  "VRTX": "2026-12-03",
+  "VST": "2026-12-03",
+  "VTR": "2026-12-03",
+  "VRT": "2026-12-03",
+  "VTRS": "2026-12-03",
+  "VZ": "2026-12-03",
+  "WAT": "2026-12-03",
+  "WAB": "2026-12-03",
+  "WDAY": "2026-12-03",
+  "WDC": "2026-12-03",
+  "WEC": "2026-12-03",
+  "WELL": "2026-12-03",
+  "WM": "2026-12-03",
+  "WFC": "2026-12-03",
+  "WMB": "2026-12-03",
+  "WMT": "2026-12-03",
+  "WRB": "2026-12-03",
+  "WSM": "2026-12-03",
+  "WST": "2026-12-03",
+  "WTW": "2026-12-03",
+  "WYNN": "2026-12-03",
+  "WY": "2026-12-03",
+  "XEL": "2026-12-03",
+  "XOM": "2026-12-03",
+  "XYL": "2026-12-03",
+  "XYZ": "2026-12-03",
+  "YUM": "2026-12-03",
+  "ZBH": "2026-12-03",
+  "ZBRA": "2026-12-03",
+  "ZTS": "2026-12-03",
+  "ARM": "2026-12-03",
+  "ASML": "2026-12-03",
+  "PDD": "2026-12-03",
+  "MELI": "2026-12-03",
+  "TEAM": "2026-12-03",
+  "ZS": "2026-12-03",
+  "AZN": "2026-12-03",
+  "CCEP": "2026-12-03",
+  "MDB": "2026-12-03",
+  "TTD": "2026-12-03",
+  "GFS": "2026-12-03",
+  "SHOP": "2026-12-03",
+  "MSTR": "2026-12-03",
+  "ADS.DE": "2026-12-03",
+  "ALV.DE": "2026-12-03",
+  "BAS.DE": "2026-12-03",
+  "BAYN.DE": "2026-12-03",
+  "BEI.DE": "2026-12-03",
+  "BMW.DE": "2026-12-03",
+  "BNR.DE": "2026-12-03",
+  "CBK.DE": "2026-12-03",
+  "CON.DE": "2026-12-03",
+  "DB1.DE": "2026-12-03",
+  "DBK.DE": "2026-12-03",
+  "DHL.DE": "2026-12-03",
+  "DTG.DE": "2026-12-03",
+  "DTE.DE": "2026-12-03",
+  "ENR.DE": "2026-12-03",
+  "EOAN.DE": "2026-12-03",
+  "G1A.DE": "2026-12-03",
+  "FRE.DE": "2026-12-03",
+  "FME.DE": "2026-12-03",
+  "G24.DE": "2026-12-03",
+  "HEN3.DE": "2026-12-03",
+  "HNR1.DE": "2026-12-03",
+  "HEI.DE": "2026-12-03",
+  "IFX.DE": "2026-12-03",
+  "MBG.DE": "2026-12-03",
+  "MRK.DE": "2026-12-03",
+  "MTX.DE": "2026-12-03",
+  "MUV2.DE": "2026-12-03",
+  "QIA.DE": "2026-12-03",
+  "PAH3.DE": "2026-12-03",
+  "RHM.DE": "2026-12-03",
+  "RWE.DE": "2026-12-03",
+  "SHL.DE": "2026-12-03",
+  "SIE.DE": "2026-12-03",
+  "SAP.DE": "2026-12-03",
+  "SY1.DE": "2026-12-03",
+  "VNA.DE": "2026-12-03",
+  "VOW3.DE": "2026-12-03",
+  "ZAL.DE": "2026-12-03",
+  "11B.WA": "2026-12-03",
+  "ABE.WA": "2026-12-03",
+  "ACT.WA": "2026-12-03",
+  "ACP.WA": "2026-12-03",
+  "ALE.WA": "2026-12-03",
+  "ALR.WA": "2026-12-03",
+  "AGO.WA": "2026-12-03",
+  "AMB.WA": "2026-12-03",
+  "AMC.WA": "2026-12-03",
+  "APR.WA": "2026-12-03",
+  "ARH.WA": "2026-12-03",
+  "APT.WA": "2026-12-03",
+  "ASB.WA": "2026-12-03",
+  "ASE.WA": "2026-12-03",
+  "ATC.WA": "2026-12-03",
+  "ATT.WA": "2026-12-03",
+  "BDX.WA": "2026-12-03",
+  "BFT.WA": "2026-12-03",
+  "BIO.WA": "2026-12-03",
+  "BHW.WA": "2026-12-03",
+  "BNP.WA": "2026-12-03",
+  "BOS.WA": "2026-12-03",
+  "BRS.WA": "2026-12-03",
+  "CAR.WA": "2026-12-03",
+  "CDR.WA": "2026-12-03",
+  "CLN.WA": "2026-12-03",
+  "CIG.WA": "2026-12-03",
+  "COG.WA": "2026-12-03",
+  "CPS.WA": "2026-12-03",
+  "CRI.WA": "2026-12-03",
+  "DAT.WA": "2026-12-03",
+  "DNP.WA": "2026-12-03",
+  "DCR.WA": "2026-12-03",
+  "DOM.WA": "2026-12-03",
+  "DVL.WA": "2026-12-03",
+  "EAT.WA": "2026-12-03",
+  "ECH.WA": "2026-12-03",
+  "ELT.WA": "2026-12-03",
+  "ENA.WA": "2026-12-03",
+  "ENT.WA": "2026-12-03",
+  "ERB.WA": "2026-12-03",
+  "EUR.WA": "2026-12-03",
+  "FTE.WA": "2026-12-03",
+  "GPP.WA": "2026-12-03",
+  "GPW.WA": "2026-12-03",
+  "GRX.WA": "2026-12-03",
+  "HUG.WA": "2026-12-03",
+  "IMC.WA": "2026-12-03",
+  "ING.WA": "2026-12-03",
+  "KER.WA": "2026-12-03",
+  "JSW.WA": "2026-12-03",
+  "KGH.WA": "2026-12-03",
+  "KGN.WA": "2026-12-03",
+  "KRU.WA": "2026-12-03",
+  "KTY.WA": "2026-12-03",
+  "LBW.WA": "2026-12-03",
+  "LPP.WA": "2026-12-03",
+  "MAB.WA": "2026-12-03",
+  "MBK.WA": "2026-12-03",
+  "MBR.WA": "2026-12-03",
+  "MCI.WA": "2026-12-03",
+  "MDG.WA": "2026-12-03",
+  "MIL.WA": "2026-12-03",
+  "MLS.WA": "2026-12-03",
+  "MNC.WA": "2026-12-03",
+  "MRB.WA": "2026-12-03",
+  "MRC.WA": "2026-12-03",
+  "NEU.WA": "2026-12-03",
+  "OND.WA": "2026-12-03",
+  "OPL.WA": "2026-12-03",
+  "PBX.WA": "2026-12-03",
+  "OPN.WA": "2026-12-03",
+  "PCO.WA": "2026-12-03",
+  "PCR.WA": "2026-12-03",
+  "PEN.WA": "2026-12-03",
+  "PEO.WA": "2026-12-03",
+  "PEP.WA": "2026-12-03",
+  "PGE.WA": "2026-12-03",
+  "PHN.WA": "2026-12-03",
+  "PKN.WA": "2026-12-03",
+  "PLW.WA": "2026-12-03",
+  "PKO.WA": "2026-12-03",
+  "PXM.WA": "2026-12-03",
+  "PZU.WA": "2026-12-03",
+  "QRS.WA": "2026-12-03",
+  "RBW.WA": "2026-12-03",
+  "RVU.WA": "2026-12-03",
+  "SGN.WA": "2026-12-03",
+  "SEL.WA": "2026-12-03",
+  "SKA.WA": "2026-12-03",
+  "SLV.WA": "2026-12-03",
+  "SNT.WA": "2026-12-03",
+  "STP.WA": "2026-12-03",
+  "STX.WA": "2026-12-03",
+  "TEN.WA": "2026-12-03",
+  "TOR.WA": "2026-12-03",
+  "TXT.WA": "2026-12-03",
+  "UNI.WA": "2026-12-03",
+  "VGO.WA": "2026-12-03",
+  "VOX.WA": "2026-12-03",
+  "WPL.WA": "2026-12-03",
+  "VRG.WA": "2026-12-03",
+  "WTN.WA": "2026-12-03",
+  "WWL.WA": "2026-12-03",
+  "XTB.WA": "2026-12-03",
+  "XTP.WA": "2026-12-03",
+  "ZAB.WA": "2026-12-03",
+  "SPY": "2026-12-03",
+  "QQQ": "2026-12-03",
+  "IWM": "2026-12-03",
+  "DIA": "2026-12-03",
+  "VOO": "2026-12-03",
+  "VTI": "2026-12-03",
+  "GLD": "2026-12-03",
+  "SLV": "2026-12-03",
+  "VWCE.DE": "2026-12-03",
+  "EUNL.DE": "2026-12-03",
+  "SXR8.DE": "2026-12-03",
+  "EEM": "2026-12-03",
+  "IS3N.DE": "2026-12-03",
+  "ETFBW20TR.WA": "2026-12-03",
+  "TLT": "2026-12-03",
+  "ETFBS80TR.WA": "2026-12-03",
+  "FDXF": "2026-12-03"
  },
  "last": {
   "AJG|pos": "2026-11-08T07:16:09.180555Z",
   "BX|pos": "2026-11-24T00:58:33.658524Z",
-  "MCD|pos": "2026-11-24T00:58:33.658524Z",
+  "MCD|pos": "2026-12-03T11:51:27.575593Z",
   "NEU.WA|pos": "2026-11-08T07:16:09.180555Z",
   "ETH-USD|pos": "2026-11-08T22:26:54.097401Z",
   "SIE.DE|kup": "2026-11-09T08:45:07.702596Z",
@@ -7721,7 +7717,7 @@
   "TXT.WA|pos": "2026-11-27T14:52:18.060305Z",
   "ARES|kup": "2026-11-24T00:58:33.658524Z",
   "ESS|kup": "2026-12-02T09:22:53.828764Z",
-  "VTR|kup": "2026-11-27T14:52:18.060305Z",
+  "VTR|kup": "2026-12-03T11:51:27.575593Z",
   "ZS|kup": "2026-11-09T11:01:14.786826Z",
   "ENT.WA|pos": "2026-11-23T13:14:46.854853Z",
   "GPP.WA|neg": "2026-11-22T02:24:47.049298Z",
@@ -7730,7 +7726,7 @@
   "AMZN|pos": "2026-11-21T02:41:15.263019Z",
   "APP|kup": "2026-12-01T11:33:42.494616Z",
   "AXP|kup": "2026-11-09T19:13:14.183843Z",
-  "BX|kup": "2026-11-28T04:41:58.570098Z",
+  "BX|kup": "2026-12-03T11:51:27.575593Z",
   "CCI|pos": "2026-11-09T19:13:14.183843Z",
   "CDNS|kup": "2026-11-09T19:13:14.183843Z",
   "CNC|pos": "2026-11-09T19:13:14.183843Z",
@@ -7740,12 +7736,12 @@
   "KKR|kup": "2026-11-14T02:18:45.525649Z",
   "MCD|kup": "2026-11-24T20:53:57.685534Z",
   "META|kup": "2026-11-28T04:41:58.570098Z",
-  "MNST|kup": "2026-11-17T20:03:51.422646Z",
+  "MNST|kup": "2026-12-03T11:51:27.575593Z",
   "PG|neg": "2026-12-02T09:22:53.828764Z",
   "QCOM|kup": "2026-11-27T14:52:18.060305Z",
   "SCHW|pos": "2026-11-12T04:05:34.365039Z",
   "STT|pos": "2026-11-18T02:22:21.087770Z",
-  "TEL|kup": "2026-11-27T14:52:18.060305Z",
+  "TEL|kup": "2026-12-03T11:51:27.575593Z",
   "VMRK|pos": "2026-11-09T19:13:14.183843Z",
   "ABBV|neg": "2026-11-10T02:10:54.990863Z",
   "ACN|pos": "2026-12-01T11:33:42.494616Z",
@@ -7767,7 +7763,7 @@
   "VMRK|neg": "2026-11-10T02:10:54.990863Z",
   "DAT.WA|pos": "2026-11-10T02:10:54.990863Z",
   "ENT.WA|neg": "2026-11-30T09:45:41.570869Z",
-  "GPP.WA|pos": "2026-11-21T02:41:15.263019Z",
+  "GPP.WA|pos": "2026-12-03T11:51:27.575593Z",
   "SGN.WA|neg": "2026-11-17T03:07:15.822380Z",
   "TXT.WA|neg": "2026-11-27T04:58:50.816762Z",
   "SY1.DE|pos": "2026-11-10T09:49:45.359667Z",
@@ -7794,11 +7790,11 @@
   "BOS.WA|kup": "2026-12-02T09:22:53.828764Z",
   "ALLE|neg": "2026-11-19T01:00:41.712392Z",
   "AVGO|neg": "2026-11-11T17:16:04.448909Z",
-  "CARR|pos": "2026-11-27T14:52:18.060305Z",
+  "CARR|pos": "2026-12-03T11:51:27.575593Z",
   "DD|pos": "2026-11-11T17:16:04.448909Z",
   "DELL|kup": "2026-11-14T02:18:45.525649Z",
   "FIX|neg": "2026-11-11T17:16:04.448909Z",
-  "ICE|pos": "2026-11-18T02:22:21.087770Z",
+  "ICE|pos": "2026-12-03T11:51:27.575593Z",
   "MPC|kup": "2026-11-19T01:00:41.712392Z",
   "MPWR|pos": "2026-11-21T02:41:15.263019Z",
   "MRSH|neg": "2026-11-18T18:57:46.108985Z",
@@ -7847,7 +7843,7 @@
   "GILD|neg": "2026-11-13T16:23:00.187719Z",
   "ICE|neg": "2026-11-17T20:03:51.422646Z",
   "PFE|neg": "2026-11-18T02:22:21.087770Z",
-  "PG|pos": "2026-11-13T16:23:00.187719Z",
+  "PG|pos": "2026-12-03T11:51:27.575593Z",
   "SNPS|kup": "2026-11-18T02:22:21.087770Z",
   "TRMB|neg": "2026-11-13T16:23:00.187719Z",
   "CTAS|neg": "2026-11-19T01:00:41.712392Z",
@@ -7906,7 +7902,7 @@
   "REGN|neg": "2026-11-18T18:57:46.108985Z",
   "SPGI|kup": "2026-11-18T18:57:46.108985Z",
   "ACGL|pos": "2026-12-02T09:22:53.828764Z",
-  "BRK-B|pos": "2026-11-19T01:00:41.712392Z",
+  "BRK-B|pos": "2026-12-03T11:51:27.575593Z",
   "GPC|kup": "2026-11-24T00:58:33.658524Z",
   "ISRG|kup": "2026-11-28T04:41:58.570098Z",
   "MRNA|pos": "2026-11-19T01:00:41.712392Z",
@@ -7973,7 +7969,7 @@
   "RBW.WA|pos": "2026-12-01T11:33:42.494616Z",
   "BAS.DE|pos": "2026-11-22T02:24:47.049298Z",
   "BFT.WA|pos": "2026-11-22T02:24:47.049298Z",
-  "MIL.WA|neg": "2026-11-26T14:21:03.389181Z",
+  "MIL.WA|neg": "2026-12-03T11:51:27.575593Z",
   "SEL.WA|pos": "2026-11-22T02:24:47.049298Z",
   "DB1.DE|neg": "2026-11-30T09:45:41.570869Z",
   "MIL.WA|pos": "2026-11-30T09:45:41.570869Z",
@@ -7988,7 +7984,7 @@
   "SNA|pos": "2026-11-24T00:58:33.658524Z",
   "TKO|neg": "2026-11-24T00:58:33.658524Z",
   "WAB|pos": "2026-11-24T00:58:33.658524Z",
-  "DB1.DE|pos": "2026-11-29T02:22:00.192356Z",
+  "DB1.DE|pos": "2026-12-03T11:51:27.575593Z",
   "MAB.WA|neg": "2026-12-01T11:33:42.494616Z",
   "DLTR|pos": "2026-11-24T20:53:57.685534Z",
   "DELL|neg": "2026-11-24T20:53:57.685534Z",
@@ -8016,7 +8012,7 @@
   "G1A.DE|pos": "2026-11-27T14:52:18.060305Z",
   "KGH.WA|neg": "2026-11-29T02:22:00.192356Z",
   "DE|neg": "2026-11-28T04:41:58.570098Z",
-  "VRTX|pos": "2026-11-28T04:41:58.570098Z",
+  "VRTX|pos": "2026-12-03T11:51:27.575593Z",
   "WM|neg": "2026-11-28T04:41:58.570098Z",
   "KGH.WA|pos": "2026-11-28T04:41:58.570098Z",
   "ADSK|neg": "2026-12-01T11:33:42.494616Z",
@@ -8025,7 +8021,7 @@
   "CCI|kup": "2026-12-01T11:33:42.494616Z",
   "COST|neg": "2026-12-01T11:33:42.494616Z",
   "DXCM|kup": "2026-12-01T11:33:42.494616Z",
-  "ILMN|kup": "2026-12-01T11:33:42.494616Z",
+  "ILMN|kup": "2026-12-03T11:51:27.575593Z",
   "MDT|neg": "2026-12-01T11:33:42.494616Z",
   "FRE.DE|neg": "2026-12-01T11:33:42.494616Z",
   "ADSK|pos": "2026-12-02T09:22:53.828764Z",
@@ -8046,6 +8042,14 @@
   "VTRS|neg": "2026-12-02T09:22:53.828764Z",
   "XYZ|pos": "2026-12-02T09:22:53.828764Z",
   "G24.DE|neg": "2026-12-02T09:22:53.828764Z",
-  "ELT.WA|kup": "2026-12-02T09:22:53.828764Z"
+  "ELT.WA|kup": "2026-12-02T09:22:53.828764Z",
+  "^GDAXI|pos": "2026-12-03T11:51:27.575593Z",
+  "ETH-USD|neg": "2026-12-03T11:51:27.575593Z",
+  "CHD|pos": "2026-12-03T11:51:27.575593Z",
+  "EXPD|pos": "2026-12-03T11:51:27.575593Z",
+  "LLY|pos": "2026-12-03T11:51:27.575593Z",
+  "VTRS|pos": "2026-12-03T11:51:27.575593Z",
+  "G24.DE|pos": "2026-12-03T11:51:27.575593Z",
+  "OPL.WA|neg": "2026-12-03T11:51:27.575593Z"
  }
 }
