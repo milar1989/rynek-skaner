@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:08:11.109105Z",
+ "updated": "2026-12-07T09:46:10.375209Z",
  "top": [
   {
    "s": "AMT",
@@ -45,19 +45,6 @@
   {
    "s": "IVZ",
    "n": "Invesco Ltd",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ELT.WA",
-   "n": "ELT C.XWAR PLN",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -162,18 +149,6 @@
    ]
   },
   {
-   "s": "BXP",
-   "n": "BXP, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ILMN",
    "n": "Illumina, Inc.",
    "sig": "kup",
@@ -181,6 +156,18 @@
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "BXP",
+   "n": "BXP, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -222,17 +209,6 @@
    ]
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ACGL",
    "n": "Arch Capital Group Ltd.",
    "sig": "kup",
@@ -267,6 +243,16 @@
    ]
   },
   {
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
+   "sig": "kup",
+   "score": 0.5,
+   "wok": true,
+   "why": [
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "APD",
    "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
@@ -289,14 +275,14 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -421,14 +407,24 @@
    ]
   },
   {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "VTR",
+   "n": "Ventas, Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -632,16 +628,6 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "MCD",
    "n": "McDonald's Corporation",
    "sig": "obserwuj",
@@ -662,13 +648,23 @@
    ]
   },
   {
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "LITE",
+   "n": "Lumentum Holdings Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/4"
    ]
   },
   {
@@ -794,13 +790,13 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "LHX",
+   "n": "L3Harris Technologies, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -886,17 +882,6 @@
    ]
   },
   {
-   "s": "APR.WA",
-   "n": "APR C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
    "s": "EME",
    "n": "EMCOR Group, Inc.",
    "sig": "obserwuj",
@@ -958,13 +943,13 @@
    ]
   },
   {
-   "s": "LHX",
-   "n": "L3Harris Technologies, Inc.",
+   "s": "LYB",
+   "n": "LyondellBasell Industries NV",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/3"
    ]
   },
   {
@@ -1009,14 +994,12 @@
    ]
   },
   {
-   "s": "LITE",
-   "n": "Lumentum Holdings Inc.",
+   "s": "ELT.WA",
+   "n": "ELT C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu działało 2/4"
-   ]
+   "why": []
   },
   {
    "s": "AMP",
@@ -1123,8 +1106,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1155,8 +1138,8 @@
    "why": []
   },
   {
-   "s": "Q",
-   "n": "Qnity Electronics, Inc.",
+   "s": "BKR",
+   "n": "Baker Hughes Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1179,8 +1162,8 @@
    "why": []
   },
   {
-   "s": "TPR",
-   "n": "Tapestry, Inc.",
+   "s": "SNA",
+   "n": "Snap-On Incorporated",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1403,24 +1386,24 @@
    "why": []
   },
   {
-   "s": "SNA",
-   "n": "Snap-On Incorporated",
+   "s": "TPR",
+   "n": "Tapestry, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "BKR",
-   "n": "Baker Hughes Company",
+   "s": "Q",
+   "n": "Qnity Electronics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -2934,18 +2917,8 @@
    "d": "2026-12-05"
   }
  },
- "nextId": 671,
+ "nextId": 672,
  "events": [
-  {
-   "id": 371,
-   "at": "2026-11-21T02:41:15.263019Z",
-   "s": "AMZN",
-   "n": "Amazon.com, Inc.",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 246.82000732421875,
-   "h": "Korekta trwa (A). Strefa zakupu 215.29–225.55; kupuję dopiero po A-B-C i impulsie w górę."
-  },
   {
    "id": 372,
    "at": "2026-11-21T02:41:15.263019Z",
@@ -6429,6 +6402,16 @@
    "why": "scenariusz zanegowany",
    "p": 8.899999618530273,
    "h": "Cena poniżej 8.963 (0.886 całego ruchu) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
+  },
+  {
+   "id": 671,
+   "at": "2026-12-07T09:46:10.375209Z",
+   "s": "MBK.WA",
+   "n": "MBK C.XWAR PLN",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 1598.0,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
   }
  ],
  "sig": {
@@ -7003,7 +6986,7 @@
   "AGO.WA": "czekaj",
   "AMB.WA": "nie",
   "AMC.WA": "nie",
-  "APR.WA": "obserwuj",
+  "APR.WA": "czekaj",
   "ARH.WA": "czekaj",
   "APT.WA": "uwaga",
   "ASB.WA": "czekaj",
@@ -7031,7 +7014,7 @@
   "DVL.WA": "czekaj",
   "EAT.WA": "nie",
   "ECH.WA": "czekaj",
-  "ELT.WA": "kup",
+  "ELT.WA": "obserwuj",
   "ENA.WA": "czekaj",
   "ENT.WA": "nie",
   "ERB.WA": "nie",
@@ -7052,7 +7035,7 @@
   "LBW.WA": "czekaj",
   "LPP.WA": "czekaj",
   "MAB.WA": "nie",
-  "MBK.WA": "czekaj",
+  "MBK.WA": "uwaga",
   "MBR.WA": "czekaj",
   "MCI.WA": "czekaj",
   "MDG.WA": "nie",
@@ -8172,6 +8155,7 @@
   "ROP|pos": "2026-12-04T16:17:11.175062Z",
   "ROP|neg": "2026-12-05T04:31:50.045903Z",
   "PHN.WA|pos": "2026-12-05T04:31:50.045903Z",
-  "PHN.WA|neg": "2026-12-06T02:41:51.374743Z"
+  "PHN.WA|neg": "2026-12-06T02:41:51.374743Z",
+  "MBK.WA|neg": "2026-12-07T09:46:10.375209Z"
  }
 }
