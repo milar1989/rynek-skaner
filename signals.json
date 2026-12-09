@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:05:14.638314Z",
+ "updated": "2026-12-09T18:52:39.835057Z",
  "top": [
   {
    "s": "AMT",
@@ -26,6 +26,20 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "META",
+   "n": "Meta Platforms, Inc.",
+   "sig": "kup",
+   "score": 4.0,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/1",
     "tydzień potwierdza"
    ]
   },
@@ -95,19 +109,6 @@
    ]
   },
   {
-   "s": "HPQ",
-   "n": "HP Inc.",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "MAB.WA",
    "n": "MAB C.XWAR PLN",
    "sig": "kup",
@@ -122,15 +123,43 @@
    ]
   },
   {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
+   "s": "PDD",
+   "n": "PDD Holdings Inc.",
    "sig": "kup",
    "score": 3.0,
    "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tu działało 1/2",
+    "tu słabo: 0/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "SNPS",
+   "n": "Synopsys, Inc.",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/1",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "NTAP",
+   "n": "NetApp, Inc.",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tu działało 2/2",
     "tydzień potwierdza"
    ]
   },
@@ -142,6 +171,30 @@
    "wok": true,
    "why": [
     "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "IVZ",
+   "n": "Invesco Ltd",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "HPQ",
+   "n": "HP Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -171,30 +224,6 @@
    ]
   },
   {
-   "s": "IVZ",
-   "n": "Invesco Ltd",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ILMN",
    "n": "Illumina, Inc.",
    "sig": "kup",
@@ -207,15 +236,26 @@
    ]
   },
   {
-   "s": "PDD",
-   "n": "PDD Holdings Inc.",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "kup",
-   "score": 2.0,
+   "score": 2.5,
    "wok": true,
    "why": [
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tu słabo: 0/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "BXP",
+   "n": "BXP, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -233,17 +273,6 @@
    ]
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "BOS.WA",
    "n": "BOS C.XWAR PLN",
    "sig": "kup",
@@ -252,17 +281,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "NTRS",
-   "n": "Northern Trust Corporation",
-   "sig": "kup",
-   "score": 1.0,
-   "wok": false,
-   "why": [
-    "tu działało 1/2",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -277,19 +295,31 @@
    ]
   },
   {
-   "s": "META",
-   "n": "Meta Platforms, Inc.",
+   "s": "TEL",
+   "n": "TE Connectivity plc",
+   "sig": "kup",
+   "score": 1.0,
+   "wok": true,
+   "why": [
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "GE",
-   "n": "GE Aerospace",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -318,83 +348,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "MRSH",
-   "n": "Marsh",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "NTAP",
-   "n": "NetApp, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
    ]
   },
   {
@@ -453,6 +406,61 @@
    ]
   },
   {
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "MRSH",
+   "n": "Marsh",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
    "s": "AJG",
    "n": "Arthur J. Gallagher & Co.",
    "sig": "obserwuj",
@@ -473,26 +481,6 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "AIG",
-   "n": "American International Group, I",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "VEEV",
    "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
@@ -505,16 +493,6 @@
   {
    "s": "RVTY",
    "n": "Revvity, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "HCA",
-   "n": "HCA Healthcare, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -633,33 +611,23 @@
    ]
   },
   {
-   "s": "CI",
-   "n": "The Cigna Group",
+   "s": "HCA",
+   "n": "HCA Healthcare, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "KEY",
-   "n": "KeyCorp",
+   "s": "AIG",
+   "n": "American International Group, I",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "CL=F",
-   "n": "Crude Oil Jan 27",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 3/3"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -670,6 +638,16 @@
    "wok": null,
    "why": [
     "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "DVA",
+   "n": "DaVita Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
    ]
   },
   {
@@ -969,24 +947,23 @@
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "NTRS",
+   "n": "Northern Trust Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1021,44 +998,45 @@
    ]
   },
   {
-   "s": "ISRG",
-   "n": "Intuitive Surgical, Inc.",
+   "s": "KEY",
+   "n": "KeyCorp",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
-   "s": "TXT.WA",
-   "n": "TXT C.XWAR PLN",
+   "s": "CL=F",
+   "n": "Crude Oil Jan 27",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 3/3"
+   ]
   },
   {
-   "s": "BA",
-   "n": "Boeing Company (The)",
+   "s": "MSFT",
+   "n": "Microsoft Corporation",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
-   "s": "RBW.WA",
-   "n": "RBW C.XWAR PLN",
+   "s": "CI",
+   "n": "The Cigna Group",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
-  },
-  {
-   "s": "MGM",
-   "n": "MGM Resorts International",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
    "s": "ADI",
@@ -1165,8 +1143,8 @@
    "why": []
   },
   {
-   "s": "BXP",
-   "n": "BXP, Inc.",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1197,8 +1175,8 @@
    "why": []
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
+   "s": "RBW.WA",
+   "n": "RBW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1237,8 +1215,8 @@
    "why": []
   },
   {
-   "s": "PLD",
-   "n": "Prologis, Inc.",
+   "s": "BA",
+   "n": "Boeing Company (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1263,14 +1241,6 @@
   {
    "s": "ECHO",
    "n": "EchoStar Corporation",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "EQT",
-   "n": "EQT Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1485,34 +1455,28 @@
    "why": []
   },
   {
-   "s": "XTB.WA",
-   "n": "XTB C.XWAR PLN",
+   "s": "TXT.WA",
+   "n": "TXT C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
-   "s": "DOV",
-   "n": "Dover Corporation",
+   "s": "PLD",
+   "n": "Prologis, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 1/3"
-   ]
+   "why": []
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "WFC",
+   "n": "Wells Fargo & Company",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "STX",
@@ -1655,8 +1619,18 @@
    ]
   },
   {
-   "s": "SNPS",
-   "n": "Synopsys, Inc.",
+   "s": "DOV",
+   "n": "Dover Corporation",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/3"
+   ]
+  },
+  {
+   "s": "XTB.WA",
+   "n": "XTB C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -1665,18 +1639,38 @@
    ]
   },
   {
-   "s": "TEL",
-   "n": "TE Connectivity plc",
+   "s": "MDB",
+   "n": "MongoDB, Inc.",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
    "why": [
-    "tu słabo: 0/2"
+    "tu słabo: 0/1"
    ]
   },
   {
-   "s": "MDB",
-   "n": "MongoDB, Inc.",
+   "s": "CARR",
+   "n": "Carrier Global Corporation",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -2599,7 +2593,7 @@
   "CARR": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-07"
+   "d": "2026-12-09"
   },
   "TRMB": {
    "w": 0,
@@ -2699,7 +2693,7 @@
   "KDP": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-08"
+   "d": "2026-12-09"
   },
   "VEEV": {
    "w": 0,
@@ -2919,7 +2913,7 @@
   "MSFT": {
    "w": 0,
    "n": 1,
-   "d": "2026-12-08"
+   "d": "2026-12-09"
   },
   "VRTX": {
    "w": 1,
@@ -2972,155 +2966,8 @@
    "d": "2026-12-09"
   }
  },
- "nextId": 709,
+ "nextId": 723,
  "events": [
-  {
-   "id": 409,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "BAS.DE",
-   "n": "BASF SE                       N",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 49.36000061035156,
-   "h": "Korekta trwa (A). Strefa zakupu 45.99–46.04; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 410,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "ACP.WA",
-   "n": "ACP C.XWAR PLN",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 208.39999389648438,
-   "h": "Korekta trwa (A). Strefa zakupu 167.67–167.67; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 411,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "APT.WA",
-   "n": "APT C.XWAR PLN",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 22.450000762939453,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 412,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "BFT.WA",
-   "n": "BFT C.XWAR PLN",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 6250.0,
-   "h": "Trwa wzrost - nie gonię ceny. Okazja pojawi się po korekcie trójfalowej do strefy 4781–4784."
-  },
-  {
-   "id": 413,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "GPP.WA",
-   "n": "GPP C.XWAR PLN",
-   "t": "neg",
-   "why": "scenariusz zanegowany",
-   "p": 51.79999923706055,
-   "h": "Cena poniżej 52.27 (0.886 całego ruchu) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
-  },
-  {
-   "id": 414,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "MAB.WA",
-   "n": "MAB C.XWAR PLN",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 8.899999618530273,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 3 z 4 (informacyjnie).",
-   "score": 3.0,
-   "wok": true,
-   "st": 6.6329998111724855,
-   "t1": 11.800000190734863,
-   "t2": 13.448124665859078
-  },
-  {
-   "id": 415,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 22.0,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 416,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "MBR.WA",
-   "n": "MBR C.XWAR PLN",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 412.0,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 417,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "RBW.WA",
-   "n": "RBW C.XWAR PLN",
-   "t": "neg",
-   "why": "scenariusz zanegowany",
-   "p": 111.0,
-   "h": "Cena poniżej 112.44 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
-  },
-  {
-   "id": 418,
-   "at": "2026-11-22T02:24:47.049298Z",
-   "s": "SEL.WA",
-   "n": "SEL C.XWAR PLN",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 53.0,
-   "h": "Korekta trwa (A-B-C-X-Y-Z-------). Strefa zakupu 45.85–46.07; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 419,
-   "at": "2026-11-23T13:14:46.854853Z",
-   "s": "DB1.DE",
-   "n": "DEUTSCHE BOERSE AG            N",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 310.6000061035156,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
-  {
-   "id": 420,
-   "at": "2026-11-23T13:14:46.854853Z",
-   "s": "ENT.WA",
-   "n": "ENT C.XWAR PLN",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 48.900001525878906,
-   "h": "Cena w strefie, korekta A-B-C kompletna - czekam na impuls w górę jako potwierdzenie.",
-   "score": 0.0,
-   "wok": null
-  },
-  {
-   "id": 421,
-   "at": "2026-11-23T13:14:46.854853Z",
-   "s": "MBR.WA",
-   "n": "MBR C.XWAR PLN",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 409.5,
-   "h": "Korekta trwa (A). Strefa zakupu 317.82–323.50; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 422,
-   "at": "2026-11-23T13:14:46.854853Z",
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 22.639999389648438,
-   "h": "Korekta trwa (A). Strefa zakupu 21.50–21.61; kupuję dopiero po A-B-C i impulsie w górę."
-  },
   {
    "id": 423,
    "at": "2026-11-23T13:14:46.854853Z",
@@ -6523,6 +6370,178 @@
    "why": "poprawa",
    "p": 73.68000030517578,
    "h": "Korekta trwa (A). Strefa zakupu 59.33–60.78; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 709,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "BDX",
+   "n": "Becton, Dickinson and Company",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 212.0399932861328,
+   "h": "Korekta trwa (A). Strefa zakupu 180.05–180.05; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 710,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "BXP",
+   "n": "BXP, Inc.",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 62.47999954223633,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 3 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 2.5,
+   "wok": true,
+   "st": 49.222801208496094,
+   "t1": 79.33000183105469,
+   "t2": 91.74314795818455
+  },
+  {
+   "id": 711,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "CARR",
+   "n": "Carrier Global Corporation",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 54.36009979248047,
+   "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
+   "score": 0.0,
+   "wok": null
+  },
+  {
+   "id": 712,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "ISRG",
+   "n": "Intuitive Surgical, Inc.",
+   "t": "neg",
+   "why": "scenariusz zanegowany",
+   "p": 422.635009765625,
+   "h": "Cena poniżej 422.88 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
+  },
+  {
+   "id": 713,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "JNJ",
+   "n": "Johnson & Johnson",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 264.06500244140625,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 714,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "KR",
+   "n": "Kroger Company (The)",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 67.94999694824219,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 715,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "MCD",
+   "n": "McDonald's Corporation",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 282.3507080078125,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 716,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "META",
+   "n": "Meta Platforms, Inc.",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 648.125,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i młotek przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 4.0,
+   "wok": true,
+   "st": 515.0574096679687,
+   "t1": 796.25,
+   "t2": 966.2406949405921
+  },
+  {
+   "id": 717,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "NTAP",
+   "n": "NetApp, Inc.",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 180.22999572753906,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 3.0,
+   "wok": true,
+   "st": 152.77680725097656,
+   "t1": 231.55999755859375,
+   "t2": 382.3770070120148
+  },
+  {
+   "id": 718,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "PM",
+   "n": "Philip Morris International Inc",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 185.9499969482422,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 719,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "SNPS",
+   "n": "Synopsys, Inc.",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 447.4200134277344,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 3.0,
+   "wok": true,
+   "st": 358.92448791503904,
+   "t1": 539.47998046875,
+   "t2": 625.8323878687152
+  },
+  {
+   "id": 720,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "TEL",
+   "n": "TE Connectivity plc",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 211.00999450683594,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 1.0,
+   "wok": true,
+   "st": 188.36730422973633,
+   "t1": 252.55999755859375,
+   "t2": 339.6380767940957
+  },
+  {
+   "id": 721,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "VRSN",
+   "n": "VeriSign, Inc.",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 326.9599914550781,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 722,
+   "at": "2026-12-09T18:52:39.835057Z",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 88.27999877929688,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 3 narzędzi i młotek przy dołku C. Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 2.5,
+   "wok": true,
+   "st": 75.9825,
+   "t1": 101.5999984741211,
+   "t2": 126.97461216913275
   }
  ],
  "sig": {
@@ -6592,7 +6611,7 @@
   "BALL": "czekaj",
   "BAX": "nie",
   "BBY": "uwaga",
-  "BDX": "uwaga",
+  "BDX": "czekaj",
   "BE": "nie",
   "BEN": "czekaj",
   "BIIB": "czekaj",
@@ -6607,10 +6626,10 @@
   "BRK-B": "czekaj",
   "BSX": "nie",
   "BRO": "czekaj",
-  "BXP": "obserwuj",
+  "BXP": "kup",
   "BX": "obserwuj",
   "C": "czekaj",
-  "CARR": "nie",
+  "CARR": "obserwuj",
   "CAH": "czekaj",
   "CASY": "czekaj",
   "CBRE": "nie",
@@ -6699,9 +6718,9 @@
   "EQIX": "obserwuj",
   "EOG": "czekaj",
   "ERIE": "nie",
-  "EQT": "obserwuj",
+  "EQT": "czekaj",
   "ES": "uwaga",
-  "ESS": "kup",
+  "ESS": "obserwuj",
   "ETN": "obserwuj",
   "ETR": "nie",
   "EW": "czekaj",
@@ -6737,7 +6756,7 @@
   "GEHC": "obserwuj",
   "GEV": "obserwuj",
   "GEN": "czekaj",
-  "GE": "obserwuj",
+  "GE": "czekaj",
   "GILD": "czekaj",
   "GIS": "nie",
   "GL": "obserwuj",
@@ -6784,7 +6803,7 @@
   "IP": "nie",
   "IQV": "czekaj",
   "IR": "czekaj",
-  "ISRG": "obserwuj",
+  "ISRG": "nie",
   "IRM": "obserwuj",
   "IT": "nie",
   "IVZ": "kup",
@@ -6794,8 +6813,8 @@
   "JBL": "nie",
   "JKHY": "nie",
   "JCI": "czekaj",
-  "JNJ": "czekaj",
-  "KDP": "czekaj",
+  "JNJ": "uwaga",
+  "KDP": "obserwuj",
   "JPM": "czekaj",
   "KEY": "obserwuj",
   "KEYS": "nie",
@@ -6806,7 +6825,7 @@
   "KMB": "nie",
   "KMI": "obserwuj",
   "KO": "czekaj",
-  "KR": "czekaj",
+  "KR": "uwaga",
   "L": "czekaj",
   "LDOS": "kup",
   "LEN": "nie",
@@ -6830,13 +6849,13 @@
   "MAR": "czekaj",
   "MAS": "czekaj",
   "MCHP": "obserwuj",
-  "MCD": "czekaj",
+  "MCD": "uwaga",
   "MDLZ": "czekaj",
   "MCO": "czekaj",
   "MCK": "czekaj",
   "MDT": "nie",
   "MET": "czekaj",
-  "META": "obserwuj",
+  "META": "kup",
   "MGM": "obserwuj",
   "MKC": "nie",
   "MLM": "obserwuj",
@@ -6851,7 +6870,7 @@
   "MRK": "czekaj",
   "MRSH": "obserwuj",
   "MSCI": "czekaj",
-  "MSFT": "czekaj",
+  "MSFT": "obserwuj",
   "MS": "czekaj",
   "MSI": "czekaj",
   "MTD": "czekaj",
@@ -6869,9 +6888,9 @@
   "NOW": "nie",
   "NRG": "nie",
   "NSC": "czekaj",
-  "NTAP": "obserwuj",
+  "NTAP": "kup",
   "NUE": "czekaj",
-  "NTRS": "kup",
+  "NTRS": "obserwuj",
   "NVDA": "obserwuj",
   "NVR": "nie",
   "NWS": "obserwuj",
@@ -6884,7 +6903,7 @@
   "OMC": "czekaj",
   "ON": "nie",
   "ORCL": "nie",
-  "ORLY": "kup",
+  "ORLY": "czekaj",
   "PANW": "czekaj",
   "OTIS": "nie",
   "P": "czekaj",
@@ -6903,7 +6922,7 @@
   "PHM": "czekaj",
   "PLTR": "czekaj",
   "PLD": "obserwuj",
-  "PM": "czekaj",
+  "PM": "uwaga",
   "PNC": "czekaj",
   "PNR": "nie",
   "PODD": "nie",
@@ -6943,7 +6962,7 @@
   "SLB": "czekaj",
   "SNDK": "nie",
   "SNA": "obserwuj",
-  "SNPS": "obserwuj",
+  "SNPS": "kup",
   "SO": "nie",
   "SOLV": "obserwuj",
   "SPG": "czekaj",
@@ -6964,7 +6983,7 @@
   "T": "obserwuj",
   "TDY": "czekaj",
   "TECH": "czekaj",
-  "TEL": "obserwuj",
+  "TEL": "kup",
   "TER": "obserwuj",
   "TFC": "czekaj",
   "TGT": "czekaj",
@@ -7001,14 +7020,14 @@
   "VEEV": "obserwuj",
   "VICI": "nie",
   "VLTO": "uwaga",
-  "VMC": "kup",
+  "VMC": "czekaj",
   "VMRK": "nie",
   "VRSK": "nie",
   "VLO": "czekaj",
-  "VRSN": "czekaj",
+  "VRSN": "uwaga",
   "VRTX": "obserwuj",
   "VST": "czekaj",
-  "VTR": "obserwuj",
+  "VTR": "kup",
   "VRT": "nie",
   "VTRS": "czekaj",
   "VZ": "czekaj",
@@ -7917,7 +7936,7 @@
   "TXT.WA|pos": "2026-11-27T14:52:18.060305Z",
   "ARES|kup": "2026-12-05T04:31:50.045903Z",
   "ESS|kup": "2026-12-08T08:23:48.630756Z",
-  "VTR|kup": "2026-12-03T11:51:27.575593Z",
+  "VTR|kup": "2026-12-09T18:52:39.835057Z",
   "ZS|kup": "2026-11-09T11:01:14.786826Z",
   "ENT.WA|pos": "2026-11-23T13:14:46.854853Z",
   "GPP.WA|neg": "2026-11-22T02:24:47.049298Z",
@@ -7935,13 +7954,13 @@
   "EG|pos": "2026-11-19T17:38:27.262817Z",
   "KKR|kup": "2026-11-14T02:18:45.525649Z",
   "MCD|kup": "2026-12-04T07:26:46.189581Z",
-  "META|kup": "2026-12-08T08:23:48.630756Z",
+  "META|kup": "2026-12-09T18:52:39.835057Z",
   "MNST|kup": "2026-12-03T11:51:27.575593Z",
   "PG|neg": "2026-12-02T09:22:53.828764Z",
   "QCOM|kup": "2026-11-27T14:52:18.060305Z",
   "SCHW|pos": "2026-11-12T04:05:34.365039Z",
   "STT|pos": "2026-11-18T02:22:21.087770Z",
-  "TEL|kup": "2026-12-03T11:51:27.575593Z",
+  "TEL|kup": "2026-12-09T18:52:39.835057Z",
   "VMRK|pos": "2026-12-04T16:17:11.175062Z",
   "ABBV|neg": "2026-11-10T02:10:54.990863Z",
   "ACN|pos": "2026-12-01T11:33:42.494616Z",
@@ -7978,7 +7997,7 @@
   "MRSH|pos": "2026-11-21T02:41:15.263019Z",
   "OKE|pos": "2026-11-27T14:52:18.060305Z",
   "PAYX|neg": "2026-11-19T17:38:27.262817Z",
-  "BXP|kup": "2026-12-01T11:33:42.494616Z",
+  "BXP|kup": "2026-12-09T18:52:39.835057Z",
   "CLX|neg": "2026-11-11T02:05:23.468763Z",
   "CVS|kup": "2026-11-14T02:18:45.525649Z",
   "MCK|pos": "2026-11-18T18:57:46.108985Z",
@@ -7990,7 +8009,7 @@
   "BOS.WA|kup": "2026-12-02T09:22:53.828764Z",
   "ALLE|neg": "2026-11-19T01:00:41.712392Z",
   "AVGO|neg": "2026-11-11T17:16:04.448909Z",
-  "CARR|pos": "2026-12-03T11:51:27.575593Z",
+  "CARR|pos": "2026-12-09T18:52:39.835057Z",
   "DD|pos": "2026-11-11T17:16:04.448909Z",
   "DELL|kup": "2026-11-14T02:18:45.525649Z",
   "FIX|neg": "2026-11-11T17:16:04.448909Z",
@@ -7999,16 +8018,16 @@
   "MPWR|pos": "2026-11-21T02:41:15.263019Z",
   "MRSH|neg": "2026-11-18T18:57:46.108985Z",
   "MU|kup": "2026-11-14T02:18:45.525649Z",
-  "NTAP|kup": "2026-11-14T02:18:45.525649Z",
+  "NTAP|kup": "2026-12-09T18:52:39.835057Z",
   "P|kup": "2026-11-19T17:38:27.262817Z",
-  "PM|neg": "2026-12-01T11:33:42.494616Z",
+  "PM|neg": "2026-12-09T18:52:39.835057Z",
   "PSX|kup": "2026-12-02T09:22:53.828764Z",
   "RSG|neg": "2026-11-11T17:16:04.448909Z",
   "TRMB|pos": "2026-11-11T17:16:04.448909Z",
   "WEC|neg": "2026-11-14T02:18:45.525649Z",
   "MDB|kup": "2026-11-14T02:18:45.525649Z",
   "ALLE|pos": "2026-11-18T18:57:46.108985Z",
-  "MCD|neg": "2026-12-02T09:22:53.828764Z",
+  "MCD|neg": "2026-12-09T18:52:39.835057Z",
   "ORLY|kup": "2026-12-08T20:41:20.587739Z",
   "PM|pos": "2026-12-04T07:26:46.189581Z",
   "RSG|pos": "2026-11-12T04:05:34.365039Z",
@@ -8044,7 +8063,7 @@
   "ICE|neg": "2026-12-08T20:41:20.587739Z",
   "PFE|neg": "2026-11-18T02:22:21.087770Z",
   "PG|pos": "2026-12-03T11:51:27.575593Z",
-  "SNPS|kup": "2026-11-18T02:22:21.087770Z",
+  "SNPS|kup": "2026-12-09T18:52:39.835057Z",
   "TRMB|neg": "2026-11-13T16:23:00.187719Z",
   "CTAS|neg": "2026-11-19T01:00:41.712392Z",
   "NSC|kup": "2026-11-28T04:41:58.570098Z",
@@ -8123,7 +8142,7 @@
   "ETR|neg": "2026-11-19T17:38:27.262817Z",
   "GILD|pos": "2026-11-19T17:38:27.262817Z",
   "HST|neg": "2026-11-19T17:38:27.262817Z",
-  "ISRG|neg": "2026-12-05T04:31:50.045903Z",
+  "ISRG|neg": "2026-12-09T18:52:39.835057Z",
   "OKE|neg": "2026-11-19T17:38:27.262817Z",
   "RVTY|kup": "2026-11-19T17:38:27.262817Z",
   "AZN|neg": "2026-11-19T17:38:27.262817Z",
@@ -8174,7 +8193,7 @@
   "DB1.DE|neg": "2026-12-04T07:26:46.189581Z",
   "MIL.WA|pos": "2026-12-04T07:26:46.189581Z",
   "ZAB.WA|pos": "2026-11-23T13:14:46.854853Z",
-  "BDX|pos": "2026-11-24T00:58:33.658524Z",
+  "BDX|pos": "2026-12-09T18:52:39.835057Z",
   "GWW|pos": "2026-11-24T00:58:33.658524Z",
   "IR|kup": "2026-11-24T00:58:33.658524Z",
   "KKR|pos": "2026-11-24T00:58:33.658524Z",
@@ -8233,7 +8252,7 @@
   "GOOG|neg": "2026-12-02T09:22:53.828764Z",
   "HPE|pos": "2026-12-02T09:22:53.828764Z",
   "JBL|neg": "2026-12-02T09:22:53.828764Z",
-  "JNJ|neg": "2026-12-02T09:22:53.828764Z",
+  "JNJ|neg": "2026-12-09T18:52:39.835057Z",
   "LLY|neg": "2026-12-02T09:22:53.828764Z",
   "MU|neg": "2026-12-02T09:22:53.828764Z",
   "ON|neg": "2026-12-02T09:22:53.828764Z",
@@ -8280,6 +8299,8 @@
   "UBER|neg": "2026-12-08T20:41:20.587739Z",
   "PDD|kup": "2026-12-08T20:41:20.587739Z",
   "JKHY|neg": "2026-12-09T05:05:14.638314Z",
-  "MBK.WA|pos": "2026-12-09T05:05:14.638314Z"
+  "MBK.WA|pos": "2026-12-09T05:05:14.638314Z",
+  "KR|neg": "2026-12-09T18:52:39.835057Z",
+  "VRSN|neg": "2026-12-09T18:52:39.835057Z"
  }
 }
