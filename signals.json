@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:20:04.462320Z",
+ "updated": "2026-12-17T06:12:23.403148Z",
  "top": [
   {
    "s": "AMT",
@@ -215,8 +215,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "META",
+   "n": "Meta Platforms, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -226,14 +226,14 @@
    ]
   },
   {
-   "s": "META",
-   "n": "Meta Platforms, Inc.",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 3/3"
    ]
   },
   {
@@ -347,14 +347,14 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -402,8 +402,8 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -452,8 +452,8 @@
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -572,8 +572,8 @@
    ]
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -582,8 +582,8 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -592,8 +592,8 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "HIG",
+   "n": "The Hartford Insurance Group, I",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -602,13 +602,13 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "SYY",
+   "n": "Sysco Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -744,8 +744,8 @@
    ]
   },
   {
-   "s": "HIG",
-   "n": "The Hartford Insurance Group, I",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1005,13 +1005,13 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Corporation",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1340,8 +1340,8 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "VWCE.DE",
+   "n": "Vanguard FTSE All-World U.ETF R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1668,16 +1668,16 @@
    "why": []
   },
   {
-   "s": "VWCE.DE",
-   "n": "Vanguard FTSE All-World U.ETF R",
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
