@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:12:23.403148Z",
+ "updated": "2026-12-17T13:09:22.998423Z",
  "top": [
   {
    "s": "AMT",
@@ -29,8 +29,8 @@
    ]
   },
   {
-   "s": "CIG.WA",
-   "n": "CIG C.XWAR PLN",
+   "s": "TXT.WA",
+   "n": "TXT C.XWAR PLN",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -168,18 +168,6 @@
    ]
   },
   {
-   "s": "TXT.WA",
-   "n": "TXT C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "PPG",
    "n": "PPG Industries, Inc.",
    "sig": "kup",
@@ -215,17 +203,6 @@
    ]
   },
   {
-   "s": "META",
-   "n": "Meta Platforms, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "URI",
    "n": "United Rentals, Inc.",
    "sig": "obserwuj",
@@ -234,6 +211,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "MRSH",
+   "n": "Marsh",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -347,8 +335,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "META",
+   "n": "Meta Platforms, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -402,8 +390,18 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "EUNL.DE",
+   "n": "iShsIII-Core MSCI World U.ETF R",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "VWCE.DE",
+   "n": "Vanguard FTSE All-World U.ETF R",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -452,18 +450,8 @@
    ]
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "CIG.WA",
+   "n": "CIG C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -572,16 +560,6 @@
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "ACN",
    "n": "Accenture plc",
    "sig": "obserwuj",
@@ -592,23 +570,43 @@
    ]
   },
   {
-   "s": "HIG",
-   "n": "The Hartford Insurance Group, I",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Corporation",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "MLM",
+   "n": "Martin Marietta Materials, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
    ]
   },
   {
@@ -731,16 +729,6 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -1015,13 +1003,13 @@
    ]
   },
   {
-   "s": "MLM",
-   "n": "Martin Marietta Materials, Inc.",
+   "s": "SYY",
+   "n": "Sysco Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1076,20 +1064,34 @@
    ]
   },
   {
-   "s": "BA",
-   "n": "Boeing Company (The)",
+   "s": "HIG",
+   "n": "The Hartford Insurance Group, I",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "MTX.DE",
+   "n": "MTU Aero Engines AG           N",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
    "s": "TEAM",
@@ -1188,8 +1190,8 @@
    "why": []
   },
   {
-   "s": "CHRW",
-   "n": "C.H. Robinson Worldwide, Inc.",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1340,16 +1342,16 @@
    "why": []
   },
   {
-   "s": "VWCE.DE",
-   "n": "Vanguard FTSE All-World U.ETF R",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MCO",
-   "n": "Moody's Corporation",
+   "s": "BA",
+   "n": "Boeing Company (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1364,8 +1366,8 @@
    "why": []
   },
   {
-   "s": "EUNL.DE",
-   "n": "iShsIII-Core MSCI World U.ETF R",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1684,24 +1686,20 @@
    "why": []
   },
   {
-   "s": "WYNN",
-   "n": "Wynn Resorts, Limited",
+   "s": "CHRW",
+   "n": "C.H. Robinson Worldwide, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/3"
-   ]
+   "why": []
   },
   {
-   "s": "DASH",
-   "n": "DoorDash, Inc.",
+   "s": "MCO",
+   "n": "Moody's Corporation",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/2"
-   ]
+   "why": []
   },
   {
    "s": "TT",
@@ -1924,8 +1922,8 @@
    ]
   },
   {
-   "s": "MCI.WA",
-   "n": "MCI C.XWAR PLN",
+   "s": "DELL",
+   "n": "Dell Technologies Inc.",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -1934,13 +1932,23 @@
    ]
   },
   {
-   "s": "DELL",
-   "n": "Dell Technologies Inc.",
+   "s": "WYNN",
+   "n": "Wynn Resorts, Limited",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
    "why": [
-    "tu słabo: 0/1"
+    "tu słabo: 0/3"
+   ]
+  },
+  {
+   "s": "DASH",
+   "n": "DoorDash, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/2"
    ]
   }
  ],
@@ -2638,7 +2646,7 @@
   "DTG.DE": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-01"
+   "d": "2026-12-17"
   },
   "IFX.DE": {
    "w": 0,
@@ -3033,7 +3041,7 @@
   "MTX.DE": {
    "w": 1,
    "n": 2,
-   "d": "2026-12-15"
+   "d": "2026-12-17"
   },
   "MCI.WA": {
    "w": 0,
@@ -3471,65 +3479,8 @@
    "d": "2026-12-17"
   }
  },
- "nextId": 903,
+ "nextId": 908,
  "events": [
-  {
-   "id": 603,
-   "at": "2026-12-03T11:51:27.575593Z",
-   "s": "BRK-B",
-   "n": "Berkshire Hathaway Inc. New",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 575.9600219726562,
-   "h": "Korekta trwa (A). Strefa zakupu 556.01–559.61; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 604,
-   "at": "2026-12-03T11:51:27.575593Z",
-   "s": "BX",
-   "n": "Blackstone Inc.",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 122.48999786376953,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
-   "score": 1.5,
-   "wok": true,
-   "st": 100.71270332336425,
-   "t1": 163.88999938964844,
-   "t2": 229.8188872182563
-  },
-  {
-   "id": 605,
-   "at": "2026-12-03T11:51:27.575593Z",
-   "s": "CARR",
-   "n": "Carrier Global Corporation",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 54.630001068115234,
-   "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
-   "score": 0.0,
-   "wok": null
-  },
-  {
-   "id": 606,
-   "at": "2026-12-03T11:51:27.575593Z",
-   "s": "CHD",
-   "n": "Church & Dwight Company, Inc.",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 112.87000274658203,
-   "h": "Korekta trwa (A). Strefa zakupu 92.98–93.04; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 607,
-   "at": "2026-12-03T11:51:27.575593Z",
-   "s": "EXPD",
-   "n": "Expeditors International of Was",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 207.39999389648438,
-   "h": "Trwa wzrost - nie gonię ceny. Okazja pojawi się po korekcie trójfalowej do strefy 184.22–184.22."
-  },
   {
    "id": 608,
    "at": "2026-12-03T11:51:27.575593Z",
@@ -6919,6 +6870,56 @@
    "st": 35.54100151062012,
    "t1": 54.79999923706055,
    "t2": 63.00033304570775
+  },
+  {
+   "id": 903,
+   "at": "2026-12-17T13:09:22.998423Z",
+   "s": "BNP.WA",
+   "n": "BNP C.XWAR PLN",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 165.1999969482422,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 904,
+   "at": "2026-12-17T13:09:22.998423Z",
+   "s": "ELT.WA",
+   "n": "ELT C.XWAR PLN",
+   "t": "neg",
+   "why": "trend spadkowy",
+   "p": 62.95000076293945,
+   "h": "Trend spadkowy - niższe szczyty i dołki. Nie kupuję, dopóki nie pojawi się impuls 5 fal w górę."
+  },
+  {
+   "id": 905,
+   "at": "2026-12-17T13:09:22.998423Z",
+   "s": "OPL.WA",
+   "n": "OPL C.XWAR PLN",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 18.25,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 906,
+   "at": "2026-12-17T13:09:22.998423Z",
+   "s": "PEO.WA",
+   "n": "PEO C.XWAR PLN",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 229.8000030517578,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 907,
+   "at": "2026-12-17T13:09:22.998423Z",
+   "s": "PZU.WA",
+   "n": "PZU C.XWAR PLN",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 65.0199966430664,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
   }
  ],
  "sig": {
@@ -7457,7 +7458,7 @@
   "DB1.DE": "czekaj",
   "DBK.DE": "czekaj",
   "DHL.DE": "czekaj",
-  "DTG.DE": "czekaj",
+  "DTG.DE": "obserwuj",
   "DTE.DE": "obserwuj",
   "ENR.DE": "obserwuj",
   "EOAN.DE": "nie",
@@ -7471,7 +7472,7 @@
   "IFX.DE": "obserwuj",
   "MBG.DE": "nie",
   "MRK.DE": "czekaj",
-  "MTX.DE": "czekaj",
+  "MTX.DE": "obserwuj",
   "MUV2.DE": "nie",
   "QIA.DE": "czekaj",
   "PAH3.DE": "nie",
@@ -7504,13 +7505,13 @@
   "BFT.WA": "czekaj",
   "BIO.WA": "nie",
   "BHW.WA": "czekaj",
-  "BNP.WA": "czekaj",
+  "BNP.WA": "uwaga",
   "BOS.WA": "obserwuj",
   "BRS.WA": "nie",
   "CAR.WA": "czekaj",
   "CDR.WA": "czekaj",
   "CLN.WA": "nie",
-  "CIG.WA": "kup",
+  "CIG.WA": "obserwuj",
   "COG.WA": "nie",
   "CPS.WA": "nie",
   "CRI.WA": "czekaj",
@@ -7521,7 +7522,7 @@
   "DVL.WA": "czekaj",
   "EAT.WA": "nie",
   "ECH.WA": "czekaj",
-  "ELT.WA": "czekaj",
+  "ELT.WA": "nie",
   "ENA.WA": "nie",
   "ENT.WA": "nie",
   "ERB.WA": "nie",
@@ -7544,7 +7545,7 @@
   "MAB.WA": "nie",
   "MBK.WA": "czekaj",
   "MBR.WA": "czekaj",
-  "MCI.WA": "obserwuj",
+  "MCI.WA": "czekaj",
   "MDG.WA": "nie",
   "MIL.WA": "obserwuj",
   "MLS.WA": "nie",
@@ -7553,13 +7554,13 @@
   "MRC.WA": "nie",
   "NEU.WA": "czekaj",
   "OND.WA": "nie",
-  "OPL.WA": "czekaj",
+  "OPL.WA": "uwaga",
   "PBX.WA": "nie",
   "OPN.WA": "czekaj",
   "PCO.WA": "czekaj",
   "PCR.WA": "nie",
   "PEN.WA": "nie",
-  "PEO.WA": "czekaj",
+  "PEO.WA": "uwaga",
   "PEP.WA": "nie",
   "PGE.WA": "czekaj",
   "PHN.WA": "nie",
@@ -7567,7 +7568,7 @@
   "PLW.WA": "nie",
   "PKO.WA": "czekaj",
   "PXM.WA": "czekaj",
-  "PZU.WA": "czekaj",
+  "PZU.WA": "uwaga",
   "QRS.WA": "czekaj",
   "RBW.WA": "obserwuj",
   "RVU.WA": "nie",
@@ -8511,7 +8512,7 @@
   "AGO.WA|neg": "2026-11-19T08:39:17.729431Z",
   "MDG.WA|neg": "2026-11-19T08:39:17.729431Z",
   "MRB.WA|pos": "2026-11-19T08:39:17.729431Z",
-  "PZU.WA|neg": "2026-12-08T08:23:48.630756Z",
+  "PZU.WA|neg": "2026-12-17T13:09:22.998423Z",
   "AMD|neg": "2026-11-19T17:38:27.262817Z",
   "AON|neg": "2026-12-11T16:49:23.761421Z",
   "CAH|neg": "2026-11-19T17:38:27.262817Z",
@@ -8646,7 +8647,7 @@
   "LLY|pos": "2026-12-16T18:17:18.984813Z",
   "VTRS|pos": "2026-12-03T11:51:27.575593Z",
   "G24.DE|pos": "2026-12-03T11:51:27.575593Z",
-  "OPL.WA|neg": "2026-12-15T15:43:35.910903Z",
+  "OPL.WA|neg": "2026-12-17T13:09:22.998423Z",
   "ABT|neg": "2026-12-04T07:26:46.189581Z",
   "AFL|pos": "2026-12-04T07:26:46.189581Z",
   "DXCM|neg": "2026-12-04T07:26:46.189581Z",
@@ -8755,6 +8756,9 @@
   "EIX|pos": "2026-12-17T00:20:04.462320Z",
   "LYB|neg": "2026-12-17T00:20:04.462320Z",
   "NOC|pos": "2026-12-17T00:20:04.462320Z",
-  "PPG|kup": "2026-12-17T00:20:04.462320Z"
+  "PPG|kup": "2026-12-17T00:20:04.462320Z",
+  "BNP.WA|neg": "2026-12-17T13:09:22.998423Z",
+  "ELT.WA|neg": "2026-12-17T13:09:22.998423Z",
+  "PEO.WA|neg": "2026-12-17T13:09:22.998423Z"
  }
 }
