@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:50:45.328578Z",
+ "updated": "2026-12-20T17:59:25.169649Z",
  "top": [
   {
    "s": "LDOS",
@@ -201,25 +201,25 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "WM",
-   "n": "Waste Management, Inc.",
+   "s": "LLY",
+   "n": "Eli Lilly and Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/4"
+    "tu działało 1/2"
    ]
   },
   {
@@ -234,14 +234,14 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -355,14 +355,14 @@
    ]
   },
   {
-   "s": "LLY",
-   "n": "Eli Lilly and Company",
+   "s": "WM",
+   "n": "Waste Management, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/4"
    ]
   },
   {
@@ -452,8 +452,8 @@
    ]
   },
   {
-   "s": "KR",
-   "n": "Kroger Company (The)",
+   "s": "EUNL.DE",
+   "n": "iShsIII-Core MSCI World U.ETF R",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -502,8 +502,8 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -642,8 +642,8 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -652,8 +652,8 @@
    ]
   },
   {
-   "s": "EUNL.DE",
-   "n": "iShsIII-Core MSCI World U.ETF R",
+   "s": "KR",
+   "n": "Kroger Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -662,8 +662,8 @@
    ]
   },
   {
-   "s": "HIG",
-   "n": "The Hartford Insurance Group, I",
+   "s": "NWSA",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -672,13 +672,13 @@
    ]
   },
   {
-   "s": "DVN",
-   "n": "Devon Energy Corporation",
+   "s": "SYY",
+   "n": "Sysco Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -712,8 +712,8 @@
    ]
   },
   {
-   "s": "NWSA",
-   "n": "News Corporation",
+   "s": "HIG",
+   "n": "The Hartford Insurance Group, I",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1026,13 +1026,13 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Corporation",
+   "s": "DVN",
+   "n": "Devon Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1306,8 +1306,8 @@
    "why": []
   },
   {
-   "s": "TPR",
-   "n": "Tapestry, Inc.",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1330,8 +1330,8 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "IVZ",
+   "n": "Invesco Ltd",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1618,16 +1618,16 @@
    "why": []
   },
   {
-   "s": "IVZ",
-   "n": "Invesco Ltd",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "TPR",
+   "n": "Tapestry, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
