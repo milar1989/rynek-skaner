@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:34:07.790431Z",
+ "updated": "2026-12-22T10:43:51.011531Z",
  "top": [
   {
    "s": "LDOS",
@@ -188,19 +188,18 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
+   "sig": "kup",
+   "score": 0.5,
+   "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
+    "tydzień potwierdza"
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -210,14 +209,14 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
+   "s": "WM",
+   "n": "Waste Management, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/4"
    ]
   },
   {
@@ -243,14 +242,14 @@
    ]
   },
   {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 3/3"
    ]
   },
   {
@@ -364,14 +363,14 @@
    ]
   },
   {
-   "s": "WM",
-   "n": "Waste Management, Inc.",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/4"
+    "tu działało 1/1"
    ]
   },
   {
@@ -419,13 +418,14 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -459,8 +459,8 @@
    ]
   },
   {
-   "s": "OKE",
-   "n": "ONEOK, Inc.",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -509,8 +509,8 @@
    ]
   },
   {
-   "s": "SHW",
-   "n": "Sherwin-Williams Company (The)",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -629,16 +629,6 @@
    ]
   },
   {
-   "s": "CIG.WA",
-   "n": "CIG C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "FDS",
    "n": "FactSet Research Systems Inc.",
    "sig": "obserwuj",
@@ -659,8 +649,8 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "SHW",
+   "n": "Sherwin-Williams Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -669,23 +659,13 @@
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "OKE",
+   "n": "ONEOK, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 3/3"
-   ]
-  },
-  {
-   "s": "HIG",
-   "n": "The Hartford Insurance Group, I",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -696,6 +676,16 @@
    "wok": null,
    "why": [
     "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "DOW",
+   "n": "Dow Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -1032,13 +1022,13 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 3/3"
    ]
   },
   {
@@ -1116,28 +1106,35 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "HIG",
+   "n": "The Hartford Insurance Group, I",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
    "s": "GLW",
@@ -1190,14 +1187,6 @@
   {
    "s": "AMAT",
    "n": "Applied Materials, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "PKN.WA",
-   "n": "PKN C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1276,16 +1265,16 @@
    "why": []
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "Q",
-   "n": "Qnity Electronics, Inc.",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1332,8 +1321,8 @@
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1604,24 +1593,20 @@
    "why": []
   },
   {
-   "s": "CVS",
-   "n": "CVS Health Corporation",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
-   "s": "MLM",
-   "n": "Martin Marietta Materials, Inc.",
+   "s": "Q",
+   "n": "Qnity Electronics, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "WYNN",
@@ -1804,8 +1789,8 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "CVS",
+   "n": "CVS Health Corporation",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -1831,6 +1816,16 @@
    "wok": null,
    "why": [
     "tu słabo: 1/4"
+   ]
+  },
+  {
+   "s": "MLM",
+   "n": "Martin Marietta Materials, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
    ]
   }
  ],
@@ -2563,7 +2558,7 @@
   "CPS.WA": {
    "w": 1,
    "n": 1,
-   "d": "2026-12-21"
+   "d": "2026-12-22"
   },
   "DAT.WA": {
    "w": 0,
@@ -7433,14 +7428,14 @@
   "BIO.WA": "nie",
   "BHW.WA": "czekaj",
   "BNP.WA": "uwaga",
-  "BOS.WA": "obserwuj",
+  "BOS.WA": "kup",
   "BRS.WA": "nie",
   "CAR.WA": "czekaj",
   "CDR.WA": "czekaj",
   "CLN.WA": "nie",
-  "CIG.WA": "obserwuj",
+  "CIG.WA": "czekaj",
   "COG.WA": "nie",
-  "CPS.WA": "nie",
+  "CPS.WA": "obserwuj",
   "CRI.WA": "obserwuj",
   "DAT.WA": "nie",
   "DNP.WA": "obserwuj",
@@ -7481,7 +7476,7 @@
   "MRC.WA": "nie",
   "NEU.WA": "czekaj",
   "OND.WA": "nie",
-  "OPL.WA": "czekaj",
+  "OPL.WA": "uwaga",
   "PBX.WA": "nie",
   "OPN.WA": "czekaj",
   "PCO.WA": "czekaj",
@@ -7491,7 +7486,7 @@
   "PEP.WA": "nie",
   "PGE.WA": "czekaj",
   "PHN.WA": "nie",
-  "PKN.WA": "obserwuj",
+  "PKN.WA": "czekaj",
   "PLW.WA": "nie",
   "PKO.WA": "czekaj",
   "PXM.WA": "czekaj",
