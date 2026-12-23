@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:40:52.740896Z",
+ "updated": "2026-12-23T21:36:11.241308Z",
  "top": [
   {
    "s": "LDOS",
@@ -197,25 +197,25 @@
    ]
   },
   {
-   "s": "CNC",
-   "n": "Centene Corporation",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
    ]
   },
   {
@@ -241,14 +241,14 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
+   "s": "CNC",
+   "n": "Centene Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -362,14 +362,14 @@
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -457,8 +457,8 @@
    ]
   },
   {
-   "s": "DOC",
-   "n": "Healthpeak Properties, Inc.",
+   "s": "BRO",
+   "n": "Brown & Brown, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -507,8 +507,8 @@
    ]
   },
   {
-   "s": "VMRK",
-   "n": "Vivmark Residential",
+   "s": "OKE",
+   "n": "ONEOK, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -647,8 +647,8 @@
    ]
   },
   {
-   "s": "OKE",
-   "n": "ONEOK, Inc.",
+   "s": "VMRK",
+   "n": "Vivmark Residential",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -657,23 +657,13 @@
    ]
   },
   {
-   "s": "BRO",
-   "n": "Brown & Brown, Inc.",
+   "s": "DOC",
+   "n": "Healthpeak Properties, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
    ]
   },
   {
@@ -684,6 +674,17 @@
    "wok": null,
    "why": [
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1014,14 +1015,13 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1263,8 +1263,8 @@
    "why": []
   },
   {
-   "s": "EEM",
-   "n": "iShares MSCI Emerging Index Fun",
+   "s": "WFC",
+   "n": "Wells Fargo & Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1287,8 +1287,8 @@
    "why": []
   },
   {
-   "s": "BAC",
-   "n": "Bank of America Corporation",
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1559,16 +1559,16 @@
    "why": []
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "BAC",
+   "n": "Bank of America Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
+   "s": "EEM",
+   "n": "iShares MSCI Emerging Index Fun",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
