@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:51:15.957169Z",
+ "updated": "2026-12-24T15:56:14.869958Z",
  "top": [
   {
    "s": "LDOS",
@@ -122,15 +122,15 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "kup",
    "score": 2.5,
-   "wok": false,
+   "wok": true,
    "why": [
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -182,15 +182,15 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -274,6 +274,17 @@
    ]
   },
   {
+   "s": "ACN",
+   "n": "Accenture plc",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "PKG",
    "n": "Packaging Corporation of Americ",
    "sig": "kup",
@@ -335,17 +346,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
    ]
   },
   {
@@ -503,8 +503,19 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -513,18 +524,8 @@
    ]
   },
   {
-   "s": "OKE",
-   "n": "ONEOK, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -633,8 +634,8 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -653,8 +654,8 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "OKE",
+   "n": "ONEOK, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -753,8 +754,18 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -763,24 +774,13 @@
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "MTX.DE",
-   "n": "MTU Aero Engines AG           N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -876,8 +876,8 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1050,13 +1050,13 @@
    ]
   },
   {
-   "s": "CPS.WA",
-   "n": "CPS C.XWAR PLN",
+   "s": "MTX.DE",
+   "n": "MTU Aero Engines AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1141,12 +1141,15 @@
    ]
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "IVZ",
@@ -1197,14 +1200,6 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
    "s": "WFC",
    "n": "Wells Fargo & Company",
    "sig": "obserwuj",
@@ -1229,8 +1224,8 @@
    "why": []
   },
   {
-   "s": "^GSPC",
-   "n": "S&P 500",
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1285,8 +1280,8 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1509,30 +1504,28 @@
    "why": []
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HOOD",
-   "n": "Robinhood Markets, Inc.",
+   "s": "^GSPC",
+   "n": "S&P 500",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/2"
-   ]
+   "why": []
   },
   {
    "s": "STX",
@@ -1732,6 +1725,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "HOOD",
+   "n": "Robinhood Markets, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/2"
    ]
   }
  ],
@@ -2554,7 +2557,7 @@
   "BX": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-23"
+   "d": "2026-12-24"
   },
   "MCD": {
    "w": 0,
@@ -3970,7 +3973,7 @@
    97.1784
   ],
   "ACN": [
-   "trzymaj",
+   "dokup",
    208.524
   ],
   "ADBE": [
@@ -4026,7 +4029,7 @@
    75.5766
   ],
   "ALLE": [
-   "trzymaj",
+   "rozwaz",
    175.2
   ],
   "AMCR": [
@@ -4222,7 +4225,7 @@
    69.4188
   ],
   "BX": [
-   "rozwaz",
+   "trzymaj",
    105.811
   ],
   "BXP": [
@@ -6034,23 +6037,8 @@
    78.804
   ]
  },
- "nextId": 1054,
+ "nextId": 1055,
  "events": [
-  {
-   "id": 754,
-   "at": "2026-12-11T16:49:23.761421Z",
-   "s": "HCA",
-   "n": "HCA Healthcare, Inc.",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 482.3800048828125,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
-   "score": 2.5,
-   "wok": true,
-   "st": 444.341686706543,
-   "t1": 521.47998046875,
-   "t2": 604.655300472323
-  },
   {
    "id": 755,
    "at": "2026-12-11T16:49:23.761421Z",
@@ -9572,6 +9560,18 @@
    "why": "poprawa",
    "p": 159.27000427246094,
    "h": "Korekta trwa (A). Strefa zakupu 145.32–145.50; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 1054,
+   "at": "2026-12-24T15:56:14.869958Z",
+   "s": "BX",
+   "n": "Blackstone Inc.",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 115.2249984741211,
+   "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
+   "score": 0.5,
+   "wok": null
   }
  ],
  "sig": {
@@ -9592,7 +9592,7 @@
   "ACGL": "obserwuj",
   "ABT": "nie",
   "ADBE": "nie",
-  "ACN": "obserwuj",
+  "ACN": "kup",
   "ADI": "obserwuj",
   "ADM": "uwaga",
   "ADP": "czekaj",
@@ -9609,7 +9609,7 @@
   "ALGN": "nie",
   "ALB": "obserwuj",
   "ALL": "czekaj",
-  "ALLE": "czekaj",
+  "ALLE": "uwaga",
   "AMAT": "obserwuj",
   "AMD": "nie",
   "AMCR": "nie",
@@ -9657,7 +9657,7 @@
   "BSX": "nie",
   "BRO": "obserwuj",
   "BXP": "kup",
-  "BX": "nie",
+  "BX": "obserwuj",
   "C": "czekaj",
   "CARR": "nie",
   "CAH": "czekaj",
@@ -9672,7 +9672,7 @@
   "CF": "obserwuj",
   "CEG": "nie",
   "CHD": "czekaj",
-  "CFG": "obserwuj",
+  "CFG": "czekaj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
   "CIEN": "obserwuj",
@@ -10954,7 +10954,7 @@
  },
  "last": {
   "AJG|pos": "2026-12-16T18:17:18.984813Z",
-  "BX|pos": "2026-12-23T02:49:38.015960Z",
+  "BX|pos": "2026-12-24T15:56:14.869958Z",
   "MCD|pos": "2026-12-11T16:49:23.761421Z",
   "NEU.WA|pos": "2026-11-08T07:16:09.180555Z",
   "ETH-USD|pos": "2026-11-08T22:26:54.097401Z",
