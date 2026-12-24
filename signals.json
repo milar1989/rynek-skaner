@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:51:14.478598Z",
+ "updated": "2026-12-24T16:56:25.647313Z",
  "top": [
   {
    "s": "LDOS",
@@ -109,14 +109,14 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -181,14 +181,14 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -229,6 +229,17 @@
    ]
   },
   {
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "JCI",
    "n": "Johnson Controls International ",
    "sig": "kup",
@@ -240,24 +251,23 @@
    ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 1.5,
-   "wok": true,
+   "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
-   "score": 1.5,
+   "score": 0.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "tydzień potwierdza"
    ]
   },
@@ -336,17 +346,6 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
    "s": "UNP",
    "n": "Union Pacific Corporation",
    "sig": "obserwuj",
@@ -358,8 +357,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -490,8 +489,8 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -501,18 +500,19 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "VWCE.DE",
+   "n": "Vanguard FTSE All-World U.ETF R",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -651,8 +651,8 @@
    ]
   },
   {
-   "s": "VWCE.DE",
-   "n": "Vanguard FTSE All-World U.ETF R",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -761,18 +761,19 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "IR",
+   "n": "Ingersoll Rand Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -873,14 +874,13 @@
    ]
   },
   {
-   "s": "IR",
-   "n": "Ingersoll Rand Inc.",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1046,8 +1046,8 @@
    ]
   },
   {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1221,8 +1221,8 @@
    "why": []
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1277,8 +1277,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "DTE",
+   "n": "DTE Energy Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1501,16 +1501,8 @@
    "why": []
   },
   {
-   "s": "DTE",
-   "n": "DTE Energy Company",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1519,6 +1511,14 @@
   {
    "s": "^GSPC",
    "n": "S&P 500",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3970,7 +3970,7 @@
    97.1784
   ],
   "ACN": [
-   "trzymaj",
+   "dokup",
    208.524
   ],
   "ADBE": [
@@ -6034,18 +6034,8 @@
    78.804
   ]
  },
- "nextId": 1056,
+ "nextId": 1057,
  "events": [
-  {
-   "id": 756,
-   "at": "2026-12-11T16:49:23.761421Z",
-   "s": "KR",
-   "n": "Kroger Company (The)",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 67.375,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
   {
    "id": 757,
    "at": "2026-12-11T16:49:23.761421Z",
@@ -9569,6 +9559,21 @@
    "why": "scenariusz zanegowany",
    "p": 115.04000091552734,
    "h": "Cena poniżej 115.08 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
+  },
+  {
+   "id": 1056,
+   "at": "2026-12-24T16:56:25.647313Z",
+   "s": "ACN",
+   "n": "Accenture plc",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 224.17999267578125,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i młotek przy dołku C. Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 1.5,
+   "wok": false,
+   "st": 208.52370483398437,
+   "t1": 245.1300048828125,
+   "t2": 323.5686946074624
   }
  ],
  "sig": {
@@ -9589,7 +9594,7 @@
   "ACGL": "obserwuj",
   "ABT": "nie",
   "ADBE": "nie",
-  "ACN": "obserwuj",
+  "ACN": "kup",
   "ADI": "obserwuj",
   "ADM": "uwaga",
   "ADP": "czekaj",
@@ -11445,7 +11450,7 @@
   "XOM|kup": "2026-12-22T17:42:42.334456Z",
   "EL|pos": "2026-12-23T02:49:38.015960Z",
   "SBAC|neg": "2026-12-23T02:49:38.015960Z",
-  "ACN|kup": "2026-12-23T16:40:52.740896Z",
+  "ACN|kup": "2026-12-24T16:56:25.647313Z",
   "IRM|neg": "2026-12-24T13:26:27.643963Z",
   "AOS|kup": "2026-12-24T14:31:17.269966Z",
   "CINF|kup": "2026-12-24T14:31:17.269966Z",
