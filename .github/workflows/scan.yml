@@ -26,8 +26,7 @@ jobs:
             git add signals.json
             git commit -q -m "skan $(date -u +%Y-%m-%dT%H:%MZ)"
             git push -q
-            if [ "${{ steps.scan.outputs.events }}" != "0" ]; then
-              curl -s -X POST -H 'Content-Type: application/json' \
-                -d "{\"sha\":\"$(git rev-parse HEAD)\"}" https://oszczednosci.myhome-jagatowo.pl/api/notify
-            fi
           fi
+          # zawsze: aplikacja sama decyduje - mocny KUP od razu, raz dziennie po sesji podsumowanie
+          curl -s -X POST -H 'Content-Type: application/json' \
+            -d "{\"sha\":\"$(git rev-parse HEAD)\"}" https://oszczednosci.myhome-jagatowo.pl/api/notify
