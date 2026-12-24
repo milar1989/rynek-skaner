@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:06:16.290014Z",
+ "updated": "2026-12-24T17:11:12.749096Z",
  "top": [
   {
    "s": "LDOS",
@@ -109,14 +109,14 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "BRO",
+   "n": "Brown & Brown, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -193,14 +193,14 @@
    ]
   },
   {
-   "s": "BRO",
-   "n": "Brown & Brown, Inc.",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -241,17 +241,6 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "JCI",
    "n": "Johnson Controls International ",
    "sig": "kup",
@@ -259,6 +248,17 @@
    "wok": true,
    "why": [
     "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
     "tydzień potwierdza"
    ]
   },
@@ -274,13 +274,13 @@
    ]
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
    "why": [
-    "duże ruchy (szeroki stop)",
+    "wyraźnie nad średnią 200 sesji",
     "tydzień potwierdza"
    ]
   },
@@ -293,16 +293,6 @@
    "why": [
     "tu działało 1/2",
     "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
-   "sig": "kup",
-   "score": 0.5,
-   "wok": true,
-   "why": [
-    "tydzień potwierdza"
    ]
   },
   {
@@ -358,14 +348,14 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "TRV",
+   "n": "The Travelers Companies, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -391,8 +381,8 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -523,8 +513,8 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -534,19 +524,19 @@
    ]
   },
   {
-   "s": "TRV",
-   "n": "The Travelers Companies, Inc.",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -555,8 +545,8 @@
    ]
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -647,16 +637,6 @@
   {
    "s": "OKE",
    "n": "ONEOK, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -795,6 +775,26 @@
    ]
   },
   {
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "F",
+   "n": "Ford Motor Company",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/3"
+   ]
+  },
+  {
    "s": "IR",
    "n": "Ingersoll Rand Inc.",
    "sig": "obserwuj",
@@ -896,16 +896,6 @@
    "wok": null,
    "why": [
     "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
    ]
   },
   {
@@ -1061,16 +1051,6 @@
    ]
   },
   {
-   "s": "F",
-   "n": "Ford Motor Company",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/3"
-   ]
-  },
-  {
    "s": "CF",
    "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
@@ -1152,6 +1132,17 @@
    ]
   },
   {
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
+  },
+  {
    "s": "LYB",
    "n": "LyondellBasell Industries NV",
    "sig": "obserwuj",
@@ -1162,15 +1153,20 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
+   "why": []
+  },
+  {
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "EFX",
@@ -1229,8 +1225,8 @@
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "^GSPC",
+   "n": "S&P 500",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1293,8 +1289,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1509,16 +1505,8 @@
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "^GSPC",
-   "n": "S&P 500",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1527,6 +1515,14 @@
   {
    "s": "HUBB",
    "n": "Hubbell Inc",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3950,7 +3946,7 @@
    74.8143
   ],
   "SI=F": [
-   "sprzedaj",
+   "rozwaz",
    40.3524
   ],
   "GC=F": [
@@ -4134,7 +4130,7 @@
    167.993
   ],
   "AWK": [
-   "rozwaz",
+   "trzymaj",
    149.124
   ],
   "AZO": [
@@ -4534,7 +4530,7 @@
    122.077
   ],
   "ECHO": [
-   "dokup",
+   "trzymaj",
    78.804
   ],
   "EBAY": [
@@ -4690,7 +4686,7 @@
    45.4212
   ],
   "FICO": [
-   "sprzedaj",
+   "rozwaz",
    598.95
   ],
   "FIS": [
@@ -5686,7 +5682,7 @@
    645.391
   ],
   "TGT": [
-   "trzymaj",
+   "rozwaz",
    155.43
   ],
   "TJX": [
@@ -6042,18 +6038,8 @@
    78.804
   ]
  },
- "nextId": 1059,
+ "nextId": 1060,
  "events": [
-  {
-   "id": 759,
-   "at": "2026-12-11T16:49:23.761421Z",
-   "s": "MTD",
-   "n": "Mettler-Toledo International, I",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 1690.06005859375,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
   {
    "id": 760,
    "at": "2026-12-11T16:49:23.761421Z",
@@ -9587,6 +9573,16 @@
    "st": 69.41880271911621,
    "t1": 78.87999725341797,
    "t2": 88.12815082387566
+  },
+  {
+   "id": 1059,
+   "at": "2026-12-24T17:11:12.749096Z",
+   "s": "AWK",
+   "n": "American Water Works Company, I",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 153.43499755859375,
+   "h": "Korekta trwa (A). Strefa zakupu 143.04–143.04; kupuję dopiero po A-B-C i impulsie w górę."
   }
  ],
  "sig": {
@@ -9644,7 +9640,7 @@
   "APD": "obserwuj",
   "ARES": "kup",
   "AXON": "nie",
-  "AWK": "uwaga",
+  "AWK": "czekaj",
   "AVGO": "nie",
   "ATO": "obserwuj",
   "AVY": "obserwuj",
@@ -9750,7 +9746,7 @@
   "DXCM": "obserwuj",
   "EBAY": "czekaj",
   "DVN": "czekaj",
-  "ECHO": "kup",
+  "ECHO": "obserwuj",
   "ECL": "obserwuj",
   "ED": "czekaj",
   "ELV": "obserwuj",
@@ -10031,7 +10027,7 @@
   "TEL": "nie",
   "TER": "obserwuj",
   "TFC": "czekaj",
-  "TGT": "czekaj",
+  "TGT": "uwaga",
   "TJX": "obserwuj",
   "TMO": "czekaj",
   "TMUS": "nie",
@@ -11456,7 +11452,7 @@
   "MNC.WA|pos": "2026-12-21T15:45:53.102139Z",
   "AWK|neg": "2026-12-24T13:26:27.643963Z",
   "MNC.WA|kup": "2026-12-22T03:34:07.790431Z",
-  "AWK|pos": "2026-12-22T17:42:42.334456Z",
+  "AWK|pos": "2026-12-24T17:11:12.749096Z",
   "EL|neg": "2026-12-22T17:42:42.334456Z",
   "LLY|kup": "2026-12-22T17:42:42.334456Z",
   "SBAC|pos": "2026-12-22T17:42:42.334456Z",
