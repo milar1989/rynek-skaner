@@ -914,21 +914,27 @@ HoldAdvice holdingAdvice(Analysis a, {double? entry}) {
         '${zone == null ? '' : ' Odkupić można taniej w strefie ${_p(zone.lo)}–${_p(zone.hi)}, gdy pojawi się sygnał KUP.'}',
         stop: entry, target: zone?.mid);
   }
+  // Test na 689 walorach (2021-2026): po radach „sprzedaj” cena przez kolejne 60 sesji średnio NIE spadała
+  // (+4,0-4,6% wobec +2,3-3,4% w dowolnym dniu) - rady opisują słaby wykres i podają stop, a nie każą sprzedawać od razu.
+  const noPanic = ' W teście po takim odczycie cena średnio nie spadała - nie sprzedawaj w panice, tylko trzymaj się stopu.';
+  final exitTxt = stop == null
+      ? ' Ustal poziom wyjścia (np. ostatni dołek) i sprzedaj dopiero, gdy zamknięcie dnia spadnie poniżej.'
+      : ' Wyjście: sprzedaj, gdy zamknięcie dnia spadnie pod ${_p(stop)} (ostatni dołek); do tego czasu nie ma powodu się spieszyć.';
   switch (a.signal) {
     case Signal.ostrzezenie:
-      return HoldAdvice(HoldAction.rozwaz, 'ROZWAŻ SPRZEDAŻ',
-          'Wypadek z klina po wzrostach - ryzyko końca trendu. Ogranicz ryzyko: sprzedaj część (np. połowę), resztę chroń stopem.$pnlTxt$stopTxt',
+      return HoldAdvice(HoldAction.rozwaz, 'OSTROŻNIE - PILNUJ STOPU',
+          'Wypadek z klina po wzrostach - możliwy koniec trendu. Jeśli masz duży zysk, możesz zrealizować część; resztę chroń stopem.'
+          '$pnlTxt$exitTxt$noPanic',
           stop: stop, target: res);
     case Signal.nieKupuj:
       if (bouncing && res != null) {
-        return HoldAdvice(HoldAction.rozwaz, 'SPRZEDAJ NA ODBICIU',
-            'Scenariusz wzrostowy zanegowany, trwa odbicie. Odbicie to dobre miejsce na wyjście - rozważ sprzedaż przy oporze ${_p(res)}, '
-            'zanim cena wróci w dół.$pnlTxt$stopTxt',
+        return HoldAdvice(HoldAction.rozwaz, 'SŁABY WYKRES - PILNUJ STOPU',
+            'Scenariusz wzrostowy zanegowany, trwa odbicie do oporu ${_p(res)}. Jeśli chcesz zmniejszyć pozycję, opór to lepsze miejsce niż dołek.'
+            '$pnlTxt$exitTxt$noPanic',
             stop: stop, target: res);
       }
-      return HoldAdvice(HoldAction.sprzedaj, 'SPRZEDAJ / CIASNY STOP',
-          'Trend spadkowy albo scenariusz zanegowany - analiza nie widzi powodu, żeby trzymać.$pnlTxt'
-          '${stop == null ? ' Sprzedaj albo ustaw stop tuż pod bieżącą ceną.' : stopTxt}$resTxt',
+      return HoldAdvice(HoldAction.sprzedaj, 'SŁABY WYKRES - PILNUJ STOPU',
+          'Trend spadkowy albo scenariusz zanegowany - analiza nie widzi tu sygnału do dokupienia.$pnlTxt$exitTxt$noPanic$resTxt',
           stop: stop, target: res);
     case Signal.kup:
       return HoldAdvice(HoldAction.dokup, 'TRZYMAJ (MOŻNA DOKUPIĆ)',

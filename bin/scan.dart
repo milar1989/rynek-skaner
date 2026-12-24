@@ -64,6 +64,8 @@ Future<void> main(List<String> args) async {
   final lastEv = Map<String, String>.from(prev['last'] ?? {});
   // historia reguł na walorze (liczona raz dziennie) i ranking „warte uwagi”
   final hist = {for (final e in Map<String, dynamic>.from(prev['hist'] ?? {}).entries) e.key: Map<String, dynamic>.from(e.value)};
+  // rada dla posiadacza (bez ceny zakupu): [rada, poziom wyjścia] - telefon pokazuje ją tylko dla Twoich walorów
+  final adv = {for (final e in Map<String, dynamic>.from(prev['adv'] ?? {}).entries) e.key: e.value};
   final top = {for (final e in prev['top'] ?? []) (e as Map)['s'] as String: Map<String, dynamic>.from(e)};
   final events = [for (final e in prev['events'] ?? []) Map<String, dynamic>.from(e)];
   var nextId = (prev['nextId'] as num?)?.toInt() ?? 1;
@@ -80,6 +82,8 @@ Future<void> main(List<String> args) async {
       if (d == null || d.candles.length < 120) continue;
       ok++;
       final a = analyze(d.candles);
+      final ha = holdingAdvice(a);
+      adv[s] = [ha.action.name, if (ha.stop != null) double.parse(ha.stop!.toStringAsPrecision(6))];
       final now2 = _names[a.signal]!;
       final was = sig[s];
       sig[s] = now2;
@@ -147,6 +151,7 @@ Future<void> main(List<String> args) async {
     'updated': now.toIso8601String(),
     'top': ranked,
     'hist': hist,
+    'adv': adv,
     'nextId': nextId,
     'events': events,
     'sig': sig,
@@ -157,7 +162,8 @@ Future<void> main(List<String> args) async {
   final changed = added.isNotEmpty ||
       jsonEncode(prev['sig']) != jsonEncode(sig) ||
       jsonEncode(prev['seen']) != jsonEncode(seen) ||
-      jsonEncode(prev['top']) != jsonEncode(ranked);
+      jsonEncode(prev['top']) != jsonEncode(ranked) ||
+      jsonEncode(prev['adv']) != jsonEncode(adv);
   if (changed) f.writeAsStringSync(const JsonEncoder.withIndent(' ').convert(out));
   File(Platform.environment['GITHUB_OUTPUT'] ?? '/dev/null').writeAsStringSync('events=${added.length}\n', mode: FileMode.append);
 }
