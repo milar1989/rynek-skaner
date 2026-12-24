@@ -699,6 +699,8 @@ Analysis analyze(List<Candle> cs, {double minReward = 1.0, List<int> sizeTiers =
     for (final e in extra.all.entries) {
       checks.add(Check(e.value, e.key));
     }
+    // opis z teorii fal (typ korekty, MACD 5/34) - tylko informacja, nie zmienia sygnału ani oceny (docs/metoda.md, sekcja 9)
+    checks.addAll(elliottNotes(cs, topP, a, b, cLow));
     final n = extra.all.values.where((v) => v).length;
     final size = sizeTiers[min(n, sizeTiers.length - 1)];
     if (tp1 == null || up <= tp1) {
@@ -762,6 +764,39 @@ double? trendAverage(List<Candle> cs) {
   final n = _smaLen(cs);
   if (cs.length < n) return null;
   return cs.sublist(cs.length - n).fold(0.0, (s, c) => s + c.c) / n;
+}
+
+List<double> _ema(List<double> x, int n) {
+  final k = 2 / (n + 1);
+  final out = <double>[];
+  for (final v in x) {
+    out.add(out.isEmpty ? v : v * k + out.last * (1 - k));
+  }
+  return out;
+}
+
+/// Typ korekty A-B-C i MACD 5/34 w korekcie - opis według teorii fal Elliotta (docs/metoda.md, sekcja 9).
+/// Zygzak: B znosi mniej niż 90% fali A; płaska: co najmniej 90%. MACD 5/34 pod zerem w czasie korekty to minimalny
+/// warunek, że korekta osiągnęła swój zakres. Test na 689 walorach: pojedyncze sygnały z tymi cechami nieco lepsze,
+/// ale bot z nimi (filtr albo pierwszeństwo) bez stałej poprawy - dlatego tylko informacja.
+List<Check> elliottNotes(List<Candle> cs, Pivot top, Pivot? a, Pivot? b, Pivot? c) {
+  if (a == null || b == null || c == null || c.i <= top.i || c.i >= cs.length) return const [];
+  final lenA = top.price - a.price;
+  if (lenA <= 0) return const [];
+  final bRet = (b.price - a.price) / lenA * 100;
+  final e5 = _ema([for (final x in cs) x.c], 5), e34 = _ema([for (final x in cs) x.c], 34);
+  var macdMin = double.infinity;
+  for (var k = top.i; k <= c.i; k++) {
+    macdMin = min(macdMin, e5[k] - e34[k]);
+  }
+  return [
+    bRet < 90
+        ? Check(true, 'Typ korekty: zygzak - fala B zniosła ${bRet.toStringAsFixed(0)}% fali A (w zygzaku zwykle 50-79%)')
+        : Check(false, 'Typ korekty: płaska - fala B zniosła ${bRet.toStringAsFixed(0)}% fali A; po płaskiej C często schodzi poza koniec A'),
+    macdMin < 0
+        ? const Check(true, 'MACD 5/34 zszedł w korekcie pod zero - korekta osiągnęła minimalny zakres')
+        : const Check(false, 'MACD 5/34 nie zszedł w korekcie pod zero - korekta może być za płytka'),
+  ];
 }
 
 /// RSI (14) - siła ruchu; < 30-35 = wyprzedanie.
