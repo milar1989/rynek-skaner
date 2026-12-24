@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:11:15.801557Z",
+ "updated": "2026-12-24T15:16:29.745843Z",
  "top": [
   {
    "s": "LDOS",
@@ -82,19 +82,6 @@
    ]
   },
   {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "MLM",
    "n": "Martin Marietta Materials, Inc.",
    "sig": "kup",
@@ -135,15 +122,15 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -195,15 +182,27 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "kup",
    "score": 2.5,
-   "wok": false,
+   "wok": true,
    "why": [
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "tydzień potwierdza"
    ]
   },
   {
@@ -243,6 +242,17 @@
    ]
   },
   {
+   "s": "ACN",
+   "n": "Accenture plc",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "XOM",
    "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
@@ -276,36 +286,13 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "PKG",
+   "n": "Packaging Corporation of Americ",
    "sig": "kup",
-   "score": 1.5,
+   "score": 0.5,
    "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
    ]
   },
   {
@@ -329,13 +316,14 @@
    ]
   },
   {
-   "s": "PKG",
-   "n": "Packaging Corporation of Americ",
-   "sig": "kup",
-   "score": 0.5,
-   "wok": false,
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
    "why": [
-    "tydzień nie potwierdza"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
    ]
   },
   {
@@ -361,14 +349,14 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
+    "tu działało 1/2"
    ]
   },
   {
@@ -394,8 +382,8 @@
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -526,8 +514,8 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -537,19 +525,29 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 3/3"
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -650,16 +648,6 @@
   {
    "s": "AJG",
    "n": "Arthur J. Gallagher & Co.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -778,8 +766,18 @@
    ]
   },
   {
-   "s": "KEY",
-   "n": "KeyCorp",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -788,13 +786,14 @@
    ]
   },
   {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -907,16 +906,6 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -1063,14 +1052,13 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1166,8 +1154,18 @@
    ]
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "KEY",
+   "n": "KeyCorp",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1230,16 +1228,16 @@
    "why": []
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
+   "s": "APO",
+   "n": "Apollo Global Management, Inc. ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1294,8 +1292,8 @@
    "why": []
   },
   {
-   "s": "ASML",
-   "n": "ASML Holding N.V. - New York Re",
+   "s": "GLW",
+   "n": "Corning Incorporated",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1414,14 +1412,6 @@
    "why": []
   },
   {
-   "s": "TPR",
-   "n": "Tapestry, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
    "s": "GC=F",
    "n": "Gold Feb 27",
    "sig": "obserwuj",
@@ -1526,24 +1516,24 @@
    "why": []
   },
   {
-   "s": "GLW",
-   "n": "Corning Incorporated",
+   "s": "ASML",
+   "n": "ASML Holding N.V. - New York Re",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "APO",
-   "n": "Apollo Global Management, Inc. ",
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4551,7 +4541,7 @@
    122.077
   ],
   "ECHO": [
-   "dokup",
+   "trzymaj",
    78.804
   ],
   "EBAY": [
@@ -4619,8 +4609,8 @@
    44.8767
   ],
   "ESS": [
-   "dokup",
-   256.4
+   "trzymaj",
+   264.3
   ],
   "ES": [
    "trzymaj",
@@ -5687,7 +5677,7 @@
    214.929
   ],
   "TKO": [
-   "rozwaz",
+   "sprzedaj",
    175.784
   ],
   "TFC": [
@@ -9757,7 +9747,7 @@
   "DXCM": "obserwuj",
   "EBAY": "czekaj",
   "DVN": "czekaj",
-  "ECHO": "kup",
+  "ECHO": "obserwuj",
   "ECL": "obserwuj",
   "ED": "czekaj",
   "ELV": "obserwuj",
@@ -9772,7 +9762,7 @@
   "ERIE": "nie",
   "EQT": "obserwuj",
   "ES": "czekaj",
-  "ESS": "kup",
+  "ESS": "obserwuj",
   "ETN": "obserwuj",
   "ETR": "nie",
   "EW": "czekaj",
@@ -10044,7 +10034,7 @@
   "TMUS": "nie",
   "TPL": "obserwuj",
   "TKO": "nie",
-  "TPR": "obserwuj",
+  "TPR": "czekaj",
   "TRGP": "czekaj",
   "TRMB": "obserwuj",
   "TRV": "obserwuj",
