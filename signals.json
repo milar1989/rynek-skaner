@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:41:13.577191Z",
+ "updated": "2026-12-24T17:46:17.237153Z",
  "top": [
   {
    "s": "LDOS",
@@ -68,19 +68,6 @@
    ]
   },
   {
-   "s": "PSA",
-   "n": "Public Storage",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "PDD",
    "n": "PDD Holdings Inc.",
    "sig": "kup",
@@ -118,6 +105,18 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -194,18 +193,6 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "SKA.WA",
    "n": "SKA C.XWAR PLN",
    "sig": "kup",
@@ -242,14 +229,14 @@
    ]
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 1.5,
-   "wok": true,
+   "wok": false,
    "why": [
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -275,14 +262,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "kup",
    "score": 1.5,
-   "wok": false,
+   "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień nie potwierdza"
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
    ]
   },
   {
@@ -360,8 +347,8 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
+   "s": "PSA",
+   "n": "Public Storage",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -382,8 +369,8 @@
    ]
   },
   {
-   "s": "CNC",
-   "n": "Centene Corporation",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -514,8 +501,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "CNC",
+   "n": "Centene Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -525,8 +512,19 @@
    ]
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -535,8 +533,8 @@
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -655,16 +653,6 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "SHW",
    "n": "Sherwin-Williams Company (The)",
    "sig": "obserwuj",
@@ -765,18 +753,28 @@
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "RMD",
+   "n": "ResMed Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -895,16 +893,6 @@
    "wok": null,
    "why": [
     "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -1050,8 +1038,8 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1153,8 +1141,18 @@
    ]
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1225,8 +1223,8 @@
    "why": []
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1281,8 +1279,8 @@
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "DTE",
+   "n": "DTE Energy Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1505,16 +1503,8 @@
    "why": []
   },
   {
-   "s": "DTE",
-   "n": "DTE Energy Company",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1523,6 +1513,14 @@
   {
    "s": "BX",
    "n": "Blackstone Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4530,7 +4528,7 @@
    122.077
   ],
   "ECHO": [
-   "trzymaj",
+   "dokup",
    78.804
   ],
   "EBAY": [
@@ -4974,8 +4972,8 @@
    206.801
   ],
   "JCI": [
-   "dokup",
-   127.383
+   "trzymaj",
+   130.7
   ],
   "JKHY": [
    "rozwaz",
@@ -5442,7 +5440,7 @@
    110.088
   ],
   "PSA": [
-   "dokup",
+   "trzymaj",
    309.969
   ],
   "PPL": [
@@ -9746,7 +9744,7 @@
   "DXCM": "obserwuj",
   "EBAY": "czekaj",
   "DVN": "czekaj",
-  "ECHO": "obserwuj",
+  "ECHO": "kup",
   "ECL": "obserwuj",
   "ED": "czekaj",
   "ELV": "obserwuj",
@@ -9853,7 +9851,7 @@
   "JBHT": "czekaj",
   "JBL": "nie",
   "JKHY": "nie",
-  "JCI": "kup",
+  "JCI": "obserwuj",
   "JNJ": "uwaga",
   "KDP": "obserwuj",
   "JPM": "czekaj",
@@ -9971,7 +9969,7 @@
   "PNW": "czekaj",
   "PRU": "uwaga",
   "PPL": "nie",
-  "PSA": "kup",
+  "PSA": "obserwuj",
   "PSX": "czekaj",
   "PTC": "czekaj",
   "PWR": "czekaj",
