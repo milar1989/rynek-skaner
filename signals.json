@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:36:14.044815Z",
+ "updated": "2026-12-24T14:41:11.312304Z",
  "top": [
   {
    "s": "LDOS",
@@ -135,15 +135,15 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -183,18 +183,6 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "MNC.WA",
    "n": "MNC C.XWAR PLN",
    "sig": "kup",
@@ -202,6 +190,18 @@
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -243,6 +243,17 @@
    ]
   },
   {
+   "s": "JCI",
+   "n": "Johnson Controls International ",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "XOM",
    "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
@@ -278,17 +289,6 @@
   {
    "s": "ACN",
    "n": "Accenture plc",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
    "sig": "kup",
    "score": 1.5,
    "wok": false,
@@ -349,17 +349,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
    ]
   },
   {
@@ -517,8 +506,19 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -527,8 +527,8 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -667,8 +667,8 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -689,16 +689,6 @@
   {
    "s": "GEHC",
    "n": "GE HealthCare Technologies Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -757,30 +747,28 @@
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -901,13 +889,14 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1054,8 +1043,8 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1134,12 +1123,15 @@
    ]
   },
   {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "ASML",
@@ -1238,16 +1230,8 @@
    "why": []
   },
   {
-   "s": "HWM",
-   "n": "Howmet Aerospace Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1286,8 +1270,8 @@
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1302,8 +1286,8 @@
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "IVZ",
+   "n": "Invesco Ltd",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1526,16 +1510,8 @@
    "why": []
   },
   {
-   "s": "IVZ",
-   "n": "Invesco Ltd",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1544,6 +1520,14 @@
   {
    "s": "ECHO",
    "n": "EchoStar Corporation",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4059,7 +4043,7 @@
    71.6661
   ],
   "ALGN": [
-   "sprzedaj",
+   "rozwaz",
    138.62
   ],
   "AJG": [
@@ -4119,7 +4103,7 @@
    84.051
   ],
   "AON": [
-   "sprzedaj",
+   "rozwaz",
    306.346
   ],
   "APP": [
@@ -5015,8 +4999,8 @@
    206.801
   ],
   "JCI": [
-   "trzymaj",
-   130.7
+   "dokup",
+   127.383
   ],
   "JKHY": [
    "rozwaz",
@@ -5127,7 +5111,7 @@
    67.6764
   ],
   "LVS": [
-   "sprzedaj",
+   "rozwaz",
    33.561
   ],
   "LOW": [
@@ -6003,7 +5987,7 @@
    1346.4
   ],
   "TEAM": [
-   "dokup",
+   "trzymaj",
    119.394
   ],
   "AZN": [
@@ -9845,7 +9829,7 @@
   "HSY": "nie",
   "HUBB": "obserwuj",
   "HUM": "czekaj",
-  "HWM": "obserwuj",
+  "HWM": "czekaj",
   "IBKR": "nie",
   "ICE": "uwaga",
   "IBM": "nie",
@@ -9869,7 +9853,7 @@
   "JBHT": "czekaj",
   "JBL": "nie",
   "JKHY": "nie",
-  "JCI": "obserwuj",
+  "JCI": "kup",
   "JNJ": "uwaga",
   "KDP": "obserwuj",
   "JPM": "czekaj",
@@ -10077,7 +10061,7 @@
   "VEEV": "obserwuj",
   "VICI": "nie",
   "VLTO": "czekaj",
-  "VMC": "obserwuj",
+  "VMC": "czekaj",
   "VMRK": "obserwuj",
   "VRSK": "nie",
   "VLO": "czekaj",
@@ -10116,7 +10100,7 @@
   "ASML": "obserwuj",
   "PDD": "kup",
   "MELI": "nie",
-  "TEAM": "kup",
+  "TEAM": "obserwuj",
   "ZS": "czekaj",
   "AZN": "nie",
   "CCEP": "czekaj",
