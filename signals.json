@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:59:58.402573Z",
+ "updated": "2026-12-24T09:21:12.810418Z",
  "top": [
   {
    "s": "LDOS",
@@ -31,19 +31,6 @@
   {
    "s": "PYPL",
    "n": "PayPal Holdings, Inc.",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "TXT.WA",
-   "n": "TXT C.XWAR PLN",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -96,16 +83,15 @@
    ]
   },
   {
-   "s": "SKA.WA",
-   "n": "SKA C.XWAR PLN",
+   "s": "TXT.WA",
+   "n": "TXT C.XWAR PLN",
    "sig": "kup",
-   "score": 3.0,
-   "wok": true,
+   "score": 2.5,
+   "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "tu działało 1/2",
-    "tydzień potwierdza"
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -157,6 +143,30 @@
    ]
   },
   {
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "SKA.WA",
+   "n": "SKA C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "ESS",
    "n": "Essex Property Trust, Inc.",
    "sig": "kup",
@@ -205,17 +215,6 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "FDS",
    "n": "FactSet Research Systems Inc.",
    "sig": "kup",
@@ -237,14 +236,13 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
+   "sig": "kup",
+   "score": 0.5,
+   "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -259,8 +257,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -402,8 +400,8 @@
    ]
   },
   {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -446,13 +444,14 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
@@ -466,8 +465,8 @@
    ]
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -526,8 +525,8 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -666,23 +665,23 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "EME",
-   "n": "EMCOR Group, Inc.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -696,8 +695,8 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "KEY",
+   "n": "KeyCorp",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1022,8 +1021,8 @@
    ]
   },
   {
-   "s": "KEY",
-   "n": "KeyCorp",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1072,20 +1071,24 @@
    ]
   },
   {
-   "s": "MET",
-   "n": "MetLife, Inc.",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "EME",
+   "n": "EMCOR Group, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 2/2"
+   ]
   },
   {
    "s": "ORLY",
@@ -1200,8 +1203,8 @@
    "why": []
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1248,8 +1251,8 @@
    "why": []
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
+   "s": "EEM",
+   "n": "iShares MSCI Emerging Index Fun",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1288,8 +1291,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "BAC",
+   "n": "Bank of America Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1528,8 +1531,8 @@
    "why": []
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "MET",
+   "n": "MetLife, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1544,16 +1547,16 @@
    "why": []
   },
   {
-   "s": "BAC",
-   "n": "Bank of America Corporation",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "EEM",
-   "n": "iShares MSCI Emerging Index Fun",
+   "s": "WFC",
+   "n": "Wells Fargo & Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1792,16 +1795,6 @@
   {
    "s": "XTB.WA",
    "n": "XTB C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "MCI.WA",
-   "n": "MCI C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -3367,18 +3360,8 @@
    "d": "2026-12-24"
   }
  },
- "nextId": 1030,
+ "nextId": 1031,
  "events": [
-  {
-   "id": 730,
-   "at": "2026-12-10T07:59:06.677503Z",
-   "s": "OKTA",
-   "n": "Okta, Inc.",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 208.55999755859375,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
   {
    "id": 731,
    "at": "2026-12-10T07:59:06.677503Z",
@@ -6852,6 +6835,21 @@
    "st": 35.54100151062012,
    "t1": 54.79999923706055,
    "t2": 63.00033304570775
+  },
+  {
+   "id": 1030,
+   "at": "2026-12-24T09:21:12.810418Z",
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 10.300000190734863,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i młotek przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 0.5,
+   "wok": true,
+   "st": 9.405,
+   "t1": 11.859999656677246,
+   "t2": 16.502698638198048
   }
  ],
  "sig": {
@@ -7438,7 +7436,7 @@
   "BIO.WA": "nie",
   "BHW.WA": "czekaj",
   "BNP.WA": "uwaga",
-  "BOS.WA": "obserwuj",
+  "BOS.WA": "kup",
   "BRS.WA": "nie",
   "CAR.WA": "czekaj",
   "CDR.WA": "czekaj",
@@ -7477,7 +7475,7 @@
   "MAB.WA": "nie",
   "MBK.WA": "czekaj",
   "MBR.WA": "czekaj",
-  "MCI.WA": "obserwuj",
+  "MCI.WA": "czekaj",
   "MDG.WA": "nie",
   "MIL.WA": "obserwuj",
   "MLS.WA": "nie",
@@ -8316,7 +8314,7 @@
   "SY1.DE|neg": "2026-11-11T02:05:23.468763Z",
   "DNP.WA|neg": "2026-11-11T02:05:23.468763Z",
   "APT.WA|pos": "2026-11-21T02:41:15.263019Z",
-  "BOS.WA|kup": "2026-12-21T15:45:53.102139Z",
+  "BOS.WA|kup": "2026-12-24T09:21:12.810418Z",
   "ALLE|neg": "2026-12-16T07:29:47.047727Z",
   "AVGO|neg": "2026-11-11T17:16:04.448909Z",
   "CARR|pos": "2026-12-09T18:52:39.835057Z",
