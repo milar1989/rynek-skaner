@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:01:16.548606Z",
+ "updated": "2026-12-24T10:06:28.005350Z",
  "top": [
   {
    "s": "LDOS",
@@ -257,8 +257,8 @@
    ]
   },
   {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -400,8 +400,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -465,8 +465,8 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -525,8 +525,8 @@
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -665,8 +665,8 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -675,8 +675,8 @@
    ]
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -695,8 +695,8 @@
    ]
   },
   {
-   "s": "KEY",
-   "n": "KeyCorp",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1021,8 +1021,8 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "KEY",
+   "n": "KeyCorp",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1251,8 +1251,8 @@
    "why": []
   },
   {
-   "s": "EEM",
-   "n": "iShares MSCI Emerging Index Fun",
+   "s": "WFC",
+   "n": "Wells Fargo & Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1291,8 +1291,8 @@
    "why": []
   },
   {
-   "s": "BAC",
-   "n": "Bank of America Corporation",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1547,16 +1547,16 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "BAC",
+   "n": "Bank of America Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
+   "s": "EEM",
+   "n": "iShares MSCI Emerging Index Fun",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
