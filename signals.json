@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:26:14.438520Z",
+ "updated": "2026-12-24T17:31:12.399279Z",
  "top": [
   {
    "s": "LDOS",
@@ -96,19 +96,6 @@
    ]
   },
   {
-   "s": "PSA",
-   "n": "Public Storage",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "LOW",
    "n": "Lowe's Companies, Inc.",
    "sig": "kup",
@@ -118,6 +105,18 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -194,14 +193,14 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "SKA.WA",
+   "n": "SKA C.XWAR PLN",
    "sig": "kup",
-   "score": 2.5,
+   "score": 2.0,
    "wok": true,
    "why": [
     "realny cel",
-    "duże ruchy (szeroki stop)",
+    "tu działało 1/2",
     "tydzień potwierdza"
    ]
   },
@@ -230,14 +229,13 @@
    ]
   },
   {
-   "s": "SKA.WA",
-   "n": "SKA C.XWAR PLN",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
-   "score": 2.0,
+   "score": 1.5,
    "wok": true,
    "why": [
-    "realny cel",
-    "tu działało 1/2",
+    "wyraźnie nad średnią 200 sesji",
     "tydzień potwierdza"
    ]
   },
@@ -272,28 +270,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
    ]
   },
   {
@@ -338,6 +314,17 @@
    ]
   },
   {
+   "s": "PSA",
+   "n": "Public Storage",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
    "s": "ESS",
    "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
@@ -360,14 +347,14 @@
    ]
   },
   {
-   "s": "TRV",
-   "n": "The Travelers Companies, Inc.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -536,14 +523,24 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "TRV",
+   "n": "The Travelers Companies, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -649,16 +646,6 @@
   {
    "s": "RVTY",
    "n": "Revvity, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -787,13 +774,24 @@
    ]
   },
   {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "IR",
+   "n": "Ingersoll Rand Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -897,16 +895,6 @@
    "wok": null,
    "why": [
     "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 3/3"
    ]
   },
   {
@@ -1062,14 +1050,13 @@
    ]
   },
   {
-   "s": "IR",
-   "n": "Ingersoll Rand Inc.",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1165,6 +1152,14 @@
    ]
   },
   {
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
    "s": "ELV",
    "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
@@ -1229,8 +1224,8 @@
    "why": []
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1293,8 +1288,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1509,16 +1504,8 @@
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1527,6 +1514,14 @@
   {
    "s": "BX",
    "n": "Blackstone Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4510,7 +4505,7 @@
    338.778
   ],
   "DOV": [
-   "rozwaz",
+   "sprzedaj",
    185.269
   ],
   "DRI": [
@@ -4534,7 +4529,7 @@
    122.077
   ],
   "ECHO": [
-   "dokup",
+   "trzymaj",
    78.804
   ],
   "EBAY": [
@@ -5446,7 +5441,7 @@
    110.088
   ],
   "PSA": [
-   "dokup",
+   "trzymaj",
    309.969
   ],
   "PPL": [
@@ -9750,7 +9745,7 @@
   "DXCM": "obserwuj",
   "EBAY": "czekaj",
   "DVN": "czekaj",
-  "ECHO": "kup",
+  "ECHO": "obserwuj",
   "ECL": "obserwuj",
   "ED": "czekaj",
   "ELV": "obserwuj",
@@ -9975,7 +9970,7 @@
   "PNW": "czekaj",
   "PRU": "uwaga",
   "PPL": "nie",
-  "PSA": "kup",
+  "PSA": "obserwuj",
   "PSX": "czekaj",
   "PTC": "czekaj",
   "PWR": "czekaj",
