@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:31:17.269966Z",
+ "updated": "2026-12-24T14:36:14.044815Z",
  "top": [
   {
    "s": "LDOS",
@@ -135,13 +135,13 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -183,18 +183,6 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "GPC",
    "n": "Genuine Parts Company",
    "sig": "kup",
@@ -204,6 +192,18 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
    ]
   },
   {
@@ -287,6 +287,17 @@
    ]
   },
   {
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "BOS.WA",
    "n": "BOS C.XWAR PLN",
    "sig": "kup",
@@ -294,6 +305,17 @@
    "wok": true,
    "why": [
     "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -332,17 +354,6 @@
   {
    "s": "DTG.DE",
    "n": "Daimler Truck Holding AG      N",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -495,18 +506,19 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -517,16 +529,6 @@
   {
    "s": "VTR",
    "n": "Ventas, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "COP",
-   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -665,8 +667,8 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -745,33 +747,35 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -897,14 +901,13 @@
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1051,14 +1054,13 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1122,12 +1124,14 @@
    ]
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 3/3"
+   ]
   },
   {
    "s": "NVDA",
@@ -1234,16 +1238,16 @@
    "why": []
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
+   "s": "HWM",
+   "n": "Howmet Aerospace Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1290,8 +1294,8 @@
    "why": []
   },
   {
-   "s": "IVZ",
-   "n": "Invesco Ltd",
+   "s": "KGH.WA",
+   "n": "KGH C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1522,32 +1526,28 @@
    "why": []
   },
   {
-   "s": "KGH.WA",
-   "n": "KGH C.XWAR PLN",
+   "s": "IVZ",
+   "n": "Invesco Ltd",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "WYNN",
-   "n": "Wynn Resorts, Limited",
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/3"
-   ]
+   "why": []
   },
   {
-   "s": "TROW",
-   "n": "T. Rowe Price Group, Inc.",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 1/3"
-   ]
+   "why": []
   },
   {
    "s": "MDB",
@@ -1757,6 +1757,26 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "WYNN",
+   "n": "Wynn Resorts, Limited",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/3"
+   ]
+  },
+  {
+   "s": "TROW",
+   "n": "T. Rowe Price Group, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/3"
    ]
   }
  ],
@@ -5363,7 +5383,7 @@
    91.3473
   ],
   "OTIS": [
-   "sprzedaj",
+   "rozwaz",
    66.8943
   ],
   "P": [
@@ -5639,7 +5659,7 @@
    130.512
   ],
   "SW": [
-   "sprzedaj",
+   "rozwaz",
    36.3528
   ],
   "STX": [
@@ -5983,7 +6003,7 @@
    1346.4
   ],
   "TEAM": [
-   "trzymaj",
+   "dokup",
    119.394
   ],
   "AZN": [
@@ -6059,18 +6079,8 @@
    78.804
   ]
  },
- "nextId": 1044,
+ "nextId": 1045,
  "events": [
-  {
-   "id": 744,
-   "at": "2026-12-11T16:49:23.761421Z",
-   "s": "ALL",
-   "n": "Allstate Corporation (The)",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 256.1300048828125,
-   "h": "Korekta trwa (A). Strefa zakupu 219.51–222.43; kupuję dopiero po A-B-C i impulsie w górę."
-  },
   {
    "id": 745,
    "at": "2026-12-11T16:49:23.761421Z",
@@ -9574,6 +9584,21 @@
    "st": 19.69109939575195,
    "t1": 29.790000915527344,
    "t2": 33.81446485198804
+  },
+  {
+   "id": 1044,
+   "at": "2026-12-24T14:36:14.044815Z",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 129.49000549316406,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 1.5,
+   "wok": false,
+   "st": 119.39399848937988,
+   "t1": 195.5800018310547,
+   "t2": 353.86721621626094
   }
  ],
  "sig": {
@@ -9820,7 +9845,7 @@
   "HSY": "nie",
   "HUBB": "obserwuj",
   "HUM": "czekaj",
-  "HWM": "czekaj",
+  "HWM": "obserwuj",
   "IBKR": "nie",
   "ICE": "uwaga",
   "IBM": "nie",
@@ -9882,7 +9907,7 @@
   "MAS": "czekaj",
   "MCHP": "czekaj",
   "MCD": "czekaj",
-  "MDLZ": "czekaj",
+  "MDLZ": "obserwuj",
   "MCO": "czekaj",
   "MCK": "czekaj",
   "MDT": "nie",
@@ -10091,7 +10116,7 @@
   "ASML": "obserwuj",
   "PDD": "kup",
   "MELI": "nie",
-  "TEAM": "obserwuj",
+  "TEAM": "kup",
   "ZS": "czekaj",
   "AZN": "nie",
   "CCEP": "czekaj",
@@ -11438,7 +11463,7 @@
   "MSFT|kup": "2026-12-20T01:58:37.997947Z",
   "QIA.DE|neg": "2026-12-20T01:58:37.997947Z",
   "CVNA|neg": "2026-12-21T15:45:53.102139Z",
-  "TEAM|kup": "2026-12-23T02:49:38.015960Z",
+  "TEAM|kup": "2026-12-24T14:36:14.044815Z",
   "CPS.WA|pos": "2026-12-21T15:45:53.102139Z",
   "MNC.WA|pos": "2026-12-21T15:45:53.102139Z",
   "AWK|neg": "2026-12-24T13:26:27.643963Z",
