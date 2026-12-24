@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:26:13.506946Z",
+ "updated": "2026-12-24T10:36:14.019313Z",
  "top": [
   {
    "s": "LDOS",
@@ -257,8 +257,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -400,8 +400,8 @@
    ]
   },
   {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -465,8 +465,8 @@
    ]
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -525,8 +525,8 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -665,8 +665,8 @@
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -675,8 +675,8 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -695,8 +695,8 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "KEY",
+   "n": "KeyCorp",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1021,8 +1021,8 @@
    ]
   },
   {
-   "s": "KEY",
-   "n": "KeyCorp",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1251,8 +1251,8 @@
    "why": []
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
+   "s": "EEM",
+   "n": "iShares MSCI Emerging Index Fun",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1291,8 +1291,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "BAC",
+   "n": "Bank of America Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1547,16 +1547,16 @@
    "why": []
   },
   {
-   "s": "BAC",
-   "n": "Bank of America Corporation",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "EEM",
-   "n": "iShares MSCI Emerging Index Fun",
+   "s": "WFC",
+   "n": "Wells Fargo & Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3359,6 +3359,636 @@
    "n": 0,
    "d": "2026-12-24"
   }
+ },
+ "adv": {
+  "BTC-USD": [
+   "rozwaz",
+   42053.1
+  ],
+  "^GDAXI": [
+   "trzymaj",
+   24530.6
+  ],
+  "ETH-USD": [
+   "rozwaz",
+   1290.31
+  ],
+  "XRP-USD": [
+   "rozwaz",
+   0.67742
+  ],
+  "SOL-USD": [
+   "rozwaz",
+   52.4733
+  ],
+  "ALV.DE": [
+   "trzymaj",
+   404.415
+  ],
+  "ADS.DE": [
+   "rozwaz",
+   153.054
+  ],
+  "BAS.DE": [
+   "trzymaj",
+   48.0744
+  ],
+  "BNR.DE": [
+   "trzymaj",
+   52.2918
+  ],
+  "BEI.DE": [
+   "trzymaj",
+   75.1608
+  ],
+  "BMW.DE": [
+   "rozwaz",
+   51.9156
+  ],
+  "CON.DE": [
+   "trzymaj",
+   65.0034
+  ],
+  "BAYN.DE": [
+   "trzymaj",
+   42.1344
+  ],
+  "CBK.DE": [
+   "rozwaz",
+   30.1851
+  ],
+  "DTG.DE": [
+   "trzymaj",
+   42.5799
+  ],
+  "DTE.DE": [
+   "trzymaj",
+   25.6509
+  ],
+  "DB1.DE": [
+   "trzymaj",
+   299.772
+  ],
+  "DBK.DE": [
+   "trzymaj",
+   27.7101
+  ],
+  "DHL.DE": [
+   "trzymaj",
+   54.5886
+  ],
+  "ENR.DE": [
+   "trzymaj",
+   116.622
+  ],
+  "EOAN.DE": [
+   "sprzedaj",
+   18.3298
+  ],
+  "FME.DE": [
+   "rozwaz",
+   34.65
+  ],
+  "G24.DE": [
+   "trzymaj",
+   78.7545
+  ],
+  "FRE.DE": [
+   "trzymaj",
+   48.7872
+  ],
+  "HEI.DE": [
+   "rozwaz",
+   160.925
+  ],
+  "G1A.DE": [
+   "trzymaj",
+   67.1715
+  ],
+  "HEN3.DE": [
+   "trzymaj",
+   84.4668
+  ],
+  "IFX.DE": [
+   "trzymaj",
+   40.2386
+  ],
+  "MRK.DE": [
+   "trzymaj",
+   99.693
+  ],
+  "QIA.DE": [
+   "rozwaz",
+   38.605
+  ],
+  "HNR1.DE": [
+   "trzymaj",
+   283.536
+  ],
+  "MBG.DE": [
+   "rozwaz",
+   35.5559
+  ],
+  "MTX.DE": [
+   "trzymaj",
+   290.961
+  ],
+  "PAH3.DE": [
+   "rozwaz",
+   22.4037
+  ],
+  "MUV2.DE": [
+   "rozwaz",
+   549.846
+  ],
+  "SHL.DE": [
+   "rozwaz",
+   36.531
+  ],
+  "RHM.DE": [
+   "rozwaz",
+   685.377
+  ],
+  "RWE.DE": [
+   "trzymaj",
+   57.1032
+  ],
+  "SAP.DE": [
+   "rozwaz",
+   176.438
+  ],
+  "VNA.DE": [
+   "sprzedaj",
+   17.1765
+  ],
+  "SIE.DE": [
+   "trzymaj",
+   242.847
+  ],
+  "SY1.DE": [
+   "trzymaj",
+   91.2384
+  ],
+  "VOW3.DE": [
+   "rozwaz",
+   62.172
+  ],
+  "ZAL.DE": [
+   "trzymaj",
+   25.1757
+  ],
+  "11B.WA": [
+   "rozwaz",
+   97.119
+  ],
+  "ACT.WA": [
+   "trzymaj",
+   58.905
+  ],
+  "ABE.WA": [
+   "rozwaz",
+   119.79
+  ],
+  "ALE.WA": [
+   "trzymaj",
+   59.4
+  ],
+  "ACP.WA": [
+   "trzymaj",
+   198.495
+  ],
+  "ALR.WA": [
+   "rozwaz",
+   116.127
+  ],
+  "AGO.WA": [
+   "trzymaj",
+   11.3355
+  ],
+  "AMC.WA": [
+   "sprzedaj",
+   39.2535
+  ],
+  "AMB.WA": [
+   "sprzedaj",
+   16.4538
+  ],
+  "APR.WA": [
+   "trzymaj",
+   26.73
+  ],
+  "ARH.WA": [
+   "trzymaj",
+   45.738
+  ],
+  "APT.WA": [
+   "rozwaz",
+   19.5624
+  ],
+  "ASB.WA": [
+   "trzymaj",
+   150.48
+  ],
+  "ATC.WA": [
+   "rozwaz",
+   4.6332
+  ],
+  "ASE.WA": [
+   "trzymaj",
+   68.805
+  ],
+  "ATT.WA": [
+   "rozwaz",
+   12.9987
+  ],
+  "BDX.WA": [
+   "trzymaj",
+   672.012
+  ],
+  "BFT.WA": [
+   "trzymaj",
+   6217.2
+  ],
+  "BIO.WA": [
+   "rozwaz",
+   3.1878
+  ],
+  "BNP.WA": [
+   "rozwaz",
+   157.608
+  ],
+  "BHW.WA": [
+   "trzymaj",
+   117.414
+  ],
+  "BOS.WA": [
+   "dokup",
+   9.405
+  ],
+  "BRS.WA": [
+   "sprzedaj",
+   4.56885
+  ],
+  "CIG.WA": [
+   "trzymaj",
+   2.1879
+  ],
+  "CAR.WA": [
+   "trzymaj",
+   863.28
+  ],
+  "CLN.WA": [
+   "rozwaz",
+   13.1274
+  ],
+  "DAT.WA": [
+   "rozwaz",
+   80.487
+  ],
+  "CDR.WA": [
+   "trzymaj",
+   251.856
+  ],
+  "CPS.WA": [
+   "trzymaj",
+   11.7909
+  ],
+  "DNP.WA": [
+   "trzymaj",
+   35.4123
+  ],
+  "DCR.WA": [
+   "trzymaj",
+   67.419
+  ],
+  "COG.WA": [
+   "rozwaz",
+   3.9996
+  ],
+  "CRI.WA": [
+   "trzymaj",
+   629.64
+  ],
+  "DVL.WA": [
+   "trzymaj",
+   7.8903
+  ],
+  "EAT.WA": [
+   "sprzedaj",
+   8.1279
+  ],
+  "ENA.WA": [
+   "rozwaz",
+   18.3249
+  ],
+  "ELT.WA": [
+   "rozwaz",
+   50.688
+  ],
+  "DOM.WA": [
+   "trzymaj",
+   225.72
+  ],
+  "ENT.WA": [
+   "rozwaz",
+   44.55
+  ],
+  "ERB.WA": [
+   "rozwaz",
+   25.938
+  ],
+  "ECH.WA": [
+   "trzymaj",
+   5.148
+  ],
+  "EUR.WA": [
+   "rozwaz",
+   4.6728
+  ],
+  "GPP.WA": [
+   "trzymaj",
+   48.114
+  ],
+  "FTE.WA": [
+   "rozwaz",
+   9.801
+  ],
+  "GRX.WA": [
+   "trzymaj",
+   2.1186
+  ],
+  "GPW.WA": [
+   "trzymaj",
+   93.852
+  ],
+  "IMC.WA": [
+   "trzymaj",
+   18.216
+  ],
+  "HUG.WA": [
+   "trzymaj",
+   20.3445
+  ],
+  "JSW.WA": [
+   "trzymaj",
+   24.057
+  ],
+  "ING.WA": [
+   "trzymaj",
+   421.938
+  ],
+  "KER.WA": [
+   "trzymaj",
+   18.8298
+  ],
+  "KGH.WA": [
+   "trzymaj",
+   219.78
+  ],
+  "KGN.WA": [
+   "trzymaj",
+   89.1
+  ],
+  "KRU.WA": [
+   "rozwaz",
+   299.673
+  ],
+  "KTY.WA": [
+   "trzymaj",
+   1054.35
+  ],
+  "MAB.WA": [
+   "sprzedaj",
+   7.821
+  ],
+  "LBW.WA": [
+   "trzymaj",
+   8.77635
+  ],
+  "LPP.WA": [
+   "trzymaj",
+   30393.0
+  ],
+  "MBK.WA": [
+   "trzymaj",
+   1335.51
+  ],
+  "MBR.WA": [
+   "trzymaj",
+   320.265
+  ],
+  "MDG.WA": [
+   "rozwaz",
+   18.81
+  ],
+  "MCI.WA": [
+   "trzymaj",
+   25.74
+  ],
+  "MLS.WA": [
+   "sprzedaj",
+   10.098
+  ],
+  "MIL.WA": [
+   "trzymaj",
+   19.7159
+  ],
+  "MNC.WA": [
+   "dokup",
+   35.244
+  ],
+  "MRC.WA": [
+   "sprzedaj",
+   54.252
+  ],
+  "NEU.WA": [
+   "trzymaj",
+   726.66
+  ],
+  "OND.WA": [
+   "rozwaz",
+   7.4349
+  ],
+  "MRB.WA": [
+   "trzymaj",
+   12.6819
+  ],
+  "OPL.WA": [
+   "trzymaj",
+   14.652
+  ],
+  "OPN.WA": [
+   "trzymaj",
+   77.418
+  ],
+  "PCO.WA": [
+   "trzymaj",
+   47.6685
+  ],
+  "PBX.WA": [
+   "rozwaz",
+   7.8804
+  ],
+  "PCR.WA": [
+   "sprzedaj",
+   58.41
+  ],
+  "PEN.WA": [
+   "sprzedaj",
+   0.7227
+  ],
+  "PEP.WA": [
+   "rozwaz",
+   49.5
+  ],
+  "PEO.WA": [
+   "rozwaz",
+   221.364
+  ],
+  "PHN.WA": [
+   "sprzedaj",
+   8.4348
+  ],
+  "PLW.WA": [
+   "rozwaz",
+   232.65
+  ],
+  "PKO.WA": [
+   "trzymaj",
+   98.4555
+  ],
+  "PKN.WA": [
+   "trzymaj",
+   111.613
+  ],
+  "PXM.WA": [
+   "trzymaj",
+   5.95485
+  ],
+  "PGE.WA": [
+   "trzymaj",
+   15.4292
+  ],
+  "QRS.WA": [
+   "trzymaj",
+   11.385
+  ],
+  "PZU.WA": [
+   "trzymaj",
+   68.4882
+  ],
+  "RBW.WA": [
+   "trzymaj",
+   107.217
+  ],
+  "RVU.WA": [
+   "sprzedaj",
+   15.9588
+  ],
+  "SGN.WA": [
+   "trzymaj",
+   83.16
+  ],
+  "SEL.WA": [
+   "trzymaj",
+   48.906
+  ],
+  "SLV.WA": [
+   "rozwaz",
+   17.8398
+  ],
+  "SKA.WA": [
+   "dokup",
+   78.21
+  ],
+  "SNT.WA": [
+   "trzymaj",
+   299.97
+  ],
+  "STP.WA": [
+   "rozwaz",
+   216.81
+  ],
+  "TEN.WA": [
+   "rozwaz",
+   81.873
+  ],
+  "STX.WA": [
+   "rozwaz",
+   1.881
+  ],
+  "TXT.WA": [
+   "dokup",
+   35.541
+  ],
+  "VGO.WA": [
+   "rozwaz",
+   473.22
+  ],
+  "TOR.WA": [
+   "trzymaj",
+   47.619
+  ],
+  "UNI.WA": [
+   "trzymaj",
+   12.7908
+  ],
+  "VOX.WA": [
+   "trzymaj",
+   125.73
+  ],
+  "WPL.WA": [
+   "rozwaz",
+   47.817
+  ],
+  "WTN.WA": [
+   "sprzedaj",
+   9.801
+  ],
+  "XTP.WA": [
+   "sprzedaj",
+   57.321
+  ],
+  "VRG.WA": [
+   "trzymaj",
+   4.9005
+  ],
+  "XTB.WA": [
+   "trzymaj",
+   108.9
+  ],
+  "ZAB.WA": [
+   "trzymaj",
+   26.6607
+  ],
+  "VWCE.DE": [
+   "trzymaj",
+   159.568
+  ],
+  "EUNL.DE": [
+   "trzymaj",
+   122.364
+  ],
+  "SXR8.DE": [
+   "trzymaj",
+   689.04
+  ],
+  "IS3N.DE": [
+   "trzymaj",
+   42.2879
+  ],
+  "ETFBW20TR.WA": [
+   "trzymaj",
+   80.3484
+  ],
+  "WWL.WA": [
+   "sprzedaj",
+   722.7
+  ],
+  "ETFBS80TR.WA": [
+   "trzymaj",
+   435.996
+  ]
  },
  "nextId": 1031,
  "events": [
