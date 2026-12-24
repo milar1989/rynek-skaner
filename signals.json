@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:46:30.633612Z",
+ "updated": "2026-12-24T14:51:14.778380Z",
  "top": [
   {
    "s": "LDOS",
@@ -135,13 +135,13 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -183,8 +183,8 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -195,15 +195,15 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
-   "wok": false,
+   "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -243,8 +243,8 @@
    ]
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -348,17 +348,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
    ]
   },
   {
@@ -516,8 +505,19 @@
    ]
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -526,8 +526,8 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -666,16 +666,6 @@
    ]
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "GEHC",
    "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
@@ -766,24 +756,33 @@
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -881,16 +880,6 @@
   {
    "s": "AIG",
    "n": "American International Group, I",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "NWS",
-   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1052,13 +1041,13 @@
    ]
   },
   {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1143,6 +1132,17 @@
    ]
   },
   {
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
+  },
+  {
    "s": "APO",
    "n": "Apollo Global Management, Inc. ",
    "sig": "obserwuj",
@@ -1183,8 +1183,8 @@
    "why": []
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1231,8 +1231,8 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1295,8 +1295,8 @@
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1519,16 +1519,8 @@
    "why": []
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1537,6 +1529,14 @@
   {
    "s": "ELV",
    "n": "Elevance Health, Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1580,16 +1580,6 @@
    "wok": null,
    "why": [
     "tu słabo: 0/4"
-   ]
-  },
-  {
-   "s": "DELL",
-   "n": "Dell Technologies Inc.",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 0/1"
    ]
   },
   {
@@ -4052,7 +4042,7 @@
    71.6661
   ],
   "ALGN": [
-   "rozwaz",
+   "sprzedaj",
    138.62
   ],
   "AJG": [
@@ -4112,7 +4102,7 @@
    84.051
   ],
   "AON": [
-   "sprzedaj",
+   "rozwaz",
    306.346
   ],
   "APP": [
@@ -4496,7 +4486,7 @@
    145.877
   ],
   "DELL": [
-   "trzymaj",
+   "rozwaz",
    292.06
   ],
   "DE": [
@@ -4564,7 +4554,7 @@
    122.077
   ],
   "ECHO": [
-   "dokup",
+   "trzymaj",
    78.804
   ],
   "EBAY": [
@@ -5008,8 +4998,8 @@
    206.801
   ],
   "JCI": [
-   "trzymaj",
-   130.7
+   "dokup",
+   127.383
   ],
   "JKHY": [
    "rozwaz",
@@ -6072,18 +6062,8 @@
    78.804
   ]
  },
- "nextId": 1046,
+ "nextId": 1047,
  "events": [
-  {
-   "id": 746,
-   "at": "2026-12-11T16:49:23.761421Z",
-   "s": "BX",
-   "n": "Blackstone Inc.",
-   "t": "neg",
-   "why": "scenariusz zanegowany",
-   "p": 114.80000305175781,
-   "h": "Cena poniżej 115.08 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
-  },
   {
    "id": 747,
    "at": "2026-12-11T16:49:23.761421Z",
@@ -9597,6 +9577,16 @@
    "st": 78.80399848937988,
    "t1": 131.22000122070312,
    "t2": 285.41550964005313
+  },
+  {
+   "id": 1046,
+   "at": "2026-12-24T14:51:14.778380Z",
+   "s": "DELL",
+   "n": "Dell Technologies Inc.",
+   "t": "neg",
+   "why": "trend spadkowy",
+   "p": 369.2900085449219,
+   "h": "Trend spadkowy - niższe szczyty i dołki. Nie kupuję, dopóki nie pojawi się impuls 5 fal w górę."
   }
  ],
  "sig": {
@@ -9741,7 +9731,7 @@
   "DD": "czekaj",
   "DE": "nie",
   "DECK": "nie",
-  "DELL": "obserwuj",
+  "DELL": "nie",
   "DG": "czekaj",
   "DGX": "czekaj",
   "DHI": "nie",
@@ -9760,7 +9750,7 @@
   "DXCM": "obserwuj",
   "EBAY": "czekaj",
   "DVN": "czekaj",
-  "ECHO": "kup",
+  "ECHO": "obserwuj",
   "ECL": "obserwuj",
   "ED": "czekaj",
   "ELV": "obserwuj",
@@ -9867,7 +9857,7 @@
   "JBHT": "czekaj",
   "JBL": "nie",
   "JKHY": "nie",
-  "JCI": "obserwuj",
+  "JCI": "kup",
   "JNJ": "uwaga",
   "KDP": "obserwuj",
   "JPM": "czekaj",
@@ -11261,7 +11251,7 @@
   "DB1.DE|pos": "2026-12-04T16:17:11.175062Z",
   "MAB.WA|neg": "2026-12-10T07:59:06.677503Z",
   "DLTR|pos": "2026-11-24T20:53:57.685534Z",
-  "DELL|neg": "2026-11-24T20:53:57.685534Z",
+  "DELL|neg": "2026-12-24T14:51:14.778380Z",
   "HPE|neg": "2026-11-24T20:53:57.685534Z",
   "ISRG|pos": "2026-12-21T15:45:53.102139Z",
   "PYPL|pos": "2026-12-23T16:40:52.740896Z",
