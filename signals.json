@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:01:14.315178Z",
+ "updated": "2026-12-25T13:06:16.356543Z",
  "top": [
   {
    "s": "LDOS",
@@ -109,14 +109,14 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -181,14 +181,14 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -229,8 +229,8 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -251,8 +251,8 @@
    ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -336,14 +336,14 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "TRV",
+   "n": "The Travelers Companies, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -358,14 +358,14 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 3/3"
    ]
   },
   {
@@ -490,30 +490,30 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "TRV",
-   "n": "The Travelers Companies, Inc.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -642,8 +642,8 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -762,23 +762,23 @@
    ]
   },
   {
-   "s": "DDOG",
-   "n": "Datadog, Inc.",
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "COHR",
-   "n": "Coherent Corp.",
+   "s": "CIEN",
+   "n": "Ciena Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -874,13 +874,13 @@
    ]
   },
   {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
+   "s": "DDOG",
+   "n": "Datadog, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1047,13 +1047,13 @@
    ]
   },
   {
-   "s": "CIEN",
-   "n": "Ciena Corporation",
+   "s": "COHR",
+   "n": "Coherent Corp.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1211,16 +1211,16 @@
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SPY",
-   "n": "State Street SPDR S&P 500 ETF T",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1275,8 +1275,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "DTE",
+   "n": "DTE Energy Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1499,24 +1499,24 @@
    "why": []
   },
   {
-   "s": "DTE",
-   "n": "DTE Energy Company",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "SPY",
+   "n": "State Street SPDR S&P 500 ETF T",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1720,16 +1720,6 @@
    "wok": null,
    "why": [
     "tu słabo: 1/3"
-   ]
-  },
-  {
-   "s": "ETH-USD",
-   "n": "Ethereum USD",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 0/2"
    ]
   }
  ],
@@ -3300,7 +3290,7 @@
    24530.6
   ],
   "ETH-USD": [
-   "trzymaj",
+   "rozwaz",
    1290.31
   ],
   "XRP-USD": [
@@ -6032,23 +6022,8 @@
    78.804
   ]
  },
- "nextId": 1062,
+ "nextId": 1063,
  "events": [
-  {
-   "id": 762,
-   "at": "2026-12-11T16:49:23.761421Z",
-   "s": "NSC",
-   "n": "Norfolk Southern Corporation",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 325.260009765625,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i impuls 5 fal w górę od dołka. Dodatkowo zgodne: 1 z 4 (informacyjnie).",
-   "score": 2.0,
-   "wok": true,
-   "st": 302.3756927490234,
-   "t1": 355.989990234375,
-   "t2": 446.8187127236572
-  },
   {
    "id": 763,
    "at": "2026-12-11T16:49:23.761421Z",
@@ -9582,6 +9557,16 @@
    "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
    "score": 0.0,
    "wok": null
+  },
+  {
+   "id": 1062,
+   "at": "2026-12-25T13:06:16.356543Z",
+   "s": "ETH-USD",
+   "n": "Ethereum USD",
+   "t": "neg",
+   "why": "scenariusz zanegowany",
+   "p": 1596.68994140625,
+   "h": "Cena poniżej 1603 (0.886 całego ruchu) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
   }
  ],
  "sig": {
@@ -9590,7 +9575,7 @@
   "^GDAXI": "obserwuj",
   "^GSPC": "obserwuj",
   "BTC-USD": "nie",
-  "ETH-USD": "obserwuj",
+  "ETH-USD": "nie",
   "SOL-USD": "nie",
   "SI=F": "nie",
   "CL=F": "obserwuj",
@@ -11303,7 +11288,7 @@
   "G24.DE|neg": "2026-12-02T09:22:53.828764Z",
   "ELT.WA|kup": "2026-12-11T01:24:17.091547Z",
   "^GDAXI|pos": "2026-12-10T07:59:06.677503Z",
-  "ETH-USD|neg": "2026-12-03T11:51:27.575593Z",
+  "ETH-USD|neg": "2026-12-25T13:06:16.356543Z",
   "CHD|pos": "2026-12-03T11:51:27.575593Z",
   "EXPD|pos": "2026-12-16T07:29:47.047727Z",
   "LLY|pos": "2026-12-16T18:17:18.984813Z",
