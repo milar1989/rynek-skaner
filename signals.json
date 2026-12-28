@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:21:15.747371Z",
+ "updated": "2026-12-28T17:26:13.726889Z",
  "top": [
   {
    "s": "LDOS",
@@ -188,14 +188,14 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -224,14 +224,14 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -409,8 +409,8 @@
    ]
   },
   {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -453,8 +453,8 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -585,8 +585,8 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -596,8 +596,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -607,8 +607,8 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "KR",
+   "n": "Kroger Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -617,8 +617,8 @@
    ]
   },
   {
-   "s": "HPQ",
-   "n": "HP Inc.",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -677,8 +677,8 @@
    ]
   },
   {
-   "s": "KR",
-   "n": "Kroger Company (The)",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -827,8 +827,18 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "HPQ",
+   "n": "HP Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -837,23 +847,13 @@
    ]
   },
   {
-   "s": "DDOG",
-   "n": "Datadog, Inc.",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
    ]
   },
   {
@@ -949,8 +949,8 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1102,13 +1102,13 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1162,12 +1162,14 @@
    ]
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "DDOG",
+   "n": "Datadog, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
    "s": "PKG",
@@ -1242,8 +1244,8 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "SNA",
+   "n": "Snap-On Incorporated",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1266,8 +1268,8 @@
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1322,8 +1324,8 @@
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1490,8 +1492,8 @@
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1530,24 +1532,24 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SNA",
-   "n": "Snap-On Incorporated",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4521,7 +4523,7 @@
    338.778
   ],
   "DOV": [
-   "sprzedaj",
+   "rozwaz",
    185.269
   ],
   "DRI": [
@@ -5133,7 +5135,7 @@
    113.375
   ],
   "MAS": [
-   "rozwaz",
+   "trzymaj",
    75.0222
   ],
   "MCHP": [
@@ -9957,7 +9959,7 @@
   "MA": "czekaj",
   "MAA": "nie",
   "MAR": "czekaj",
-  "MAS": "uwaga",
+  "MAS": "czekaj",
   "MCHP": "czekaj",
   "MCD": "czekaj",
   "MDLZ": "czekaj",
