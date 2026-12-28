@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:16:16.155268Z",
+ "updated": "2026-12-28T17:21:15.747371Z",
  "top": [
   {
    "s": "LDOS",
@@ -188,14 +188,14 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -224,14 +224,14 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -314,10 +314,10 @@
    "n": "Accenture plc",
    "sig": "kup",
    "score": 1.5,
-   "wok": true,
+   "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -340,17 +340,6 @@
    "why": [
     "realny cel",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": false,
-   "why": [
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -420,8 +409,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -464,8 +453,8 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -596,8 +585,8 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -607,14 +596,24 @@
    ]
   },
   {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -670,16 +669,6 @@
   {
    "s": "VEEV",
    "n": "Veeva Systems Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -838,8 +827,18 @@
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "DDOG",
+   "n": "Datadog, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -942,16 +941,6 @@
   {
    "s": "FCX",
    "n": "Freeport-McMoRan, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1103,8 +1092,8 @@
    ]
   },
   {
-   "s": "DDOG",
-   "n": "Datadog, Inc.",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1171,6 +1160,14 @@
    "why": [
     "tu działało 1/2"
    ]
+  },
+  {
+   "s": "JCI",
+   "n": "Johnson Controls International ",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "PKG",
@@ -1245,8 +1242,8 @@
    "why": []
   },
   {
-   "s": "SNA",
-   "n": "Snap-On Incorporated",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1269,8 +1266,8 @@
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1325,8 +1322,8 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1533,24 +1530,24 @@
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "SNA",
+   "n": "Snap-On Incorporated",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4048,7 +4045,7 @@
    75.5766
   ],
   "ALLE": [
-   "rozwaz",
+   "trzymaj",
    175.2
   ],
   "AMCR": [
@@ -4524,7 +4521,7 @@
    338.778
   ],
   "DOV": [
-   "rozwaz",
+   "sprzedaj",
    185.269
   ],
   "DRI": [
@@ -4992,8 +4989,8 @@
    206.801
   ],
   "JCI": [
-   "dokup",
-   127.383
+   "trzymaj",
+   130.7
   ],
   "JKHY": [
    "trzymaj",
@@ -5136,7 +5133,7 @@
    113.375
   ],
   "MAS": [
-   "trzymaj",
+   "rozwaz",
    75.0222
   ],
   "MCHP": [
@@ -9692,7 +9689,7 @@
   "ALGN": "nie",
   "ALB": "obserwuj",
   "ALL": "czekaj",
-  "ALLE": "uwaga",
+  "ALLE": "czekaj",
   "AMAT": "obserwuj",
   "AMD": "nie",
   "AMCR": "nie",
@@ -9925,7 +9922,7 @@
   "JBHT": "czekaj",
   "JBL": "nie",
   "JKHY": "obserwuj",
-  "JCI": "kup",
+  "JCI": "obserwuj",
   "JNJ": "czekaj",
   "KDP": "obserwuj",
   "JPM": "czekaj",
@@ -9960,7 +9957,7 @@
   "MA": "czekaj",
   "MAA": "nie",
   "MAR": "czekaj",
-  "MAS": "czekaj",
+  "MAS": "uwaga",
   "MCHP": "czekaj",
   "MCD": "czekaj",
   "MDLZ": "czekaj",
