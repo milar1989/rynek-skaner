@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:21:12.191696Z",
+ "updated": "2026-12-28T14:26:12.490510Z",
  "top": [
   {
    "s": "LDOS",
@@ -95,6 +95,19 @@
    ]
   },
   {
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/1",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "LOW",
    "n": "Lowe's Companies, Inc.",
    "sig": "kup",
@@ -162,13 +175,13 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -183,18 +196,6 @@
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
    ]
   },
   {
@@ -222,8 +223,20 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -234,8 +247,8 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -296,6 +309,17 @@
    ]
   },
   {
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "XOM",
    "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
@@ -318,17 +342,6 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "PKG",
    "n": "Packaging Corporation of Americ",
    "sig": "kup",
@@ -345,6 +358,17 @@
    "score": 0.5,
    "wok": false,
    "why": [
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "ENT.WA",
+   "n": "ENT C.XWAR PLN",
+   "sig": "kup",
+   "score": 0.0,
+   "wok": false,
+   "why": [
+    "tu słabo: 0/2",
     "tydzień nie potwierdza"
    ]
   },
@@ -404,17 +428,6 @@
    ]
   },
   {
-   "s": "KMI",
-   "n": "Kinder Morgan, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "RCL",
    "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
@@ -448,8 +461,8 @@
    ]
   },
   {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
+   "s": "CNC",
+   "n": "Centene Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -536,17 +549,6 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "SPGI",
    "n": "S&P Global Inc.",
    "sig": "obserwuj",
@@ -580,8 +582,8 @@
    ]
   },
   {
-   "s": "CNC",
-   "n": "Centene Corporation",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -591,8 +593,19 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "KMI",
+   "n": "Kinder Morgan, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "AJG",
+   "n": "Arthur J. Gallagher & Co.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -603,16 +616,6 @@
   {
    "s": "RMD",
    "n": "ResMed Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "KR",
-   "n": "Kroger Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -671,8 +674,8 @@
    ]
   },
   {
-   "s": "AJG",
-   "n": "Arthur J. Gallagher & Co.",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -831,8 +834,18 @@
    ]
   },
   {
-   "s": "AIG",
-   "n": "American International Group, I",
+   "s": "KR",
+   "n": "Kroger Company (The)",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -841,24 +854,13 @@
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "DVA",
+   "n": "DaVita Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -954,8 +956,8 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "AIG",
+   "n": "American International Group, I",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1118,13 +1120,13 @@
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1188,12 +1190,15 @@
    ]
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "APO",
@@ -1244,8 +1249,8 @@
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1276,8 +1281,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1340,8 +1345,8 @@
    "why": []
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "EIX",
+   "n": "Edison International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1548,30 +1553,28 @@
    "why": []
   },
   {
-   "s": "EIX",
-   "n": "Edison International",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "NTRS",
-   "n": "Northern Trust Corporation",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 1/3"
-   ]
+   "why": []
   },
   {
    "s": "HOOD",
@@ -1741,6 +1744,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "NTRS",
+   "n": "Northern Trust Corporation",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/3"
    ]
   }
  ],
@@ -3631,7 +3644,7 @@
    225.72
   ],
   "ENT.WA": [
-   "rozwaz",
+   "dokup",
    44.55
   ],
   "ERB.WA": [
@@ -3671,8 +3684,8 @@
    20.3445
   ],
   "JSW.WA": [
-   "trzymaj",
-   24.057
+   "dokup",
+   22.374
   ],
   "ING.WA": [
    "trzymaj",
@@ -3791,8 +3804,8 @@
    8.4348
   ],
   "PLW.WA": [
-   "rozwaz",
-   232.65
+   "sprzedaj",
+   250.47
   ],
   "PKO.WA": [
    "trzymaj",
@@ -3879,7 +3892,7 @@
    125.73
   ],
   "WPL.WA": [
-   "sprzedaj",
+   "rozwaz",
    47.817
   ],
   "WTN.WA": [
@@ -10229,7 +10242,7 @@
   "ECH.WA": "czekaj",
   "ELT.WA": "nie",
   "ENA.WA": "nie",
-  "ENT.WA": "nie",
+  "ENT.WA": "kup",
   "ERB.WA": "nie",
   "EUR.WA": "nie",
   "FTE.WA": "nie",
@@ -10240,7 +10253,7 @@
   "IMC.WA": "kup",
   "ING.WA": "czekaj",
   "KER.WA": "czekaj",
-  "JSW.WA": "obserwuj",
+  "JSW.WA": "kup",
   "KGH.WA": "obserwuj",
   "KGN.WA": "czekaj",
   "KRU.WA": "nie",
