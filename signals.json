@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:01:14.175217Z",
+ "updated": "2026-12-28T10:06:15.726601Z",
  "top": [
   {
    "s": "LDOS",
@@ -55,6 +55,19 @@
    ]
   },
   {
+   "s": "TXT.WA",
+   "n": "TXT C.XWAR PLN",
+   "sig": "kup",
+   "score": 3.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "CPS.WA",
    "n": "CPS C.XWAR PLN",
    "sig": "kup",
@@ -69,33 +82,6 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
-   "sig": "kup",
-   "score": 4.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "TXT.WA",
-   "n": "TXT C.XWAR PLN",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "RBW.WA",
    "n": "RBW C.XWAR PLN",
    "sig": "kup",
@@ -105,6 +91,19 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/1",
     "tydzień nie potwierdza"
    ]
   },
@@ -176,13 +175,13 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -224,13 +223,13 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -310,17 +309,6 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ACN",
    "n": "Accenture plc",
    "sig": "kup",
@@ -329,6 +317,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
    ]
   },
   {
@@ -408,14 +407,14 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -452,8 +451,8 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -584,8 +583,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -595,19 +594,19 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -676,8 +675,8 @@
    ]
   },
   {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -846,23 +845,24 @@
    ]
   },
   {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "CVX",
+   "n": "Chevron Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -957,13 +957,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1120,14 +1120,13 @@
    ]
   },
   {
-   "s": "CVX",
-   "n": "Chevron Corporation",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1251,8 +1250,8 @@
    "why": []
   },
   {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1283,8 +1282,8 @@
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1347,8 +1346,8 @@
    "why": []
   },
   {
-   "s": "PLD",
-   "n": "Prologis, Inc.",
+   "s": "ASML",
+   "n": "ASML Holding N.V. - New York Re",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1555,24 +1554,24 @@
    "why": []
   },
   {
-   "s": "ASML",
-   "n": "ASML Holding N.V. - New York Re",
+   "s": "PLD",
+   "n": "Prologis, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3666,7 +3665,7 @@
    48.114
   ],
   "FTE.WA": [
-   "rozwaz",
+   "sprzedaj",
    9.801
   ],
   "GRX.WA": [
