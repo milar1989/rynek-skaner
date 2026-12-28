@@ -1,23 +1,9 @@
 {
- "updated": "2026-12-28T15:06:13.323990Z",
+ "updated": "2026-12-28T15:11:19.648230Z",
  "top": [
   {
    "s": "LDOS",
    "n": "Leidos Holdings, Inc.",
-   "sig": "kup",
-   "score": 4.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
    "sig": "kup",
    "score": 4.0,
    "wok": true,
@@ -109,6 +95,19 @@
    ]
   },
   {
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "PSA",
    "n": "Public Storage",
    "sig": "kup",
@@ -163,15 +162,14 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "IMC.WA",
+   "n": "IMC C.XWAR PLN",
    "sig": "kup",
-   "score": 3.0,
+   "score": 2.5,
    "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
     "tydzień nie potwierdza"
    ]
   },
@@ -197,18 +195,6 @@
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "IMC.WA",
-   "n": "IMC C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -298,17 +284,6 @@
    ]
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "CINF",
    "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
@@ -316,6 +291,17 @@
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -342,14 +328,14 @@
    ]
   },
   {
-   "s": "ENT.WA",
-   "n": "ENT C.XWAR PLN",
-   "sig": "kup",
-   "score": 0.0,
-   "wok": false,
+   "s": "APT.WA",
+   "n": "APT C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
    "why": [
-    "tu słabo: 0/2",
-    "tydzień nie potwierdza"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/3"
    ]
   },
   {
@@ -397,14 +383,14 @@
    ]
   },
   {
-   "s": "TRV",
-   "n": "The Travelers Companies, Inc.",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -430,14 +416,14 @@
    ]
   },
   {
-   "s": "KMI",
-   "n": "Kinder Morgan, Inc.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -562,19 +548,30 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "KMI",
+   "n": "Kinder Morgan, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "HCA",
-   "n": "HCA Healthcare, Inc.",
+   "s": "TRV",
+   "n": "The Travelers Companies, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "UHS",
+   "n": "Universal Health Services, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -583,18 +580,8 @@
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -683,8 +670,8 @@
    ]
   },
   {
-   "s": "UHS",
-   "n": "Universal Health Services, Inc.",
+   "s": "HCA",
+   "n": "HCA Healthcare, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -803,44 +790,44 @@
    ]
   },
   {
-   "s": "APT.WA",
-   "n": "APT C.XWAR PLN",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "IR",
-   "n": "Ingersoll Rand Inc.",
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
    ]
   },
   {
@@ -945,13 +932,13 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1119,14 +1106,13 @@
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1180,12 +1166,15 @@
    ]
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "IR",
+   "n": "Ingersoll Rand Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "BOS.WA",
@@ -1252,8 +1241,8 @@
    "why": []
   },
   {
-   "s": "CHRW",
-   "n": "C.H. Robinson Worldwide, Inc.",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1284,8 +1273,8 @@
    "why": []
   },
   {
-   "s": "SPY",
-   "n": "State Street SPDR S&P 500 ETF T",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1340,8 +1329,8 @@
    "why": []
   },
   {
-   "s": "ETN",
-   "n": "Eaton Corporation, PLC",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1564,32 +1553,28 @@
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "ETN",
+   "n": "Eaton Corporation, PLC",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TER",
-   "n": "Teradyne, Inc.",
+   "s": "SPY",
+   "n": "State Street SPDR S&P 500 ETF T",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
-   "s": "TT",
-   "n": "Trane Technologies plc",
+   "s": "CHRW",
+   "n": "C.H. Robinson Worldwide, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 1/3"
-   ]
+   "why": []
   },
   {
    "s": "XTB.WA",
@@ -1749,6 +1734,26 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "TER",
+   "n": "Teradyne, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "TT",
+   "n": "Trane Technologies plc",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/3"
    ]
   }
  ],
@@ -2081,7 +2086,7 @@
   "JKHY": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-08"
+   "d": "2026-12-28"
   },
   "JCI": {
    "w": 0,
@@ -3639,7 +3644,7 @@
    225.72
   ],
   "ENT.WA": [
-   "dokup",
+   "rozwaz",
    44.55
   ],
   "ERB.WA": [
@@ -3679,8 +3684,8 @@
    20.3445
   ],
   "JSW.WA": [
-   "dokup",
-   22.374
+   "trzymaj",
+   24.057
   ],
   "ING.WA": [
    "trzymaj",
@@ -3780,7 +3785,7 @@
   ],
   "PCR.WA": [
    "sprzedaj",
-   57.717
+   57.519
   ],
   "PEN.WA": [
    "rozwaz",
@@ -3799,8 +3804,8 @@
    8.4348
   ],
   "PLW.WA": [
-   "rozwaz",
-   232.65
+   "sprzedaj",
+   248.985
   ],
   "PKO.WA": [
    "trzymaj",
@@ -4043,7 +4048,7 @@
    75.5766
   ],
   "ALLE": [
-   "rozwaz",
+   "trzymaj",
    175.2
   ],
   "AMCR": [
@@ -4199,7 +4204,7 @@
    184.17
   ],
   "BKNG": [
-   "rozwaz",
+   "sprzedaj",
    143.203
   ],
   "BF-B": [
@@ -4239,7 +4244,7 @@
    69.4188
   ],
   "BX": [
-   "rozwaz",
+   "trzymaj",
    105.811
   ],
   "BXP": [
@@ -4539,7 +4544,7 @@
    69.3396
   ],
   "DUK": [
-   "sprzedaj",
+   "rozwaz",
    122.077
   ],
   "ECHO": [
@@ -4991,7 +4996,7 @@
    130.7
   ],
   "JKHY": [
-   "rozwaz",
+   "trzymaj",
    139.937
   ],
   "KDP": [
@@ -5583,7 +5588,7 @@
    411.87
   ],
   "SNDK": [
-   "sprzedaj",
+   "rozwaz",
    81.2889
   ],
   "SNA": [
@@ -5628,7 +5633,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   130.482
+   130.462
   ],
   "SW": [
    "rozwaz",
@@ -5807,7 +5812,7 @@
    105.277
   ],
   "VICI": [
-   "sprzedaj",
+   "rozwaz",
    22.7799
   ],
   "VEEV": [
@@ -6051,23 +6056,8 @@
    78.804
   ]
  },
- "nextId": 1089,
+ "nextId": 1090,
  "events": [
-  {
-   "id": 789,
-   "at": "2026-12-12T08:29:25.782772Z",
-   "s": "VTR",
-   "n": "Ventas, Inc.",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 88.69000244140625,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 3 narzędzi i młotek przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
-   "score": 3.5,
-   "wok": true,
-   "st": 75.9825,
-   "t1": 101.5999984741211,
-   "t2": 126.97461216913275
-  },
   {
    "id": 790,
    "at": "2026-12-12T08:29:25.782772Z",
@@ -9648,6 +9638,18 @@
    "st": 309.9690060424805,
    "t1": 345.8900146484375,
    "t2": 387.7172289380327
+  },
+  {
+   "id": 1089,
+   "at": "2026-12-28T15:11:19.648230Z",
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 159.51499938964844,
+   "h": "Korekta A-B-C i potwierdzenie są, ale cena już blisko oporu - stosunek zysku do ryzyka za słaby. Czekam na lepsze miejsce.",
+   "score": 1.5,
+   "wok": null
   }
  ],
  "sig": {
@@ -9685,7 +9687,7 @@
   "ALGN": "nie",
   "ALB": "obserwuj",
   "ALL": "czekaj",
-  "ALLE": "uwaga",
+  "ALLE": "czekaj",
   "AMAT": "obserwuj",
   "AMD": "nie",
   "AMCR": "nie",
@@ -9733,7 +9735,7 @@
   "BSX": "nie",
   "BRO": "obserwuj",
   "BXP": "czekaj",
-  "BX": "nie",
+  "BX": "obserwuj",
   "C": "czekaj",
   "CARR": "nie",
   "CAH": "czekaj",
@@ -9917,7 +9919,7 @@
   "J": "czekaj",
   "JBHT": "czekaj",
   "JBL": "nie",
-  "JKHY": "nie",
+  "JKHY": "obserwuj",
   "JCI": "obserwuj",
   "JNJ": "czekaj",
   "KDP": "obserwuj",
@@ -10252,7 +10254,7 @@
   "ECH.WA": "czekaj",
   "ELT.WA": "nie",
   "ENA.WA": "nie",
-  "ENT.WA": "kup",
+  "ENT.WA": "nie",
   "ERB.WA": "nie",
   "EUR.WA": "nie",
   "FTE.WA": "nie",
@@ -10263,7 +10265,7 @@
   "IMC.WA": "kup",
   "ING.WA": "czekaj",
   "KER.WA": "czekaj",
-  "JSW.WA": "kup",
+  "JSW.WA": "obserwuj",
   "KGH.WA": "obserwuj",
   "KGN.WA": "czekaj",
   "KRU.WA": "nie",
@@ -11543,6 +11545,7 @@
   "IMC.WA|kup": "2026-12-28T08:16:27.393081Z",
   "RBW.WA|kup": "2026-12-28T08:16:27.393081Z",
   "JSW.WA|kup": "2026-12-28T09:51:16.409332Z",
-  "KDP|kup": "2026-12-28T14:46:18.127232Z"
+  "KDP|kup": "2026-12-28T14:46:18.127232Z",
+  "JKHY|pos": "2026-12-28T15:11:19.648230Z"
  }
 }
