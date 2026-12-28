@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:01:13.176236Z",
+ "updated": "2026-12-28T20:06:16.384796Z",
  "top": [
   {
    "s": "LDOS",
@@ -188,25 +188,13 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -224,8 +212,8 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -272,6 +260,30 @@
    ]
   },
   {
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "ENR.DE",
    "n": "Siemens Energy AG             N",
    "sig": "kup",
@@ -310,6 +322,17 @@
    ]
   },
   {
+   "s": "ACN",
+   "n": "Accenture plc",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "GRX.WA",
    "n": "GRX C.XWAR PLN",
    "sig": "kup",
@@ -329,28 +352,6 @@
    "why": [
     "realny cel",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ACN",
-   "n": "Accenture plc",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "MNST",
-   "n": "Monster Beverage Corporation",
-   "sig": "kup",
-   "score": 1.0,
-   "wok": false,
-   "why": [
-    "tu działało 2/2",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -408,8 +409,8 @@
    ]
   },
   {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -463,8 +464,8 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -595,8 +596,8 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -606,8 +607,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -617,8 +618,8 @@
    ]
   },
   {
-   "s": "KR",
-   "n": "Kroger Company (The)",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -667,8 +668,8 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "KR",
+   "n": "Kroger Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -847,23 +848,23 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "KEY",
+   "n": "KeyCorp",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "F",
+   "n": "Ford Motor Company",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/3"
    ]
   },
   {
@@ -969,13 +970,13 @@
    ]
   },
   {
-   "s": "KEY",
-   "n": "KeyCorp",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1122,13 +1123,13 @@
    ]
   },
   {
-   "s": "F",
-   "n": "Ford Motor Company",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1182,12 +1183,15 @@
    ]
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "BF-B",
+   "n": "Brown Forman Inc",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "MIL.WA",
@@ -1238,8 +1242,8 @@
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1270,8 +1274,8 @@
    "why": []
   },
   {
-   "s": "EQT",
-   "n": "EQT Corporation",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1326,8 +1330,8 @@
    "why": []
   },
   {
-   "s": "TXT",
-   "n": "Textron Inc.",
+   "s": "EIX",
+   "n": "Edison International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1534,30 +1538,28 @@
    "why": []
   },
   {
-   "s": "EIX",
-   "n": "Edison International",
+   "s": "TXT",
+   "n": "Textron Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "EQT",
+   "n": "EQT Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "BF-B",
-   "n": "Brown Forman Inc",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "HAL",
@@ -4141,7 +4143,7 @@
    167.993
   ],
   "AWK": [
-   "trzymaj",
+   "rozwaz",
    149.124
   ],
   "AZO": [
@@ -4313,7 +4315,7 @@
    103.396
   ],
   "CHD": [
-   "rozwaz",
+   "trzymaj",
    106.445
   ],
   "CLX": [
@@ -5626,7 +5628,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   128.613
+   128.65
   ],
   "SW": [
    "rozwaz",
@@ -6049,28 +6051,8 @@
    78.6951
   ]
  },
- "nextId": 1097,
+ "nextId": 1099,
  "events": [
-  {
-   "id": 797,
-   "at": "2026-12-13T00:28:01.065103Z",
-   "s": "ALV.DE",
-   "n": "Allianz SE                    v",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 451.8999938964844,
-   "h": "Korekta trwa (A-B-C). Strefa zakupu 402.89–408.50; kupuję dopiero po A-B-C i impulsie w górę."
-  },
-  {
-   "id": 798,
-   "at": "2026-12-13T00:28:01.065103Z",
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
-   "t": "neg",
-   "why": "scenariusz zanegowany",
-   "p": 53.91999816894531,
-   "h": "Cena poniżej 53.93 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
-  },
   {
    "id": 799,
    "at": "2026-12-13T00:28:01.065103Z",
@@ -9651,6 +9633,26 @@
    "st": 281.11051208496093,
    "t1": 348.0,
    "t2": 431.65463881272035
+  },
+  {
+   "id": 1097,
+   "at": "2026-12-28T20:06:16.384796Z",
+   "s": "AWK",
+   "n": "American Water Works Company, I",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 153.86000061035156,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 1098,
+   "at": "2026-12-28T20:06:16.384796Z",
+   "s": "CHD",
+   "n": "Church & Dwight Company, Inc.",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 109.18000030517578,
+   "h": "Korekta trwa (A). Strefa zakupu 92.99–93.04; kupuję dopiero po A-B-C i impulsie w górę."
   }
  ],
  "sig": {
@@ -9708,7 +9710,7 @@
   "APD": "obserwuj",
   "ARES": "kup",
   "AXON": "nie",
-  "AWK": "czekaj",
+  "AWK": "uwaga",
   "AVGO": "nie",
   "ATO": "obserwuj",
   "AVY": "obserwuj",
@@ -9750,7 +9752,7 @@
   "CDNS": "obserwuj",
   "CF": "obserwuj",
   "CEG": "nie",
-  "CHD": "uwaga",
+  "CHD": "czekaj",
   "CFG": "czekaj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
@@ -11373,7 +11375,7 @@
   "ELT.WA|kup": "2026-12-11T01:24:17.091547Z",
   "^GDAXI|pos": "2026-12-10T07:59:06.677503Z",
   "ETH-USD|neg": "2026-12-27T20:46:13.971294Z",
-  "CHD|pos": "2026-12-03T11:51:27.575593Z",
+  "CHD|pos": "2026-12-28T20:06:16.384796Z",
   "EXPD|pos": "2026-12-16T07:29:47.047727Z",
   "LLY|pos": "2026-12-16T18:17:18.984813Z",
   "VTRS|pos": "2026-12-03T11:51:27.575593Z",
@@ -11518,7 +11520,7 @@
   "TEAM|kup": "2026-12-24T14:36:14.044815Z",
   "CPS.WA|pos": "2026-12-21T15:45:53.102139Z",
   "MNC.WA|pos": "2026-12-21T15:45:53.102139Z",
-  "AWK|neg": "2026-12-24T13:26:27.643963Z",
+  "AWK|neg": "2026-12-28T20:06:16.384796Z",
   "MNC.WA|kup": "2026-12-22T03:34:07.790431Z",
   "AWK|pos": "2026-12-24T17:11:12.749096Z",
   "EL|neg": "2026-12-22T17:42:42.334456Z",
