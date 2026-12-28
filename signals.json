@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:21:21.090815Z",
+ "updated": "2026-12-28T19:26:18.106988Z",
  "top": [
   {
    "s": "LDOS",
@@ -188,20 +188,20 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -220,18 +220,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -269,6 +257,18 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
    ]
   },
   {
@@ -310,13 +310,13 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "kup",
    "score": 1.5,
    "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
     "tydzień nie potwierdza"
    ]
   },
@@ -332,13 +332,13 @@
    ]
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 1.5,
    "wok": false,
    "why": [
-    "duże ruchy (szeroki stop)",
+    "wyraźnie nad średnią 200 sesji",
     "tydzień nie potwierdza"
    ]
   },
@@ -362,6 +362,16 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/2",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "PKG",
+   "n": "Packaging Corporation of Americ",
+   "sig": "kup",
+   "score": 0.5,
+   "wok": false,
+   "why": [
     "tydzień nie potwierdza"
    ]
   },
@@ -400,17 +410,6 @@
   {
    "s": "UNP",
    "n": "Union Pacific Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -464,8 +463,8 @@
    ]
   },
   {
-   "s": "KMI",
-   "n": "Kinder Morgan, Inc.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -596,8 +595,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "KMI",
+   "n": "Kinder Morgan, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -607,8 +606,19 @@
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -619,16 +629,6 @@
   {
    "s": "ELV",
    "n": "Elevance Health, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -677,8 +677,8 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "RMD",
+   "n": "ResMed Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -837,33 +837,33 @@
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "KEY",
+   "n": "KeyCorp",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "F",
-   "n": "Ford Motor Company",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/2"
    ]
   },
   {
@@ -969,13 +969,13 @@
    ]
   },
   {
-   "s": "KEY",
-   "n": "KeyCorp",
+   "s": "DVA",
+   "n": "DaVita Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1122,13 +1122,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "F",
+   "n": "Ford Motor Company",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/3"
    ]
   },
   {
@@ -1172,12 +1172,14 @@
    ]
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
    "s": "BX",
@@ -1236,24 +1238,16 @@
    "why": []
   },
   {
-   "s": "PKG",
-   "n": "Packaging Corporation of Americ",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1276,8 +1270,8 @@
    "why": []
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
+   "s": "SNA",
+   "n": "Snap-On Incorporated",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1332,8 +1326,8 @@
    "why": []
   },
   {
-   "s": "GLW",
-   "n": "Corning Incorporated",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1540,24 +1534,24 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "GLW",
+   "n": "Corning Incorporated",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SNA",
-   "n": "Snap-On Incorporated",
+   "s": "WFC",
+   "n": "Wells Fargo & Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -5431,7 +5425,7 @@
    140.857
   ],
   "PKG": [
-   "trzymaj",
+   "dokup",
    224.067
   ],
   "PHM": [
@@ -5640,7 +5634,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   128.613
+   128.65
   ],
   "SW": [
    "rozwaz",
@@ -6063,23 +6057,8 @@
    78.6951
   ]
  },
- "nextId": 1094,
+ "nextId": 1095,
  "events": [
-  {
-   "id": 794,
-   "at": "2026-12-12T08:29:25.782772Z",
-   "s": "CIG.WA",
-   "n": "CIG C.XWAR PLN",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 2.6500000953674316,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
-   "score": 2.5,
-   "wok": true,
-   "st": 2.178000047206879,
-   "t1": 3.4000000953674316,
-   "t2": 4.333072587638302
-  },
   {
    "id": 795,
    "at": "2026-12-12T08:29:25.782772Z",
@@ -9662,6 +9641,21 @@
    "why": "poprawa",
    "p": 77.13999938964844,
    "h": "Korekta trwa (A). Strefa zakupu 66.26–67.13; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 1094,
+   "at": "2026-12-28T19:26:18.106988Z",
+   "s": "PKG",
+   "n": "Packaging Corporation of Americ",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 232.24000549316406,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 3 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 0.5,
+   "wok": false,
+   "st": 224.06670181274413,
+   "t1": 258.5899963378906,
+   "t2": 308.1609151798668
   }
  ],
  "sig": {
@@ -9762,7 +9756,7 @@
   "CF": "obserwuj",
   "CEG": "nie",
   "CHD": "czekaj",
-  "CFG": "obserwuj",
+  "CFG": "czekaj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
   "CIEN": "obserwuj",
@@ -10037,7 +10031,7 @@
   "PFG": "czekaj",
   "PG": "czekaj",
   "PGR": "nie",
-  "PKG": "obserwuj",
+  "PKG": "kup",
   "PH": "czekaj",
   "PHM": "nie",
   "PLTR": "czekaj",
@@ -11544,7 +11538,7 @@
   "CINF|kup": "2026-12-24T14:31:17.269966Z",
   "T|kup": "2026-12-24T14:31:17.269966Z",
   "ECHO|kup": "2026-12-24T14:46:30.633612Z",
-  "PKG|kup": "2026-12-24T15:06:15.941274Z",
+  "PKG|kup": "2026-12-28T19:26:18.106988Z",
   "TKO|pos": "2026-12-24T15:37:14.542714Z",
   "TGT|neg": "2026-12-24T15:46:16.950323Z",
   "TGT|pos": "2026-12-24T15:51:15.957169Z",
