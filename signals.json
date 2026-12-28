@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:51:29.130226Z",
+ "updated": "2026-12-28T10:56:16.088373Z",
  "top": [
   {
    "s": "LDOS",
@@ -162,13 +162,13 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -210,13 +210,13 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -283,8 +283,8 @@
    ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -305,8 +305,8 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -392,8 +392,8 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -436,8 +436,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -568,8 +568,8 @@
    ]
   },
   {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -579,8 +579,8 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -590,8 +590,8 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "RMD",
+   "n": "ResMed Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -660,8 +660,8 @@
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -830,25 +830,23 @@
    ]
   },
   {
-   "s": "IR",
-   "n": "Ingersoll Rand Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "NWSA",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -943,13 +941,14 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "IR",
+   "n": "Ingersoll Rand Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1105,13 +1104,14 @@
    ]
   },
   {
-   "s": "NWSA",
-   "n": "News Corporation",
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1235,8 +1235,8 @@
    "why": []
   },
   {
-   "s": "KGH.WA",
-   "n": "KGH C.XWAR PLN",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1267,8 +1267,8 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1331,8 +1331,8 @@
    "why": []
   },
   {
-   "s": "EIX",
-   "n": "Edison International",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1539,24 +1539,24 @@
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "EIX",
+   "n": "Edison International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "KGH.WA",
+   "n": "KGH C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3846,7 +3846,7 @@
    299.97
   ],
   "STP.WA": [
-   "rozwaz",
+   "sprzedaj",
    216.81
   ],
   "TEN.WA": [
