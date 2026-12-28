@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T16:26:11.946925Z",
+ "updated": "2026-12-28T16:31:15.906661Z",
  "top": [
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "LDOS",
+   "n": "Leidos Holdings, Inc.",
    "sig": "kup",
    "score": 4.0,
    "wok": true,
@@ -16,8 +16,8 @@
    ]
   },
   {
-   "s": "LDOS",
-   "n": "Leidos Holdings, Inc.",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "kup",
    "score": 4.0,
    "wok": true,
@@ -122,6 +122,19 @@
    ]
   },
   {
+   "s": "PSA",
+   "n": "Public Storage",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "JSW.WA",
    "n": "JSW C.XWAR PLN",
    "sig": "kup",
@@ -176,15 +189,15 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "IMC.WA",
+   "n": "IMC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -200,8 +213,8 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -209,18 +222,6 @@
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "IMC.WA",
-   "n": "IMC C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -256,6 +257,18 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -321,17 +334,6 @@
    ]
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ACN",
    "n": "Accenture plc",
    "sig": "kup",
@@ -362,17 +364,6 @@
    "wok": true,
    "why": [
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "PSA",
-   "n": "Public Storage",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
    ]
   },
   {
@@ -409,8 +400,8 @@
    ]
   },
   {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -453,14 +444,14 @@
    ]
   },
   {
-   "s": "APT.WA",
-   "n": "APT C.XWAR PLN",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/3"
+    "tu działało 2/2"
    ]
   },
   {
@@ -585,19 +576,19 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "APT.WA",
+   "n": "APT C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 2/3"
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -607,8 +598,8 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -677,8 +668,8 @@
    ]
   },
   {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -827,8 +818,8 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -837,13 +828,13 @@
    ]
   },
   {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -959,8 +950,8 @@
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1103,13 +1094,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1170,17 +1161,6 @@
    "wok": null,
    "why": [
     "tu działało 3/3"
-   ]
-  },
-  {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
    ]
   },
   {
@@ -1258,8 +1238,8 @@
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1290,8 +1270,8 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1338,8 +1318,8 @@
    "why": []
   },
   {
-   "s": "COF",
-   "n": "Capital One Financial Corporati",
+   "s": "EQT",
+   "n": "EQT Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1554,24 +1534,24 @@
    "why": []
   },
   {
-   "s": "EQT",
-   "n": "EQT Corporation",
+   "s": "COF",
+   "n": "Capital One Financial Corporati",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4596,7 +4576,7 @@
   ],
   "EL": [
    "rozwaz",
-   101.277
+   100.737
   ],
   "EIX": [
    "trzymaj",
@@ -5383,8 +5363,8 @@
    298.267
   ],
   "ORLY": [
-   "dokup",
-   81.7641
+   "trzymaj",
+   83.16
   ],
   "OXY": [
    "trzymaj",
@@ -5471,7 +5451,7 @@
    110.088
   ],
   "PSA": [
-   "trzymaj",
+   "dokup",
    309.969
   ],
   "PPL": [
@@ -5644,7 +5624,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   127.789
+   130.165
   ],
   "SW": [
    "rozwaz",
@@ -10032,7 +10012,7 @@
   "OMC": "czekaj",
   "ON": "nie",
   "ORCL": "nie",
-  "ORLY": "kup",
+  "ORLY": "czekaj",
   "PANW": "czekaj",
   "OTIS": "nie",
   "P": "czekaj",
@@ -10059,7 +10039,7 @@
   "PNW": "czekaj",
   "PRU": "uwaga",
   "PPL": "nie",
-  "PSA": "obserwuj",
+  "PSA": "kup",
   "PSX": "czekaj",
   "PTC": "czekaj",
   "PWR": "czekaj",
@@ -10210,7 +10190,7 @@
   "DBK.DE": "czekaj",
   "DHL.DE": "czekaj",
   "DTG.DE": "obserwuj",
-  "DTE.DE": "obserwuj",
+  "DTE.DE": "czekaj",
   "ENR.DE": "kup",
   "EOAN.DE": "nie",
   "G1A.DE": "czekaj",
