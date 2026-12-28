@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:06:15.726601Z",
+ "updated": "2026-12-28T10:11:14.077844Z",
  "top": [
   {
    "s": "LDOS",
@@ -82,6 +82,20 @@
    ]
   },
   {
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
+   "sig": "kup",
+   "score": 4.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/1",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "RBW.WA",
    "n": "RBW C.XWAR PLN",
    "sig": "kup",
@@ -91,19 +105,6 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
     "tydzień nie potwierdza"
    ]
   },
@@ -175,20 +176,20 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -223,18 +224,6 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "AOS",
    "n": "A.O. Smith Corporation",
    "sig": "kup",
@@ -255,6 +244,18 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -309,14 +310,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
    "score": 1.5,
-   "wok": false,
+   "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -331,14 +332,25 @@
    ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "kup",
    "score": 1.5,
-   "wok": true,
+   "wok": false,
+   "why": [
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "ACN",
+   "n": "Accenture plc",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -407,17 +419,6 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
    "s": "ECL",
    "n": "Ecolab Inc.",
    "sig": "obserwuj",
@@ -462,14 +463,14 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -594,19 +595,30 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -617,16 +629,6 @@
   {
    "s": "VMRK",
    "n": "Vivmark Residential",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "AVY",
-   "n": "Avery Dennison Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -675,8 +677,8 @@
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -845,34 +847,33 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "AVY",
+   "n": "Avery Dennison Corporation",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "CVX",
-   "n": "Chevron Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
    ]
   },
   {
@@ -967,13 +968,13 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1120,13 +1121,13 @@
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1202,12 +1203,15 @@
    ]
   },
   {
-   "s": "EFX",
-   "n": "Equifax, Inc.",
+   "s": "CVX",
+   "n": "Chevron Corporation",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "BOS.WA",
@@ -1242,16 +1246,16 @@
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "EFX",
+   "n": "Equifax, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1290,8 +1294,8 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1346,8 +1350,8 @@
    "why": []
   },
   {
-   "s": "ASML",
-   "n": "ASML Holding N.V. - New York Re",
+   "s": "PLD",
+   "n": "Prologis, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1554,24 +1558,24 @@
    "why": []
   },
   {
-   "s": "PLD",
-   "n": "Prologis, Inc.",
+   "s": "ASML",
+   "n": "ASML Holding N.V. - New York Re",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3669,8 +3673,8 @@
    9.801
   ],
   "GRX.WA": [
-   "trzymaj",
-   2.1186
+   "dokup",
+   2.0097
   ],
   "GPW.WA": [
    "trzymaj",
@@ -3741,7 +3745,7 @@
    25.74
   ],
   "MLS.WA": [
-   "rozwaz",
+   "sprzedaj",
    10.098
   ],
   "MIL.WA": [
@@ -10249,7 +10253,7 @@
   "FTE.WA": "nie",
   "GPP.WA": "czekaj",
   "GPW.WA": "czekaj",
-  "GRX.WA": "obserwuj",
+  "GRX.WA": "kup",
   "HUG.WA": "czekaj",
   "IMC.WA": "kup",
   "ING.WA": "czekaj",
