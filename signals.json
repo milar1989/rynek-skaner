@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:26:21.456912Z",
+ "updated": "2026-12-28T15:31:22.105679Z",
  "top": [
   {
    "s": "LDOS",
@@ -109,6 +109,20 @@
    ]
   },
   {
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
+   "sig": "kup",
+   "score": 4.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/1",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "GRX.WA",
    "n": "GRX C.XWAR PLN",
    "sig": "kup",
@@ -176,19 +190,6 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "PSA",
    "n": "Public Storage",
    "sig": "kup",
@@ -198,18 +199,6 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -286,6 +275,18 @@
    ]
   },
   {
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "CRI.WA",
    "n": "CRI C.XWAR PLN",
    "sig": "kup",
@@ -324,6 +325,29 @@
    ]
   },
   {
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "JCI",
+   "n": "Johnson Controls International ",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": false,
+   "why": [
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "CINF",
    "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
@@ -335,23 +359,13 @@
    ]
   },
   {
-   "s": "MNST",
-   "n": "Monster Beverage Corporation",
+   "s": "ENT.WA",
+   "n": "ENT C.XWAR PLN",
    "sig": "kup",
    "score": 1.0,
    "wok": false,
    "why": [
-    "tu działało 2/2",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "ENT.WA",
-   "n": "ENT C.XWAR PLN",
-   "sig": "kup",
-   "score": 0.0,
-   "wok": false,
-   "why": [
+    "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/2",
     "tydzień nie potwierdza"
    ]
@@ -392,17 +406,6 @@
   {
    "s": "^GDAXI",
    "n": "DAX                           P",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -588,8 +591,19 @@
    ]
   },
   {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "HCA",
+   "n": "HCA Healthcare, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -600,16 +614,6 @@
   {
    "s": "DNP.WA",
    "n": "DNP C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -668,8 +672,8 @@
    ]
   },
   {
-   "s": "HCA",
-   "n": "HCA Healthcare, Inc.",
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -818,18 +822,18 @@
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "COHR",
-   "n": "Coherent Corp.",
+   "s": "DDOG",
+   "n": "Datadog, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -838,13 +842,13 @@
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "tu działało 2/2"
    ]
   },
   {
@@ -949,13 +953,13 @@
    ]
   },
   {
-   "s": "DDOG",
-   "n": "Datadog, Inc.",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1103,13 +1107,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 3/3"
    ]
   },
   {
@@ -1175,22 +1179,14 @@
    ]
   },
   {
-   "s": "EME",
-   "n": "EMCOR Group, Inc.",
+   "s": "COHR",
+   "n": "Coherent Corp.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
-  },
-  {
-   "s": "ASML",
-   "n": "ASML Holding N.V. - New York Re",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
   },
   {
    "s": "STLD",
@@ -1225,8 +1221,8 @@
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "ASML",
+   "n": "ASML Holding N.V. - New York Re",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1249,8 +1245,8 @@
    "why": []
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "PKG",
+   "n": "Packaging Corporation of Americ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1281,8 +1277,8 @@
    "why": []
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1299,14 +1295,6 @@
   {
    "s": "GLW",
    "n": "Corning Incorporated",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1345,8 +1333,8 @@
    "why": []
   },
   {
-   "s": "^GSPC",
-   "n": "S&P 500",
+   "s": "COF",
+   "n": "Capital One Financial Corporati",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1553,24 +1541,24 @@
    "why": []
   },
   {
-   "s": "COF",
-   "n": "Capital One Financial Corporati",
+   "s": "^GSPC",
+   "n": "S&P 500",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "PKG",
-   "n": "Packaging Corporation of Americ",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4534,7 +4522,7 @@
    338.778
   ],
   "DOV": [
-   "sprzedaj",
+   "rozwaz",
    185.269
   ],
   "DRI": [
@@ -5002,8 +4990,8 @@
    206.801
   ],
   "JCI": [
-   "trzymaj",
-   130.7
+   "dokup",
+   127.383
   ],
   "JKHY": [
    "trzymaj",
@@ -6066,18 +6054,8 @@
    78.804
   ]
  },
- "nextId": 1090,
+ "nextId": 1091,
  "events": [
-  {
-   "id": 790,
-   "at": "2026-12-12T08:29:25.782772Z",
-   "s": "ALV.DE",
-   "n": "Allianz SE                    v",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 462.3999938964844,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
   {
    "id": 791,
    "at": "2026-12-12T08:29:25.782772Z",
@@ -9660,6 +9638,21 @@
    "h": "Korekta A-B-C i potwierdzenie są, ale cena już blisko oporu - stosunek zysku do ryzyka za słaby. Czekam na lepsze miejsce.",
    "score": 1.5,
    "wok": null
+  },
+  {
+   "id": 1090,
+   "at": "2026-12-28T15:31:22.105679Z",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 142.69000244140625,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 0 z 4 (informacyjnie).",
+   "score": 1.5,
+   "wok": false,
+   "st": 127.38329818725586,
+   "t1": 160.0500030517578,
+   "t2": 222.60672750599275
   }
  ],
  "sig": {
@@ -9760,7 +9753,7 @@
   "CF": "obserwuj",
   "CEG": "nie",
   "CHD": "czekaj",
-  "CFG": "obserwuj",
+  "CFG": "czekaj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
   "CIEN": "obserwuj",
@@ -9831,7 +9824,7 @@
   "EL": "uwaga",
   "EIX": "obserwuj",
   "EG": "czekaj",
-  "EME": "obserwuj",
+  "EME": "czekaj",
   "EMR": "obserwuj",
   "EQIX": "czekaj",
   "EOG": "czekaj",
@@ -9930,7 +9923,7 @@
   "JBHT": "czekaj",
   "JBL": "nie",
   "JKHY": "obserwuj",
-  "JCI": "obserwuj",
+  "JCI": "kup",
   "JNJ": "czekaj",
   "KDP": "obserwuj",
   "JPM": "czekaj",
@@ -11514,7 +11507,7 @@
   "FDS|kup": "2026-12-24T14:31:17.269966Z",
   "GEHC|pos": "2026-12-24T13:26:27.643963Z",
   "IBKR|neg": "2026-12-20T01:58:37.997947Z",
-  "JCI|kup": "2026-12-24T13:26:27.643963Z",
+  "JCI|kup": "2026-12-28T15:31:22.105679Z",
   "PCAR|neg": "2026-12-20T01:58:37.997947Z",
   "PSA|kup": "2026-12-28T15:01:19.941981Z",
   "AMT|kup": "2026-12-19T01:26:25.083456Z",
