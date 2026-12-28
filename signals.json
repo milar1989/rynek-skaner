@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:41:17.087965Z",
+ "updated": "2026-12-28T09:46:12.589520Z",
  "top": [
   {
    "s": "LDOS",
@@ -162,13 +162,13 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -222,13 +222,13 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -246,14 +246,15 @@
    ]
   },
   {
-   "s": "LLY",
-   "n": "Eli Lilly and Company",
+   "s": "CRI.WA",
+   "n": "CRI C.XWAR PLN",
    "sig": "kup",
    "score": 2.0,
    "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2",
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/1",
     "tydzień nie potwierdza"
    ]
   },
@@ -279,6 +280,18 @@
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tu słabo: 1/3",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "LLY",
+   "n": "Eli Lilly and Company",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2",
     "tydzień nie potwierdza"
    ]
   },
@@ -316,30 +329,6 @@
    ]
   },
   {
-   "s": "CRI.WA",
-   "n": "CRI C.XWAR PLN",
-   "sig": "kup",
-   "score": 1.0,
-   "wok": false,
-   "why": [
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "ENT.WA",
-   "n": "ENT C.XWAR PLN",
-   "sig": "kup",
-   "score": 1.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/2",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "IVZ",
    "n": "Invesco Ltd",
    "sig": "kup",
@@ -356,6 +345,17 @@
    "score": 0.5,
    "wok": false,
    "why": [
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "ENT.WA",
+   "n": "ENT C.XWAR PLN",
+   "sig": "kup",
+   "score": 0.0,
+   "wok": false,
+   "why": [
+    "tu słabo: 0/2",
     "tydzień nie potwierdza"
    ]
   },
@@ -404,8 +404,8 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -448,8 +448,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -580,8 +580,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -591,8 +591,8 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -602,8 +602,8 @@
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -672,8 +672,8 @@
    ]
   },
   {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -842,23 +842,24 @@
    ]
   },
   {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "CVX",
+   "n": "Chevron Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -953,13 +954,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1116,14 +1117,13 @@
    ]
   },
   {
-   "s": "CVX",
-   "n": "Chevron Corporation",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1247,8 +1247,8 @@
    "why": []
   },
   {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1279,8 +1279,8 @@
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1343,8 +1343,8 @@
    "why": []
   },
   {
-   "s": "PLD",
-   "n": "Prologis, Inc.",
+   "s": "ASML",
+   "n": "ASML Holding N.V. - New York Re",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1551,24 +1551,24 @@
    "why": []
   },
   {
-   "s": "ASML",
-   "n": "ASML Holding N.V. - New York Re",
+   "s": "PLD",
+   "n": "Prologis, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3662,7 +3662,7 @@
    48.114
   ],
   "FTE.WA": [
-   "rozwaz",
+   "sprzedaj",
    9.801
   ],
   "GRX.WA": [
@@ -3802,8 +3802,8 @@
    8.4348
   ],
   "PLW.WA": [
-   "sprzedaj",
-   252.45
+   "rozwaz",
+   232.65
   ],
   "PKO.WA": [
    "trzymaj",
