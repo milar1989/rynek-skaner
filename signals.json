@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:51:17.310370Z",
+ "updated": "2026-12-28T15:56:24.637861Z",
  "top": [
   {
    "s": "LDOS",
@@ -176,8 +176,8 @@
    ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -188,15 +188,15 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -212,8 +212,8 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -260,16 +260,15 @@
    ]
   },
   {
-   "s": "CRI.WA",
-   "n": "CRI C.XWAR PLN",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
-   "score": 2.0,
-   "wok": false,
+   "score": 2.5,
+   "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -310,6 +309,19 @@
    ]
   },
   {
+   "s": "CRI.WA",
+   "n": "CRI C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/1",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "ORLY",
    "n": "O'Reilly Automotive, Inc.",
    "sig": "kup",
@@ -332,24 +344,12 @@
    ]
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": false,
-   "why": [
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "ENT.WA",
    "n": "ENT C.XWAR PLN",
    "sig": "kup",
-   "score": 1.0,
+   "score": 0.0,
    "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/2",
     "tydzień nie potwierdza"
    ]
@@ -399,8 +399,8 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -443,14 +443,14 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -575,8 +575,19 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -586,19 +597,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
+   "s": "DOC",
+   "n": "Healthpeak Properties, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -687,8 +687,8 @@
    ]
   },
   {
-   "s": "DOC",
-   "n": "Healthpeak Properties, Inc.",
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -827,23 +827,24 @@
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "CF",
+   "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -959,13 +960,13 @@
    ]
   },
   {
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1112,14 +1113,13 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1258,8 +1258,8 @@
    "why": []
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "APO",
+   "n": "Apollo Global Management, Inc. ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1282,8 +1282,8 @@
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1338,8 +1338,8 @@
    "why": []
   },
   {
-   "s": "PLD",
-   "n": "Prologis, Inc.",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1562,24 +1562,24 @@
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "PLD",
+   "n": "Prologis, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "APO",
-   "n": "Apollo Global Management, Inc. ",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3911,7 +3911,7 @@
    125.73
   ],
   "WPL.WA": [
-   "sprzedaj",
+   "rozwaz",
    47.817
   ],
   "WTN.WA": [
@@ -4223,7 +4223,7 @@
    184.17
   ],
   "BKNG": [
-   "sprzedaj",
+   "rozwaz",
    143.203
   ],
   "BF-B": [
@@ -4891,7 +4891,7 @@
    210.84
   ],
   "HRL": [
-   "sprzedaj",
+   "rozwaz",
    17.8101
   ],
   "HPQ": [
@@ -5683,7 +5683,7 @@
    1095.43
   ],
   "SYK": [
-   "rozwaz",
+   "sprzedaj",
    282.536
   ],
   "SYY": [
