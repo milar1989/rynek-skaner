@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:56:24.637861Z",
+ "updated": "2026-12-28T16:01:12.717636Z",
  "top": [
   {
    "s": "LDOS",
@@ -176,6 +176,18 @@
    ]
   },
   {
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "MNC.WA",
    "n": "MNC C.XWAR PLN",
    "sig": "kup",
@@ -188,18 +200,6 @@
    ]
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "GPC",
    "n": "Genuine Parts Company",
    "sig": "kup",
@@ -209,18 +209,6 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
    ]
   },
   {
@@ -269,6 +257,18 @@
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": false,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -322,17 +322,6 @@
    ]
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ACN",
    "n": "Accenture plc",
    "sig": "kup",
@@ -347,11 +336,22 @@
    "s": "ENT.WA",
    "n": "ENT C.XWAR PLN",
    "sig": "kup",
-   "score": 0.0,
+   "score": 1.0,
    "wok": false,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/2",
     "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
+   "sig": "kup",
+   "score": 0.5,
+   "wok": true,
+   "why": [
+    "tydzień potwierdza"
    ]
   },
   {
@@ -410,17 +410,6 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "ESS",
    "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
@@ -454,14 +443,14 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -586,8 +575,19 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -597,8 +597,8 @@
    ]
   },
   {
-   "s": "DOC",
-   "n": "Healthpeak Properties, Inc.",
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -609,16 +609,6 @@
   {
    "s": "UHS",
    "n": "Universal Health Services, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "AVY",
-   "n": "Avery Dennison Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -687,8 +677,8 @@
    ]
   },
   {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
+   "s": "DOC",
+   "n": "Healthpeak Properties, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -827,34 +817,33 @@
    ]
   },
   {
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
+   "s": "AVY",
+   "n": "Avery Dennison Corporation",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/4"
+    "tu działało 2/2"
    ]
   },
   {
@@ -960,13 +949,13 @@
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "CF",
+   "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1113,13 +1102,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "LYB",
+   "n": "LyondellBasell Industries NV",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 2/4"
    ]
   },
   {
@@ -1194,12 +1183,15 @@
    ]
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "ASML",
@@ -1210,8 +1202,8 @@
    "why": []
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1258,8 +1250,8 @@
    "why": []
   },
   {
-   "s": "APO",
-   "n": "Apollo Global Management, Inc. ",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1282,16 +1274,8 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "SPY",
-   "n": "State Street SPDR S&P 500 ETF T",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1346,8 +1330,8 @@
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "PLD",
+   "n": "Prologis, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1562,24 +1546,24 @@
    "why": []
   },
   {
-   "s": "PLD",
-   "n": "Prologis, Inc.",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "SPY",
+   "n": "State Street SPDR S&P 500 ETF T",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "APO",
+   "n": "Apollo Global Management, Inc. ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3595,8 +3579,8 @@
    117.414
   ],
   "BOS.WA": [
-   "trzymaj",
-   9.8307
+   "dokup",
+   9.405
   ],
   "BRS.WA": [
    "sprzedaj",
@@ -4223,7 +4207,7 @@
    184.17
   ],
   "BKNG": [
-   "rozwaz",
+   "sprzedaj",
    143.203
   ],
   "BF-B": [
@@ -5391,8 +5375,8 @@
    298.267
   ],
   "ORLY": [
-   "dokup",
-   81.7641
+   "trzymaj",
+   83.16
   ],
   "OXY": [
    "trzymaj",
@@ -5683,7 +5667,7 @@
    1095.43
   ],
   "SYK": [
-   "sprzedaj",
+   "rozwaz",
    282.536
   ],
   "SYY": [
@@ -6075,18 +6059,8 @@
    78.804
   ]
  },
- "nextId": 1091,
+ "nextId": 1092,
  "events": [
-  {
-   "id": 791,
-   "at": "2026-12-12T08:29:25.782772Z",
-   "s": "FRE.DE",
-   "n": "Fresenius SE & Co. KGaA       N",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 50.880001068115234,
-   "h": "Korekta trwa (A). Strefa zakupu 41.42–41.55; kupuję dopiero po A-B-C i impulsie w górę."
-  },
   {
    "id": 792,
    "at": "2026-12-12T08:29:25.782772Z",
@@ -9674,6 +9648,21 @@
    "st": 127.38329818725586,
    "t1": 160.0500030517578,
    "t2": 222.60672750599275
+  },
+  {
+   "id": 1091,
+   "at": "2026-12-28T16:01:12.717636Z",
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 10.359999656677246,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i młotek przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 0.5,
+   "wok": true,
+   "st": 9.405,
+   "t1": 11.859999656677246,
+   "t2": 16.489390644651866
   }
  ],
  "sig": {
@@ -9774,7 +9763,7 @@
   "CF": "obserwuj",
   "CEG": "nie",
   "CHD": "czekaj",
-  "CFG": "obserwuj",
+  "CFG": "czekaj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
   "CIEN": "obserwuj",
@@ -10035,7 +10024,7 @@
   "OMC": "czekaj",
   "ON": "nie",
   "ORCL": "nie",
-  "ORLY": "kup",
+  "ORLY": "czekaj",
   "PANW": "czekaj",
   "OTIS": "nie",
   "P": "czekaj",
@@ -10260,7 +10249,7 @@
   "BIO.WA": "nie",
   "BHW.WA": "czekaj",
   "BNP.WA": "uwaga",
-  "BOS.WA": "obserwuj",
+  "BOS.WA": "kup",
   "BRS.WA": "nie",
   "CAR.WA": "czekaj",
   "CDR.WA": "czekaj",
@@ -11138,7 +11127,7 @@
   "SY1.DE|neg": "2026-11-11T02:05:23.468763Z",
   "DNP.WA|neg": "2026-11-11T02:05:23.468763Z",
   "APT.WA|pos": "2026-12-28T08:01:20.926002Z",
-  "BOS.WA|kup": "2026-12-24T09:21:12.810418Z",
+  "BOS.WA|kup": "2026-12-28T16:01:12.717636Z",
   "ALLE|neg": "2026-12-28T14:56:14.252097Z",
   "AVGO|neg": "2026-11-11T17:16:04.448909Z",
   "CARR|pos": "2026-12-09T18:52:39.835057Z",
