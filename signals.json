@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:16:18.253831Z",
+ "updated": "2026-12-28T18:21:13.005563Z",
  "top": [
   {
    "s": "LDOS",
@@ -188,14 +188,14 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -224,14 +224,14 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -409,8 +409,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -453,8 +453,8 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -585,8 +585,8 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -596,8 +596,8 @@
    ]
   },
   {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -607,8 +607,8 @@
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
+   "s": "KR",
+   "n": "Kroger Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -677,8 +677,8 @@
    ]
   },
   {
-   "s": "KR",
-   "n": "Kroger Company (The)",
+   "s": "RMD",
+   "n": "ResMed Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -837,23 +837,23 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "DVA",
+   "n": "DaVita Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 3/3"
    ]
   },
   {
@@ -959,13 +959,13 @@
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1112,13 +1112,13 @@
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1244,8 +1244,8 @@
    "why": []
   },
   {
-   "s": "PKG",
-   "n": "Packaging Corporation of Americ",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1276,8 +1276,8 @@
    "why": []
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1332,8 +1332,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "GLW",
+   "n": "Corning Incorporated",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1540,30 +1540,28 @@
    "why": []
   },
   {
-   "s": "GLW",
-   "n": "Corning Incorporated",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SNPS",
-   "n": "Synopsys, Inc.",
+   "s": "PKG",
+   "n": "Packaging Corporation of Americ",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "TER",
@@ -1748,6 +1746,16 @@
   {
    "s": "LHX",
    "n": "L3Harris Technologies, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "SNPS",
+   "n": "Synopsys, Inc.",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -4703,7 +4711,7 @@
    45.4212
   ],
   "FICO": [
-   "rozwaz",
+   "sprzedaj",
    598.95
   ],
   "FIS": [
@@ -5159,7 +5167,7 @@
    84.1599
   ],
   "MDT": [
-   "rozwaz",
+   "sprzedaj",
    88.7436
   ],
   "META": [
@@ -5632,7 +5640,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   128.65
+   128.613
   ],
   "SW": [
    "rozwaz",
@@ -9754,7 +9762,7 @@
   "CF": "obserwuj",
   "CEG": "nie",
   "CHD": "czekaj",
-  "CFG": "czekaj",
+  "CFG": "obserwuj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
   "CIEN": "obserwuj",
