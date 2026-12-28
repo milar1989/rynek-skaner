@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-28T15:01:19.941981Z",
+ "updated": "2026-12-28T15:06:13.323990Z",
  "top": [
   {
    "s": "LDOS",
    "n": "Leidos Holdings, Inc.",
+   "sig": "kup",
+   "score": 4.0,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "kup",
    "score": 4.0,
    "wok": true,
@@ -149,19 +163,6 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "JSW.WA",
    "n": "JSW C.XWAR PLN",
    "sig": "kup",
@@ -297,17 +298,6 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ORLY",
    "n": "O'Reilly Automotive, Inc.",
    "sig": "kup",
@@ -319,14 +309,25 @@
    ]
   },
   {
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "ACN",
    "n": "Accenture plc",
    "sig": "kup",
    "score": 1.5,
-   "wok": false,
+   "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -363,14 +364,14 @@
    ]
   },
   {
-   "s": "APT.WA",
-   "n": "APT C.XWAR PLN",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/3"
+    "tu działało 1/2"
    ]
   },
   {
@@ -550,17 +551,6 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
    "s": "ECL",
    "n": "Ecolab Inc.",
    "sig": "obserwuj",
@@ -572,14 +562,24 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "HCA",
+   "n": "HCA Healthcare, Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -673,8 +673,8 @@
    ]
   },
   {
-   "s": "HCA",
-   "n": "HCA Healthcare, Inc.",
+   "s": "AJG",
+   "n": "Arthur J. Gallagher & Co.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -803,23 +803,23 @@
    ]
   },
   {
-   "s": "AJG",
-   "n": "Arthur J. Gallagher & Co.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "APT.WA",
+   "n": "APT C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/3"
+   ]
+  },
+  {
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
    ]
   },
   {
@@ -1089,13 +1089,13 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1170,12 +1170,14 @@
    ]
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "EME",
+   "n": "EMCOR Group, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 2/2"
+   ]
   },
   {
    "s": "JCI",
@@ -1242,8 +1244,8 @@
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1330,8 +1332,8 @@
    "why": []
   },
   {
-   "s": "Q",
-   "n": "Qnity Electronics, Inc.",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1554,22 +1556,20 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "Q",
+   "n": "Qnity Electronics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SNPS",
-   "n": "Synopsys, Inc.",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "TER",
@@ -1734,6 +1734,16 @@
   {
    "s": "LHX",
    "n": "L3Harris Technologies, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "SNPS",
+   "n": "Synopsys, Inc.",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -3614,7 +3624,7 @@
   ],
   "EAT.WA": [
    "sprzedaj",
-   8.0883
+   7.9101
   ],
   "ENA.WA": [
    "rozwaz",
@@ -3770,7 +3780,7 @@
   ],
   "PCR.WA": [
    "sprzedaj",
-   57.816
+   57.717
   ],
   "PEN.WA": [
    "rozwaz",
@@ -4033,7 +4043,7 @@
    75.5766
   ],
   "ALLE": [
-   "trzymaj",
+   "rozwaz",
    175.2
   ],
   "AMCR": [
@@ -4189,7 +4199,7 @@
    184.17
   ],
   "BKNG": [
-   "sprzedaj",
+   "rozwaz",
    143.203
   ],
   "BF-B": [
@@ -4509,7 +4519,7 @@
    338.778
   ],
   "DOV": [
-   "rozwaz",
+   "sprzedaj",
    185.269
   ],
   "DRI": [
@@ -4529,7 +4539,7 @@
    69.3396
   ],
   "DUK": [
-   "rozwaz",
+   "sprzedaj",
    122.077
   ],
   "ECHO": [
@@ -4689,7 +4699,7 @@
    45.4212
   ],
   "FICO": [
-   "sprzedaj",
+   "rozwaz",
    598.95
   ],
   "FIS": [
@@ -5618,7 +5628,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   130.512
+   130.482
   ],
   "SW": [
    "rozwaz",
@@ -9675,7 +9685,7 @@
   "ALGN": "nie",
   "ALB": "obserwuj",
   "ALL": "czekaj",
-  "ALLE": "czekaj",
+  "ALLE": "uwaga",
   "AMAT": "obserwuj",
   "AMD": "nie",
   "AMCR": "nie",
@@ -9809,7 +9819,7 @@
   "EL": "uwaga",
   "EIX": "obserwuj",
   "EG": "czekaj",
-  "EME": "czekaj",
+  "EME": "obserwuj",
   "EMR": "obserwuj",
   "EQIX": "czekaj",
   "EOG": "czekaj",
