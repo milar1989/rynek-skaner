@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:06:12.382277Z",
+ "updated": "2026-12-28T12:11:14.507681Z",
  "top": [
   {
    "s": "LDOS",
@@ -162,13 +162,26 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/1",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -186,32 +199,8 @@
    ]
   },
   {
-   "s": "IMC.WA",
-   "n": "IMC C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "T",
    "n": "AT&T Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -241,6 +230,30 @@
    "wok": true,
    "why": [
     "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "IMC.WA",
+   "n": "IMC C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -348,14 +361,14 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
+   "s": "ENT.WA",
+   "n": "ENT C.XWAR PLN",
+   "sig": "kup",
+   "score": 0.0,
+   "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu słabo: 0/2",
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -392,17 +405,6 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
    "s": "VOX.WA",
    "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
@@ -436,8 +438,8 @@
    ]
   },
   {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -568,8 +570,8 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -579,8 +581,19 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -591,16 +604,6 @@
   {
    "s": "RVTY",
    "n": "Revvity, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -669,8 +672,8 @@
    ]
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -819,33 +822,33 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "CIEN",
+   "n": "Ciena Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "DDOG",
-   "n": "Datadog, Inc.",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -951,13 +954,13 @@
    ]
   },
   {
-   "s": "CIEN",
-   "n": "Ciena Corporation",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1103,13 +1106,13 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "DDOG",
+   "n": "Datadog, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1186,12 +1189,14 @@
    ]
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 3/3"
+   ]
   },
   {
    "s": "EFX",
@@ -1242,8 +1247,8 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1274,8 +1279,8 @@
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1330,8 +1335,8 @@
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1546,30 +1551,28 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "XTB.WA",
-   "n": "XTB C.XWAR PLN",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "HAL",
@@ -1739,6 +1742,16 @@
    "wok": null,
    "why": [
     "tu słabo: 1/3"
+   ]
+  },
+  {
+   "s": "XTB.WA",
+   "n": "XTB C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
    ]
   }
  ],
@@ -3629,7 +3642,7 @@
    225.72
   ],
   "ENT.WA": [
-   "rozwaz",
+   "dokup",
    44.55
   ],
   "ERB.WA": [
@@ -3669,8 +3682,8 @@
    20.3445
   ],
   "JSW.WA": [
-   "trzymaj",
-   24.057
+   "dokup",
+   22.374
   ],
   "ING.WA": [
    "trzymaj",
@@ -10227,7 +10240,7 @@
   "ECH.WA": "czekaj",
   "ELT.WA": "nie",
   "ENA.WA": "nie",
-  "ENT.WA": "nie",
+  "ENT.WA": "kup",
   "ERB.WA": "nie",
   "EUR.WA": "nie",
   "FTE.WA": "nie",
@@ -10238,7 +10251,7 @@
   "IMC.WA": "kup",
   "ING.WA": "czekaj",
   "KER.WA": "czekaj",
-  "JSW.WA": "obserwuj",
+  "JSW.WA": "kup",
   "KGH.WA": "obserwuj",
   "KGN.WA": "czekaj",
   "KRU.WA": "nie",
