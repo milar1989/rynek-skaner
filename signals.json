@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:36:22.306228Z",
+ "updated": "2026-12-28T20:41:29.567383Z",
  "top": [
   {
    "s": "LDOS",
@@ -365,13 +365,14 @@
    ]
   },
   {
-   "s": "PKG",
-   "n": "Packaging Corporation of Americ",
-   "sig": "kup",
-   "score": 0.5,
-   "wok": false,
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
    "why": [
-    "tydzień nie potwierdza"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -573,17 +574,6 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
    "s": "ESS",
    "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
@@ -595,14 +585,24 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "RMD",
+   "n": "ResMed Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -666,8 +666,8 @@
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -826,18 +826,18 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -955,16 +955,6 @@
    "wok": null,
    "why": [
     "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
    ]
   },
   {
@@ -1101,8 +1091,8 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1171,6 +1161,14 @@
    ]
   },
   {
+   "s": "PKG",
+   "n": "Packaging Corporation of Americ",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
    "s": "MIL.WA",
    "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
@@ -1235,16 +1233,8 @@
    "why": []
   },
   {
-   "s": "SNA",
-   "n": "Snap-On Incorporated",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "GLW",
-   "n": "Corning Incorporated",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1331,8 +1321,8 @@
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1539,22 +1529,20 @@
    "why": []
   },
   {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "WYNN",
-   "n": "Wynn Resorts, Limited",
+   "s": "GLW",
+   "n": "Corning Incorporated",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/3"
-   ]
+   "why": []
   },
   {
    "s": "TROW",
@@ -1744,6 +1732,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "WYNN",
+   "n": "Wynn Resorts, Limited",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/3"
    ]
   }
  ],
@@ -4170,7 +4168,7 @@
    169.201
   ],
   "BAX": [
-   "rozwaz",
+   "sprzedaj",
    24.8292
   ],
   "BALL": [
@@ -4594,7 +4592,7 @@
    941.302
   ],
   "ERIE": [
-   "rozwaz",
+   "sprzedaj",
    241.055
   ],
   "EOG": [
@@ -5126,7 +5124,7 @@
    113.375
   ],
   "MAS": [
-   "trzymaj",
+   "rozwaz",
    75.0222
   ],
   "MCHP": [
@@ -5414,7 +5412,7 @@
    140.857
   ],
   "PKG": [
-   "dokup",
+   "trzymaj",
    224.067
   ],
   "PHM": [
@@ -5582,7 +5580,7 @@
    81.2889
   ],
   "SNA": [
-   "trzymaj",
+   "rozwaz",
    326.769
   ],
   "SOLV": [
@@ -9746,7 +9744,7 @@
   "CF": "obserwuj",
   "CEG": "nie",
   "CHD": "uwaga",
-  "CFG": "czekaj",
+  "CFG": "obserwuj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
   "CIEN": "obserwuj",
@@ -9951,7 +9949,7 @@
   "MA": "czekaj",
   "MAA": "nie",
   "MAR": "czekaj",
-  "MAS": "czekaj",
+  "MAS": "uwaga",
   "MCHP": "czekaj",
   "MCD": "czekaj",
   "MDLZ": "czekaj",
@@ -10021,7 +10019,7 @@
   "PFG": "czekaj",
   "PG": "czekaj",
   "PGR": "nie",
-  "PKG": "kup",
+  "PKG": "obserwuj",
   "PH": "czekaj",
   "PHM": "nie",
   "PLTR": "czekaj",
@@ -10065,7 +10063,7 @@
   "SMCI": "nie",
   "SLB": "czekaj",
   "SNDK": "nie",
-  "SNA": "obserwuj",
+  "SNA": "nie",
   "SNPS": "obserwuj",
   "SO": "nie",
   "SOLV": "obserwuj",
