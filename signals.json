@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:06:15.587775Z",
+ "updated": "2026-12-28T16:11:17.913865Z",
  "top": [
   {
    "s": "LOW",
@@ -189,15 +189,15 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "IMC.WA",
+   "n": "IMC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tydzień potwierdza"
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -225,15 +225,15 @@
    ]
   },
   {
-   "s": "IMC.WA",
-   "n": "IMC C.XWAR PLN",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 2.5,
-   "wok": false,
+   "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
+    "realny cel",
+    "tydzień potwierdza"
    ]
   },
   {
@@ -323,13 +323,13 @@
    ]
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "tydzień potwierdza"
    ]
   },
@@ -345,14 +345,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
    "sig": "kup",
    "score": 1.5,
-   "wok": false,
+   "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień nie potwierdza"
+    "realny cel",
+    "tydzień potwierdza"
    ]
   },
   {
@@ -411,14 +411,14 @@
    ]
   },
   {
-   "s": "APT.WA",
-   "n": "APT C.XWAR PLN",
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/3"
+    "tu działało 1/2"
    ]
   },
   {
@@ -455,8 +455,8 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -587,8 +587,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -598,19 +598,19 @@
    ]
   },
   {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
+   "s": "APT.WA",
+   "n": "APT C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/3"
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "DOC",
+   "n": "Healthpeak Properties, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -679,8 +679,8 @@
    ]
   },
   {
-   "s": "DOC",
-   "n": "Healthpeak Properties, Inc.",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -829,8 +829,8 @@
    ]
   },
   {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -839,13 +839,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "LYB",
+   "n": "LyondellBasell Industries NV",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/4"
    ]
   },
   {
@@ -961,8 +961,8 @@
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1105,13 +1105,13 @@
    ]
   },
   {
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/4"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1162,17 +1162,6 @@
    "wok": null,
    "why": [
     "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
    ]
   },
   {
@@ -1260,8 +1249,8 @@
    "why": []
   },
   {
-   "s": "ASML",
-   "n": "ASML Holding N.V. - New York Re",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1292,16 +1281,8 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "COF",
-   "n": "Capital One Financial Corporati",
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1348,8 +1329,8 @@
    "why": []
   },
   {
-   "s": "NVDA",
-   "n": "NVIDIA Corporation",
+   "s": "TRMB",
+   "n": "Trimble Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1564,24 +1545,24 @@
    "why": []
   },
   {
-   "s": "TRMB",
-   "n": "Trimble Inc.",
+   "s": "NVDA",
+   "n": "NVIDIA Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "COF",
+   "n": "Capital One Financial Corporati",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "ASML",
+   "n": "ASML Holding N.V. - New York Re",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4069,7 +4050,7 @@
    75.5766
   ],
   "ALLE": [
-   "rozwaz",
+   "trzymaj",
    175.2
   ],
   "AMCR": [
@@ -5181,7 +5162,7 @@
    84.1599
   ],
   "MDT": [
-   "sprzedaj",
+   "rozwaz",
    88.7436
   ],
   "META": [
@@ -9718,7 +9699,7 @@
   "ALGN": "nie",
   "ALB": "obserwuj",
   "ALL": "czekaj",
-  "ALLE": "uwaga",
+  "ALLE": "czekaj",
   "AMAT": "obserwuj",
   "AMD": "nie",
   "AMCR": "nie",
@@ -9781,7 +9762,7 @@
   "CF": "obserwuj",
   "CEG": "nie",
   "CHD": "czekaj",
-  "CFG": "obserwuj",
+  "CFG": "czekaj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
   "CIEN": "obserwuj",
@@ -10220,7 +10201,7 @@
   "DBK.DE": "czekaj",
   "DHL.DE": "czekaj",
   "DTG.DE": "obserwuj",
-  "DTE.DE": "obserwuj",
+  "DTE.DE": "czekaj",
   "ENR.DE": "kup",
   "EOAN.DE": "nie",
   "G1A.DE": "czekaj",
