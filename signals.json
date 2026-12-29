@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:11:27.129739Z",
+ "updated": "2026-12-29T18:16:25.166171Z",
  "top": [
   {
    "s": "PYPL",
@@ -121,15 +121,15 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -181,15 +181,15 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
-   "wok": false,
+   "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -338,14 +338,14 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -503,19 +503,19 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -654,8 +654,8 @@
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -734,23 +734,23 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
    ]
   },
   {
@@ -876,13 +876,13 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1030,13 +1030,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1216,8 +1216,8 @@
    "why": []
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1272,8 +1272,8 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1496,16 +1496,8 @@
    "why": []
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1514,6 +1506,14 @@
   {
    "s": "GLW",
    "n": "Corning Incorporated",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
