@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:01:34.709655Z",
+ "updated": "2026-12-29T20:06:14.432440Z",
  "top": [
   {
    "s": "XOM",
@@ -121,13 +121,13 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -181,13 +181,13 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -340,8 +340,8 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -505,8 +505,8 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -516,8 +516,8 @@
    ]
   },
   {
-   "s": "BRO",
-   "n": "Brown & Brown, Inc.",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -656,8 +656,8 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "BRO",
+   "n": "Brown & Brown, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -746,24 +746,24 @@
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
    ]
   },
   {
@@ -878,13 +878,14 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1031,14 +1032,13 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1220,8 +1220,8 @@
    "why": []
   },
   {
-   "s": "EIX",
-   "n": "Edison International",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1276,8 +1276,8 @@
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1500,16 +1500,8 @@
    "why": []
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1518,6 +1510,14 @@
   {
    "s": "MGM",
    "n": "MGM Resorts International",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "EIX",
+   "n": "Edison International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4030,7 +4030,7 @@
    75.5766
   ],
   "ALLE": [
-   "rozwaz",
+   "trzymaj",
    175.2
   ],
   "AMCR": [
@@ -5235,7 +5235,7 @@
   ],
   "MU": [
    "sprzedaj",
-   704.633
+   704.316
   ],
   "NFLX": [
    "rozwaz",
@@ -5718,7 +5718,7 @@
    88.605
   ],
   "TTWO": [
-   "sprzedaj",
+   "rozwaz",
    195.565
   ],
   "TSN": [
@@ -6038,18 +6038,8 @@
    78.4723
   ]
  },
- "nextId": 1120,
+ "nextId": 1121,
  "events": [
-  {
-   "id": 820,
-   "at": "2026-12-15T15:43:35.910903Z",
-   "s": "ICE",
-   "n": "Intercontinental Exchange Inc.",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 175.57000732421875,
-   "h": "Korekta trwa (A). Strefa zakupu 169.20–169.64; kupuję dopiero po A-B-C i impulsie w górę."
-  },
   {
    "id": 821,
    "at": "2026-12-15T15:43:35.910903Z",
@@ -9690,6 +9680,16 @@
    "st": 53.61839984893799,
    "t1": 71.45999908447266,
    "t2": 92.8863110180944
+  },
+  {
+   "id": 1120,
+   "at": "2026-12-29T20:06:14.432440Z",
+   "s": "ALLE",
+   "n": "Allegion plc",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 183.47999572753906,
+   "h": "Korekta trwa (A). Strefa zakupu 142.00–142.03; kupuję dopiero po A-B-C i impulsie w górę."
   }
  ],
  "sig": {
@@ -9727,7 +9727,7 @@
   "ALGN": "nie",
   "ALB": "obserwuj",
   "ALL": "czekaj",
-  "ALLE": "uwaga",
+  "ALLE": "czekaj",
   "AMAT": "obserwuj",
   "AMD": "nie",
   "AMCR": "nie",
@@ -11174,7 +11174,7 @@
   "TRMB|pos": "2026-12-17T18:25:01.691943Z",
   "WEC|neg": "2026-12-15T15:43:35.910903Z",
   "MDB|kup": "2026-11-14T02:18:45.525649Z",
-  "ALLE|pos": "2026-12-28T15:01:19.941981Z",
+  "ALLE|pos": "2026-12-29T20:06:14.432440Z",
   "MCD|neg": "2026-12-09T18:52:39.835057Z",
   "ORLY|kup": "2026-12-29T18:26:22.198626Z",
   "PM|pos": "2026-12-12T08:29:25.782772Z",
