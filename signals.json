@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:16:15.216599Z",
+ "updated": "2026-12-29T20:21:14.115835Z",
  "top": [
   {
    "s": "TXT.WA",
@@ -63,19 +63,6 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tu działało 1/2",
     "tydzień potwierdza"
    ]
   },
@@ -182,18 +169,6 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "CINF",
    "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
@@ -226,6 +201,18 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "BRO",
+   "n": "Brown & Brown, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -320,6 +307,17 @@
    ]
   },
   {
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
    "s": "CNC",
    "n": "Centene Corporation",
    "sig": "obserwuj",
@@ -350,17 +348,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 3/3"
-   ]
-  },
-  {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
    ]
   },
   {
@@ -540,8 +527,19 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -660,16 +658,6 @@
    ]
   },
   {
-   "s": "BRO",
-   "n": "Brown & Brown, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "SHW",
    "n": "Sherwin-Williams Company (The)",
    "sig": "obserwuj",
@@ -730,8 +718,8 @@
    ]
   },
   {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -767,6 +755,17 @@
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -934,8 +933,8 @@
    ]
   },
   {
-   "s": "CIEN",
-   "n": "Ciena Corporation",
+   "s": "AIG",
+   "n": "American International Group, I",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1135,8 +1134,8 @@
    ]
   },
   {
-   "s": "AIG",
-   "n": "American International Group, I",
+   "s": "CIEN",
+   "n": "Ciena Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1145,15 +1144,12 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "CFG",
@@ -1228,8 +1224,8 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1532,8 +1528,8 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4238,7 +4234,7 @@
    184.14
   ],
   "BRO": [
-   "trzymaj",
+   "dokup",
    69.4188
   ],
   "BX": [
@@ -4614,8 +4610,8 @@
    44.8767
   ],
   "ESS": [
-   "dokup",
-   256.4
+   "trzymaj",
+   264.3
   ],
   "ES": [
    "trzymaj",
@@ -4806,8 +4802,8 @@
    264.33
   ],
   "GPC": [
-   "dokup",
-   89.8722
+   "trzymaj",
+   110.048
   ],
   "GPN": [
    "trzymaj",
@@ -9784,7 +9780,7 @@
   "BNY": "czekaj",
   "BRK-B": "czekaj",
   "BSX": "nie",
-  "BRO": "obserwuj",
+  "BRO": "kup",
   "BXP": "kup",
   "BX": "nie",
   "C": "czekaj",
@@ -9879,7 +9875,7 @@
   "ERIE": "nie",
   "EQT": "obserwuj",
   "ES": "czekaj",
-  "ESS": "kup",
+  "ESS": "obserwuj",
   "ETN": "obserwuj",
   "ETR": "nie",
   "EW": "czekaj",
@@ -9924,7 +9920,7 @@
   "GNRC": "czekaj",
   "GOOG": "nie",
   "GOOGL": "nie",
-  "GPC": "kup",
+  "GPC": "obserwuj",
   "GPN": "czekaj",
   "GRMN": "czekaj",
   "GS": "czekaj",
