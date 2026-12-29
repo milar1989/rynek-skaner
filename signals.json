@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:21:15.825581Z",
+ "updated": "2026-12-29T18:26:22.198626Z",
  "top": [
   {
    "s": "PYPL",
@@ -238,6 +238,17 @@
    ]
   },
   {
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "MNST",
    "n": "Monster Beverage Corporation",
    "sig": "kup",
@@ -340,17 +351,6 @@
   {
    "s": "SPGI",
    "n": "S&P Global Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -514,8 +514,19 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -536,16 +547,6 @@
   {
    "s": "HCA",
    "n": "HCA Healthcare, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -664,8 +665,8 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -734,6 +735,16 @@
    ]
   },
   {
+   "s": "ABBV",
+   "n": "AbbVie Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
    "s": "CL=F",
    "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
@@ -741,16 +752,6 @@
    "wok": null,
    "why": [
     "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
    ]
   },
   {
@@ -886,8 +887,8 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -918,13 +919,13 @@
    ]
   },
   {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 3/3"
    ]
   },
   {
@@ -1070,13 +1071,13 @@
    ]
   },
   {
-   "s": "OXY",
-   "n": "Occidental Petroleum Corporatio",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1110,26 +1111,28 @@
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "Q",
-   "n": "Qnity Electronics, Inc.",
+   "s": "OXY",
+   "n": "Occidental Petroleum Corporatio",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 2/3"
+   ]
   },
   {
-   "s": "ETN",
-   "n": "Eaton Corporation, PLC",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1224,8 +1227,8 @@
    "why": []
   },
   {
-   "s": "EIX",
-   "n": "Edison International",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1256,8 +1259,8 @@
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "ETN",
+   "n": "Eaton Corporation, PLC",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1384,8 +1387,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "Q",
+   "n": "Qnity Electronics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1512,22 +1515,20 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HOOD",
-   "n": "Robinhood Markets, Inc.",
+   "s": "EIX",
+   "n": "Edison International",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/2"
-   ]
+   "why": []
   },
   {
    "s": "MTX.DE",
@@ -1737,6 +1738,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "HOOD",
+   "n": "Robinhood Markets, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/2"
    ]
   }
  ],
@@ -5233,7 +5244,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   17.1864
+   17.1715
   ],
   "NDAQ": [
    "trzymaj",
@@ -5241,7 +5252,7 @@
   ],
   "MU": [
    "sprzedaj",
-   710.048
+   709.733
   ],
   "NFLX": [
    "rozwaz",
@@ -5360,8 +5371,8 @@
    298.267
   ],
   "ORLY": [
-   "trzymaj",
-   83.16
+   "dokup",
+   81.7641
   ],
   "OXY": [
    "trzymaj",
@@ -6044,18 +6055,8 @@
    78.4723
   ]
  },
- "nextId": 1118,
+ "nextId": 1119,
  "events": [
-  {
-   "id": 818,
-   "at": "2026-12-15T15:43:35.910903Z",
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
-   "t": "neg",
-   "why": "scenariusz zanegowany",
-   "p": 76.0199966430664,
-   "h": "Cena poniżej 77.96 (0.886 całego ruchu) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
-  },
   {
    "id": 819,
    "at": "2026-12-15T15:43:35.910903Z",
@@ -9686,6 +9687,21 @@
    "why": "poprawa",
    "p": 324.3800048828125,
    "h": "Korekta trwa (A-B-C-X-Y-Z---). Strefa zakupu 279.68–284.45; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 1118,
+   "at": "2026-12-29T18:26:22.198626Z",
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 90.5999984741211,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 3 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 1.5,
+   "wok": true,
+   "st": 81.76409637451172,
+   "t1": 102.11000061035156,
+   "t2": 113.54528608874601
   }
  ],
  "sig": {
@@ -10047,7 +10063,7 @@
   "OMC": "czekaj",
   "ON": "nie",
   "ORCL": "nie",
-  "ORLY": "czekaj",
+  "ORLY": "kup",
   "PANW": "czekaj",
   "OTIS": "nie",
   "P": "czekaj",
@@ -11172,7 +11188,7 @@
   "MDB|kup": "2026-11-14T02:18:45.525649Z",
   "ALLE|pos": "2026-12-28T15:01:19.941981Z",
   "MCD|neg": "2026-12-09T18:52:39.835057Z",
-  "ORLY|kup": "2026-12-28T14:31:13.965766Z",
+  "ORLY|kup": "2026-12-29T18:26:22.198626Z",
   "PM|pos": "2026-12-12T08:29:25.782772Z",
   "RSG|pos": "2026-11-12T04:05:34.365039Z",
   "SNDK|neg": "2026-11-12T04:05:34.365039Z",
