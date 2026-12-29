@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:16:12.117643Z",
+ "updated": "2026-12-29T08:21:17.210019Z",
  "top": [
   {
    "s": "PYPL",
@@ -69,6 +69,20 @@
   {
    "s": "CPS.WA",
    "n": "CPS C.XWAR PLN",
+   "sig": "kup",
+   "score": 4.0,
+   "wok": false,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/1",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "kup",
    "score": 4.0,
    "wok": false,
@@ -175,21 +189,8 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -200,13 +201,13 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -236,15 +237,15 @@
    ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -272,6 +273,18 @@
    ]
   },
   {
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "LLY",
    "n": "Eli Lilly and Company",
    "sig": "kup",
@@ -288,12 +301,12 @@
    "n": "CRI C.XWAR PLN",
    "sig": "kup",
    "score": 2.0,
-   "wok": false,
+   "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tu słabo: 0/1",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -332,17 +345,6 @@
    ]
   },
   {
-   "s": "MNST",
-   "n": "Monster Beverage Corporation",
-   "sig": "kup",
-   "score": 1.0,
-   "wok": false,
-   "why": [
-    "tu działało 2/2",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "ENT.WA",
    "n": "ENT C.XWAR PLN",
    "sig": "kup",
@@ -351,6 +353,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/2",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
+   "sig": "kup",
+   "score": 1.0,
+   "wok": false,
+   "why": [
+    "tu działało 2/2",
     "tydzień nie potwierdza"
    ]
   },
@@ -419,17 +432,6 @@
    ]
   },
   {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "CNC",
    "n": "Centene Corporation",
    "sig": "obserwuj",
@@ -474,14 +476,14 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -606,8 +608,19 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -617,8 +630,8 @@
    ]
   },
   {
-   "s": "BRO",
-   "n": "Brown & Brown, Inc.",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -627,8 +640,8 @@
    ]
   },
   {
-   "s": "AJG",
-   "n": "Arthur J. Gallagher & Co.",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -637,18 +650,8 @@
    ]
   },
   {
-   "s": "SHW",
-   "n": "Sherwin-Williams Company (The)",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "KR",
+   "n": "Kroger Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -677,8 +680,8 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "BRO",
+   "n": "Brown & Brown, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -767,16 +770,6 @@
    ]
   },
   {
-   "s": "EUNL.DE",
-   "n": "iShsIII-Core MSCI World U.ETF R",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "RMD",
    "n": "ResMed Inc.",
    "sig": "obserwuj",
@@ -827,8 +820,8 @@
    ]
   },
   {
-   "s": "KR",
-   "n": "Kroger Company (The)",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -847,34 +840,33 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Holdings Corporation",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "AJG",
+   "n": "Arthur J. Gallagher & Co.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
+   "s": "SHW",
+   "n": "Sherwin-Williams Company (The)",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -980,13 +972,13 @@
    ]
   },
   {
-   "s": "AIG",
-   "n": "American International Group, I",
+   "s": "CF",
+   "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1010,13 +1002,14 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1142,13 +1135,13 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "AIG",
+   "n": "American International Group, I",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1183,32 +1176,38 @@
    ]
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
+   "s": "SYY",
+   "n": "Sysco Holdings Corporation",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 2/2"
+   ]
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 2/2"
+   ]
   },
   {
-   "s": "CHRW",
-   "n": "C.H. Robinson Worldwide, Inc.",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1255,8 +1254,8 @@
    "why": []
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "APO",
+   "n": "Apollo Global Management, Inc. ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1279,8 +1278,8 @@
    "why": []
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1319,8 +1318,8 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "CHRW",
+   "n": "C.H. Robinson Worldwide, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1359,8 +1358,8 @@
    "why": []
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "WFC",
+   "n": "Wells Fargo & Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1431,8 +1430,8 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1551,16 +1550,16 @@
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "APO",
-   "n": "Apollo Global Management, Inc. ",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1659,16 +1658,6 @@
   {
    "s": "CVS",
    "n": "CVS Health Corporation",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "XTB.WA",
-   "n": "XTB C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -3373,7 +3362,7 @@
   ],
   "BEI.DE": [
    "trzymaj",
-   74.0718
+   75.1212
   ],
   "BMW.DE": [
    "rozwaz",
@@ -3581,7 +3570,7 @@
   ],
   "BFT.WA": [
    "trzymaj",
-   6217.2
+   4736.16
   ],
   "BIO.WA": [
    "rozwaz",
@@ -3688,8 +3677,8 @@
    9.801
   ],
   "GRX.WA": [
-   "trzymaj",
-   2.1186
+   "dokup",
+   2.0097
   ],
   "GPW.WA": [
    "trzymaj",
@@ -3805,7 +3794,7 @@
   ],
   "PCR.WA": [
    "sprzedaj",
-   57.816
+   58.113
   ],
   "PEN.WA": [
    "sprzedaj",
@@ -3849,7 +3838,7 @@
   ],
   "PZU.WA": [
    "trzymaj",
-   67.815
+   67.7952
   ],
   "RBW.WA": [
    "dokup",
@@ -3941,7 +3930,7 @@
   ],
   "EUNL.DE": [
    "trzymaj",
-   122.364
+   120.726
   ],
   "SXR8.DE": [
    "trzymaj",
@@ -6076,18 +6065,8 @@
    78.6951
   ]
  },
- "nextId": 1100,
+ "nextId": 1101,
  "events": [
-  {
-   "id": 800,
-   "at": "2026-12-13T00:28:01.065103Z",
-   "s": "ALR.WA",
-   "n": "ALR C.XWAR PLN",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 129.0,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
   {
    "id": 801,
    "at": "2026-12-13T00:28:01.065103Z",
@@ -9676,6 +9655,21 @@
    "why": "poprawa",
    "p": 153.94500732421875,
    "h": "Korekta trwa (A). Strefa zakupu 143.04–143.04; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 1100,
+   "at": "2026-12-29T08:21:17.210019Z",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 2.2860000133514404,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 2.5,
+   "wok": false,
+   "st": 2.009699971675873,
+   "t1": 2.819999933242798,
+   "t2": 3.498772680107697
   }
  ],
  "sig": {
@@ -10286,7 +10280,7 @@
   "FTE.WA": "nie",
   "GPP.WA": "czekaj",
   "GPW.WA": "czekaj",
-  "GRX.WA": "obserwuj",
+  "GRX.WA": "kup",
   "HUG.WA": "czekaj",
   "IMC.WA": "kup",
   "ING.WA": "czekaj",
@@ -10345,7 +10339,7 @@
   "VRG.WA": "czekaj",
   "WTN.WA": "nie",
   "WWL.WA": "nie",
-  "XTB.WA": "obserwuj",
+  "XTB.WA": "czekaj",
   "XTP.WA": "nie",
   "ZAB.WA": "czekaj",
   "SPY": "obserwuj",
@@ -10357,7 +10351,7 @@
   "GLD": "nie",
   "SLV": "nie",
   "VWCE.DE": "obserwuj",
-  "EUNL.DE": "obserwuj",
+  "EUNL.DE": "czekaj",
   "SXR8.DE": "czekaj",
   "EEM": "obserwuj",
   "IS3N.DE": "obserwuj",
@@ -11567,7 +11561,7 @@
   "ENR.DE|kup": "2026-12-28T08:16:27.393081Z",
   "CRI.WA|kup": "2026-12-28T08:16:27.393081Z",
   "CPS.WA|kup": "2026-12-28T08:16:27.393081Z",
-  "GRX.WA|kup": "2026-12-28T08:16:27.393081Z",
+  "GRX.WA|kup": "2026-12-29T08:21:17.210019Z",
   "IMC.WA|kup": "2026-12-28T08:16:27.393081Z",
   "RBW.WA|kup": "2026-12-28T08:16:27.393081Z",
   "JSW.WA|kup": "2026-12-28T09:51:16.409332Z",
