@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:36:15.378444Z",
+ "updated": "2026-12-29T08:41:18.735506Z",
  "top": [
   {
    "s": "PYPL",
@@ -135,14 +135,14 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -195,18 +195,6 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "GPC",
    "n": "Genuine Parts Company",
    "sig": "kup",
@@ -216,6 +204,30 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "SKA.WA",
+   "n": "SKA C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "tu działało 1/2",
+    "tydzień potwierdza"
    ]
   },
   {
@@ -350,17 +362,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
    ]
   },
   {
@@ -518,18 +519,19 @@
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "VMRK",
+   "n": "Vivmark Residential",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -658,8 +660,8 @@
    ]
   },
   {
-   "s": "VMRK",
-   "n": "Vivmark Residential",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -758,8 +760,18 @@
    ]
   },
   {
-   "s": "OXY",
-   "n": "Occidental Petroleum Corporatio",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "F",
+   "n": "Ford Motor Company",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -768,23 +780,13 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "SKA.WA",
-   "n": "SKA C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -891,13 +893,13 @@
    ]
   },
   {
-   "s": "F",
-   "n": "Ford Motor Company",
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1053,13 +1055,13 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "OXY",
+   "n": "Occidental Petroleum Corporatio",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/3"
    ]
   },
   {
@@ -1214,16 +1216,16 @@
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "APO",
+   "n": "Apollo Global Management, Inc. ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1278,8 +1280,8 @@
    "why": []
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
+   "s": "IVZ",
+   "n": "Invesco Ltd",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1494,24 +1496,24 @@
    "why": []
   },
   {
-   "s": "IVZ",
-   "n": "Invesco Ltd",
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "APO",
-   "n": "Apollo Global Management, Inc. ",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3833,7 +3835,7 @@
    17.8398
   ],
   "SKA.WA": [
-   "trzymaj",
+   "dokup",
    78.21
   ],
   "SNT.WA": [
@@ -6037,18 +6039,8 @@
    78.6951
   ]
  },
- "nextId": 1101,
+ "nextId": 1102,
  "events": [
-  {
-   "id": 801,
-   "at": "2026-12-13T00:28:01.065103Z",
-   "s": "ENA.WA",
-   "n": "ENA C.XWAR PLN",
-   "t": "neg",
-   "why": "trend spadkowy",
-   "p": 18.799999237060547,
-   "h": "Trend spadkowy - niższe szczyty i dołki. Nie kupuję, dopóki nie pojawi się impuls 5 fal w górę."
-  },
   {
    "id": 802,
    "at": "2026-12-13T00:28:01.065103Z",
@@ -9642,6 +9634,21 @@
    "st": 2.009699971675873,
    "t1": 2.819999933242798,
    "t2": 3.498772680107697
+  },
+  {
+   "id": 1101,
+   "at": "2026-12-29T08:41:18.735506Z",
+   "s": "SKA.WA",
+   "n": "SKA C.XWAR PLN",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 85.4000015258789,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 2.0,
+   "wok": true,
+   "st": 78.21,
+   "t1": 96.80000305175781,
+   "t2": 106.3859902016734
   }
  ],
  "sig": {
@@ -10296,7 +10303,7 @@
   "RVU.WA": "nie",
   "SGN.WA": "czekaj",
   "SEL.WA": "czekaj",
-  "SKA.WA": "obserwuj",
+  "SKA.WA": "kup",
   "SLV.WA": "nie",
   "SNT.WA": "czekaj",
   "STP.WA": "nie",
@@ -11491,7 +11498,7 @@
   "CSCO|neg": "2026-12-18T01:36:32.422796Z",
   "CIEN|pos": "2026-12-18T13:51:16.478769Z",
   "BNR.DE|pos": "2026-12-23T09:13:59.380059Z",
-  "SKA.WA|kup": "2026-12-24T01:52:26.870744Z",
+  "SKA.WA|kup": "2026-12-29T08:41:18.735506Z",
   "DRI|pos": "2026-12-20T01:58:37.997947Z",
   "FDS|kup": "2026-12-28T20:01:13.176236Z",
   "GEHC|pos": "2026-12-24T13:26:27.643963Z",
