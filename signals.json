@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:51:17.452266Z",
+ "updated": "2026-12-29T16:56:13.483175Z",
  "top": [
   {
    "s": "ARES",
@@ -134,15 +134,15 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
-   "wok": false,
+   "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -182,20 +182,20 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
-   "s": "BRO",
-   "n": "Brown & Brown, Inc.",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -215,17 +215,6 @@
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2",
     "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
    ]
   },
   {
@@ -351,8 +340,8 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -505,14 +494,24 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "AVY",
+   "n": "Avery Dennison Corporation",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -656,8 +655,8 @@
    ]
   },
   {
-   "s": "AVY",
-   "n": "Avery Dennison Corporation",
+   "s": "BRO",
+   "n": "Brown & Brown, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -736,23 +735,23 @@
    ]
   },
   {
-   "s": "EME",
-   "n": "EMCOR Group, Inc.",
+   "s": "NWSA",
+   "n": "News Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "SKA.WA",
-   "n": "SKA C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -878,13 +877,13 @@
    ]
   },
   {
-   "s": "NWSA",
-   "n": "News Corporation",
+   "s": "EME",
+   "n": "EMCOR Group, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1030,13 +1029,13 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "SKA.WA",
+   "n": "SKA C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1218,8 +1217,8 @@
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1274,8 +1273,8 @@
    "why": []
   },
   {
-   "s": "GC=F",
-   "n": "Gold Feb 27",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1498,16 +1497,8 @@
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "GC=F",
+   "n": "Gold Feb 27",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1516,6 +1507,14 @@
   {
    "s": "IS3N.DE",
    "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3959,7 +3958,7 @@
   ],
   "GC=F": [
    "trzymaj",
-   3531.23
+   3531.33
   ],
   "ABNB": [
    "trzymaj",
@@ -4230,7 +4229,7 @@
    184.14
   ],
   "BRO": [
-   "dokup",
+   "trzymaj",
    69.4188
   ],
   "BX": [
@@ -4995,7 +4994,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   299.747
+   299.742
   ],
   "KHC": [
    "rozwaz",
@@ -5006,7 +5005,7 @@
    285.209
   ],
   "JNJ": [
-   "rozwaz",
+   "trzymaj",
    247.411
   ],
   "KEY": [
@@ -5243,7 +5242,7 @@
   ],
   "MU": [
    "sprzedaj",
-   718.067
+   716.473
   ],
   "NFLX": [
    "rozwaz",
@@ -5934,7 +5933,7 @@
    144.223
   ],
   "XEL": [
-   "sprzedaj",
+   "rozwaz",
    74.6955
   ],
   "ZBRA": [
@@ -9771,7 +9770,7 @@
   "BNY": "czekaj",
   "BRK-B": "czekaj",
   "BSX": "nie",
-  "BRO": "kup",
+  "BRO": "obserwuj",
   "BXP": "kup",
   "BX": "nie",
   "C": "czekaj",
@@ -9959,7 +9958,7 @@
   "JBL": "nie",
   "JKHY": "obserwuj",
   "JCI": "obserwuj",
-  "JNJ": "uwaga",
+  "JNJ": "czekaj",
   "KDP": "obserwuj",
   "JPM": "czekaj",
   "KEY": "obserwuj",
