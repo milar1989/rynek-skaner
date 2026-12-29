@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-29T14:51:16.504410Z",
+ "updated": "2026-12-29T14:56:15.662233Z",
  "top": [
+  {
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
+   "sig": "kup",
+   "score": 4.0,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
   {
    "s": "ARES",
    "n": "Ares Management Corporation",
@@ -96,19 +110,6 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "PSA",
    "n": "Public Storage",
    "sig": "kup",
@@ -122,14 +123,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -182,14 +183,14 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -262,17 +263,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "MNST",
-   "n": "Monster Beverage Corporation",
-   "sig": "kup",
-   "score": 1.0,
-   "wok": false,
-   "why": [
-    "tu działało 2/2",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -352,8 +342,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -506,14 +496,24 @@
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -647,16 +647,6 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "VTRS",
    "n": "Viatris Inc.",
    "sig": "obserwuj",
@@ -747,13 +737,23 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "NWSA",
+   "n": "News Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -879,13 +879,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1031,13 +1031,13 @@
    ]
   },
   {
-   "s": "NWSA",
-   "n": "News Corporation",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1203,16 +1203,16 @@
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1259,8 +1259,8 @@
    "why": []
   },
   {
-   "s": "DTE",
-   "n": "DTE Energy Company",
+   "s": "RBW.WA",
+   "n": "RBW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1483,24 +1483,24 @@
    "why": []
   },
   {
-   "s": "RBW.WA",
-   "n": "RBW C.XWAR PLN",
+   "s": "DTE",
+   "n": "DTE Energy Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3806,7 +3806,7 @@
    107.217
   ],
   "RVU.WA": [
-   "rozwaz",
+   "sprzedaj",
    15.939
   ],
   "SGN.WA": [
@@ -4295,7 +4295,7 @@
   ],
   "CLX": [
    "sprzedaj",
-   101.99
+   101.975
   ],
   "CI": [
    "rozwaz",
@@ -4555,7 +4555,7 @@
   ],
   "EL": [
    "rozwaz",
-   98.2278
+   100.395
   ],
   "EIX": [
    "trzymaj",
@@ -5030,7 +5030,7 @@
    90.7731
   ],
   "LH": [
-   "rozwaz",
+   "trzymaj",
    366.3
   ],
   "LEN": [
@@ -5146,8 +5146,8 @@
    44.4114
   ],
   "MNST": [
-   "dokup",
-   40.6395
+   "trzymaj",
+   42.0354
   ],
   "MLM": [
    "dokup",
@@ -5558,7 +5558,7 @@
    411.87
   ],
   "SNDK": [
-   "sprzedaj",
+   "rozwaz",
    81.2889
   ],
   "SNA": [
@@ -9940,7 +9940,7 @@
   "L": "czekaj",
   "LDOS": "kup",
   "LEN": "nie",
-  "LH": "uwaga",
+  "LH": "czekaj",
   "LHX": "obserwuj",
   "LII": "nie",
   "LIN": "nie",
@@ -9970,7 +9970,7 @@
   "MGM": "obserwuj",
   "MKC": "nie",
   "MLM": "kup",
-  "MNST": "kup",
+  "MNST": "obserwuj",
   "MMM": "czekaj",
   "MOS": "nie",
   "MPC": "czekaj",
