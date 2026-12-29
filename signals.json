@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:06:12.488883Z",
+ "updated": "2026-12-29T09:11:16.370660Z",
  "top": [
   {
    "s": "FDS",
@@ -148,15 +148,15 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 2.5,
-   "wok": false,
+   "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -196,15 +196,15 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "tydzień potwierdza"
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -355,14 +355,14 @@
    ]
   },
   {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -520,19 +520,19 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "VEEV",
-   "n": "Veeva Systems Inc.",
+   "s": "VMRK",
+   "n": "Vivmark Residential",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -661,8 +661,8 @@
    ]
   },
   {
-   "s": "VMRK",
-   "n": "Vivmark Residential",
+   "s": "VEEV",
+   "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -771,23 +771,23 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "OXY",
-   "n": "Occidental Petroleum Corporatio",
+   "s": "F",
+   "n": "Ford Motor Company",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 2/3"
+   ]
+  },
+  {
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -894,13 +894,13 @@
    ]
   },
   {
-   "s": "F",
-   "n": "Ford Motor Company",
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1056,13 +1056,13 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "OXY",
+   "n": "Occidental Petroleum Corporatio",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/3"
    ]
   },
   {
@@ -1217,16 +1217,16 @@
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "APO",
+   "n": "Apollo Global Management, Inc. ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1281,8 +1281,8 @@
    "why": []
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
+   "s": "IVZ",
+   "n": "Invesco Ltd",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1497,24 +1497,24 @@
    "why": []
   },
   {
-   "s": "IVZ",
-   "n": "Invesco Ltd",
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "APO",
-   "n": "Apollo Global Management, Inc. ",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3337,7 +3337,7 @@
   ],
   "BEI.DE": [
    "trzymaj",
-   75.0222
+   74.0718
   ],
   "BMW.DE": [
    "rozwaz",
@@ -3504,7 +3504,7 @@
    11.3355
   ],
   "AMC.WA": [
-   "sprzedaj",
+   "rozwaz",
    39.2535
   ],
   "AMB.WA": [
