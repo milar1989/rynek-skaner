@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:56:24.060105Z",
+ "updated": "2026-12-29T08:06:13.897490Z",
  "top": [
   {
    "s": "ARES",
@@ -122,8 +122,8 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -182,8 +182,8 @@
    ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -203,19 +203,6 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ENR.DE",
-   "n": "Siemens Energy AG             N",
-   "sig": "kup",
-   "score": 2.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 1/3",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -351,14 +338,14 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -516,19 +503,29 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "VMRK",
-   "n": "Vivmark Residential",
+   "s": "BRO",
+   "n": "Brown & Brown, Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "EUNL.DE",
+   "n": "iShsIII-Core MSCI World U.ETF R",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -667,16 +664,6 @@
    ]
   },
   {
-   "s": "BRO",
-   "n": "Brown & Brown, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "VEEV",
    "n": "Veeva Systems Inc.",
    "sig": "obserwuj",
@@ -757,19 +744,28 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "VMRK",
+   "n": "Vivmark Residential",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "KEY",
+   "n": "KeyCorp",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -877,16 +873,6 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "KEY",
-   "n": "KeyCorp",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -1052,8 +1038,8 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1120,6 +1106,17 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1219,16 +1216,16 @@
    "why": []
   },
   {
-   "s": "PKN.WA",
-   "n": "PKN C.XWAR PLN",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1275,8 +1272,8 @@
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "EQT",
+   "n": "EQT Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1499,24 +1496,24 @@
    "why": []
   },
   {
-   "s": "EQT",
-   "n": "EQT Corporation",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "PKN.WA",
+   "n": "PKN C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1740,6 +1737,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "ENR.DE",
+   "n": "Siemens Energy AG             N",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/3"
    ]
   }
  ],
@@ -2847,7 +2854,7 @@
   "EUNL.DE": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-28"
+   "d": "2026-12-29"
   },
   "APH": {
    "w": 0,
@@ -3378,8 +3385,8 @@
    54.5886
   ],
   "ENR.DE": [
-   "dokup",
-   109.811
+   "trzymaj",
+   116.622
   ],
   "EOAN.DE": [
    "sprzedaj",
@@ -3815,7 +3822,7 @@
   ],
   "PZU.WA": [
    "trzymaj",
-   66.7854
+   68.4882
   ],
   "RBW.WA": [
    "trzymaj",
@@ -3907,7 +3914,7 @@
   ],
   "EUNL.DE": [
    "trzymaj",
-   120.726
+   122.364
   ],
   "SXR8.DE": [
    "trzymaj",
@@ -10182,7 +10189,7 @@
   "DHL.DE": "czekaj",
   "DTG.DE": "obserwuj",
   "DTE.DE": "obserwuj",
-  "ENR.DE": "kup",
+  "ENR.DE": "obserwuj",
   "EOAN.DE": "nie",
   "G1A.DE": "czekaj",
   "FRE.DE": "czekaj",
@@ -10323,7 +10330,7 @@
   "GLD": "nie",
   "SLV": "nie",
   "VWCE.DE": "obserwuj",
-  "EUNL.DE": "czekaj",
+  "EUNL.DE": "obserwuj",
   "SXR8.DE": "czekaj",
   "EEM": "obserwuj",
   "IS3N.DE": "obserwuj",
