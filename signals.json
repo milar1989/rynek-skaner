@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:21:14.457937Z",
+ "updated": "2026-12-29T02:26:10.531703Z",
  "top": [
   {
    "s": "ARES",
@@ -122,14 +122,14 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -194,14 +194,14 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -351,14 +351,14 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -373,8 +373,8 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -505,8 +505,8 @@
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -516,19 +516,19 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "VMRK",
-   "n": "Vivmark Residential",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -657,8 +657,8 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "VMRK",
+   "n": "Vivmark Residential",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -757,19 +757,18 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "DVA",
+   "n": "DaVita Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -900,13 +899,14 @@
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1052,8 +1052,8 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1219,8 +1219,8 @@
    "why": []
   },
   {
-   "s": "PKN.WA",
-   "n": "PKN C.XWAR PLN",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1275,8 +1275,8 @@
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "EQT",
+   "n": "EQT Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1499,16 +1499,8 @@
    "why": []
   },
   {
-   "s": "EQT",
-   "n": "EQT Corporation",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1517,6 +1509,14 @@
   {
    "s": "BX",
    "n": "Blackstone Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "PKN.WA",
+   "n": "PKN C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
