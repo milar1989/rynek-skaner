@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:56:11.794522Z",
+ "updated": "2026-12-29T20:01:34.709655Z",
  "top": [
   {
    "s": "XOM",
@@ -121,13 +121,13 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -181,13 +181,13 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -279,9 +279,9 @@
    "n": "Packaging Corporation of Americ",
    "sig": "kup",
    "score": 0.5,
-   "wok": false,
+   "wok": true,
    "why": [
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -340,8 +340,8 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -505,8 +505,8 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -516,8 +516,8 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "BRO",
+   "n": "Brown & Brown, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -656,8 +656,8 @@
    ]
   },
   {
-   "s": "BRO",
-   "n": "Brown & Brown, Inc.",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -746,24 +746,24 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "WMB",
+   "n": "Williams Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -878,14 +878,13 @@
    ]
   },
   {
-   "s": "WMB",
-   "n": "Williams Companies, Inc. (The)",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1032,13 +1031,14 @@
    ]
   },
   {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1220,8 +1220,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "EIX",
+   "n": "Edison International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1276,8 +1276,8 @@
    "why": []
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1500,16 +1500,8 @@
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "EIX",
-   "n": "Edison International",
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1518,6 +1510,14 @@
   {
    "s": "DCR.WA",
    "n": "DCR C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -5054,7 +5054,7 @@
    251.292
   ],
   "LII": [
-   "sprzedaj",
+   "rozwaz",
    330.888
   ],
   "LITE": [
