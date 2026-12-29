@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:06:32.549281Z",
+ "updated": "2026-12-29T18:11:27.129739Z",
  "top": [
   {
    "s": "PYPL",
@@ -121,15 +121,15 @@
    ]
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
-   "wok": false,
+   "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -181,15 +181,15 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
+   "wok": false,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -338,14 +338,14 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -503,19 +503,19 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -654,8 +654,8 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -734,23 +734,23 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -876,13 +876,13 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1030,13 +1030,13 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1216,8 +1216,8 @@
    "why": []
   },
   {
-   "s": "GLW",
-   "n": "Corning Incorporated",
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1272,8 +1272,8 @@
    "why": []
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1496,16 +1496,8 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1514,6 +1506,14 @@
   {
    "s": "DCR.WA",
    "n": "DCR C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "GLW",
+   "n": "Corning Incorporated",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4332,7 +4332,7 @@
    92.0007
   ],
   "CME": [
-   "rozwaz",
+   "trzymaj",
    301.227
   ],
   "CMG": [
@@ -6044,18 +6044,8 @@
    78.4723
   ]
  },
- "nextId": 1117,
+ "nextId": 1118,
  "events": [
-  {
-   "id": 817,
-   "at": "2026-12-15T15:43:35.910903Z",
-   "s": "FE",
-   "n": "FirstEnergy Corp.",
-   "t": "neg",
-   "why": "trend spadkowy",
-   "p": 44.26499938964844,
-   "h": "Trend spadkowy - niższe szczyty i dołki. Nie kupuję, dopóki nie pojawi się impuls 5 fal w górę."
-  },
   {
    "id": 818,
    "at": "2026-12-15T15:43:35.910903Z",
@@ -9686,6 +9676,16 @@
    "st": 40.639499244689944,
    "t1": 49.64500045776367,
    "t2": 63.241922589792146
+  },
+  {
+   "id": 1117,
+   "at": "2026-12-29T18:11:27.129739Z",
+   "s": "CME",
+   "n": "CME Group Inc.",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 324.3800048828125,
+   "h": "Korekta trwa (A-B-C-X-Y-Z---). Strefa zakupu 279.68–284.45; kupuję dopiero po A-B-C i impulsie w górę."
   }
  ],
  "sig": {
@@ -9795,7 +9795,7 @@
   "CL": "czekaj",
   "CLX": "nie",
   "CMCSA": "czekaj",
-  "CME": "uwaga",
+  "CME": "czekaj",
   "CMG": "czekaj",
   "CMI": "nie",
   "CNC": "obserwuj",
@@ -11488,7 +11488,7 @@
   "APO|neg": "2026-12-18T01:36:32.422796Z",
   "CMCSA|neg": "2026-12-15T15:43:35.910903Z",
   "CL|pos": "2026-12-15T15:43:35.910903Z",
-  "CME|pos": "2026-12-18T01:36:32.422796Z",
+  "CME|pos": "2026-12-29T18:11:27.129739Z",
   "DHI|neg": "2026-12-15T15:43:35.910903Z",
   "DOV|neg": "2026-12-15T15:43:35.910903Z",
   "ECL|neg": "2026-12-15T15:43:35.910903Z",
