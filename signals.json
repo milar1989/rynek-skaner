@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:06:20.727587Z",
+ "updated": "2026-12-30T11:11:11.129661Z",
  "top": [
   {
    "s": "LOW",
@@ -135,14 +135,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -195,26 +195,14 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -255,6 +243,17 @@
    ]
   },
   {
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "TEAM",
    "n": "Atlassian Corporation",
    "sig": "kup",
@@ -262,6 +261,18 @@
    "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "CRI.WA",
+   "n": "CRI C.XWAR PLN",
+   "sig": "kup",
+   "score": 1.0,
+   "wok": false,
+   "why": [
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/1",
     "tydzień nie potwierdza"
    ]
   },
@@ -275,18 +286,6 @@
     "duże ruchy (szeroki stop)",
     "tu słabo: 0/1",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "CRI.WA",
-   "n": "CRI C.XWAR PLN",
-   "sig": "kup",
-   "score": 1.0,
-   "wok": false,
-   "why": [
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -355,14 +354,14 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -388,8 +387,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -520,8 +519,8 @@
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -531,19 +530,19 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -682,8 +681,8 @@
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "RMD",
+   "n": "ResMed Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -772,8 +771,8 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -782,13 +781,13 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -905,8 +904,8 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1056,13 +1055,13 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1241,8 +1240,8 @@
    "why": []
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1297,8 +1296,8 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "RBW.WA",
+   "n": "RBW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1521,16 +1520,8 @@
    "why": []
   },
   {
-   "s": "RBW.WA",
-   "n": "RBW C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1539,6 +1530,14 @@
   {
    "s": "ADI",
    "n": "Analog Devices, Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1772,16 +1771,6 @@
    "wok": null,
    "why": [
     "tu słabo: 0/2"
-   ]
-  },
-  {
-   "s": "XTB.WA",
-   "n": "XTB C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 0/1"
    ]
   }
  ],
@@ -3866,8 +3855,8 @@
    11.385
   ],
   "PZU.WA": [
-   "rozwaz",
-   60.1722
+   "trzymaj",
+   68.409
   ],
   "RBW.WA": [
    "trzymaj",
@@ -10411,7 +10400,7 @@
   "PLW.WA": "nie",
   "PKO.WA": "czekaj",
   "PXM.WA": "czekaj",
-  "PZU.WA": "uwaga",
+  "PZU.WA": "czekaj",
   "QRS.WA": "czekaj",
   "RBW.WA": "obserwuj",
   "RVU.WA": "nie",
@@ -10432,7 +10421,7 @@
   "VRG.WA": "czekaj",
   "WTN.WA": "nie",
   "WWL.WA": "nie",
-  "XTB.WA": "obserwuj",
+  "XTB.WA": "czekaj",
   "XTP.WA": "nie",
   "ZAB.WA": "czekaj",
   "SPY": "obserwuj",
