@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:46:13.381737Z",
+ "updated": "2026-12-30T20:51:12.807508Z",
  "top": [
   {
    "s": "TXT.WA",
@@ -254,10 +254,10 @@
    "n": "O'Reilly Automotive, Inc.",
    "sig": "kup",
    "score": 1.5,
-   "wok": false,
+   "wok": true,
    "why": [
     "realny cel",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -349,8 +349,8 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -525,8 +525,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -536,18 +536,8 @@
    ]
   },
   {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "STE",
-   "n": "STERIS plc (Ireland)",
+   "s": "SHW",
+   "n": "Sherwin-Williams Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -696,8 +686,8 @@
    ]
   },
   {
-   "s": "SHW",
-   "n": "Sherwin-Williams Company (The)",
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -766,8 +756,8 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "COHR",
+   "n": "Coherent Corp.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -776,13 +766,14 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "ZBH",
+   "n": "Zimmer Biomet Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -928,8 +919,8 @@
    ]
   },
   {
-   "s": "COHR",
-   "n": "Coherent Corp.",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1069,14 +1060,13 @@
    ]
   },
   {
-   "s": "ZBH",
-   "n": "Zimmer Biomet Holdings, Inc.",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1147,17 +1137,6 @@
    "wok": null,
    "why": [
     "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "PPG",
-   "n": "PPG Industries, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
    ]
   },
   {
@@ -1233,14 +1212,6 @@
    "why": []
   },
   {
-   "s": "XYZ",
-   "n": "Block, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
    "s": "JCI",
    "n": "Johnson Controls International ",
    "sig": "obserwuj",
@@ -1281,16 +1252,16 @@
    "why": []
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "COF",
+   "n": "Capital One Financial Corporati",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "EFX",
-   "n": "Equifax, Inc.",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1329,8 +1300,8 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1569,24 +1540,24 @@
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "COF",
-   "n": "Capital One Financial Corporati",
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "EFX",
+   "n": "Equifax, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -5060,7 +5031,7 @@
    161.4
   ],
   "IP": [
-   "sprzedaj",
+   "rozwaz",
    28.2348
   ],
   "IVZ": [
@@ -5160,7 +5131,8 @@
    366.3
   ],
   "LEN": [
-   "sprzedaj"
+   "sprzedaj",
+   60.0831
   ],
   "LHX": [
    "trzymaj",
@@ -5227,7 +5199,7 @@
    387.565
   ],
   "MAA": [
-   "sprzedaj",
+   "rozwaz",
    113.375
   ],
   "MAS": [
@@ -5487,7 +5459,7 @@
    13.4442
   ],
   "PEG": [
-   "sprzedaj",
+   "rozwaz",
    70.0524
   ],
   "PFG": [
@@ -5595,7 +5567,7 @@
    144.362
   ],
   "REGN": [
-   "rozwaz",
+   "trzymaj",
    987.495
   ],
   "RCL": [
@@ -10235,7 +10207,7 @@
   "PNC": "czekaj",
   "PNR": "nie",
   "PODD": "nie",
-  "PPG": "obserwuj",
+  "PPG": "czekaj",
   "PNW": "czekaj",
   "PRU": "uwaga",
   "PPL": "nie",
@@ -10249,7 +10221,7 @@
   "RDDT": "nie",
   "RCL": "obserwuj",
   "REG": "nie",
-  "REGN": "uwaga",
+  "REGN": "czekaj",
   "RF": "obserwuj",
   "RL": "czekaj",
   "RJF": "czekaj",
@@ -10277,7 +10249,7 @@
   "SPG": "czekaj",
   "SRE": "nie",
   "SPGI": "obserwuj",
-  "STE": "obserwuj",
+  "STE": "czekaj",
   "STLD": "obserwuj",
   "STT": "czekaj",
   "STZ": "nie",
@@ -10359,7 +10331,7 @@
   "XEL": "nie",
   "XOM": "kup",
   "XYL": "nie",
-  "XYZ": "obserwuj",
+  "XYZ": "czekaj",
   "YUM": "czekaj",
   "ZBH": "obserwuj",
   "ZBRA": "czekaj",
