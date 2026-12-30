@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:31:21.549764Z",
+ "updated": "2026-12-30T16:36:25.479723Z",
  "top": [
   {
    "s": "PYPL",
@@ -54,8 +54,8 @@
    ]
   },
   {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
+   "s": "AVY",
+   "n": "Avery Dennison Corporation",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -67,8 +67,8 @@
    ]
   },
   {
-   "s": "AVY",
-   "n": "Avery Dennison Corporation",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -135,26 +135,26 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -195,14 +195,14 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -352,14 +352,14 @@
    ]
   },
   {
-   "s": "AMT",
-   "n": "American Tower Corporation (REI",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -385,14 +385,14 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -517,30 +517,30 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "AMT",
+   "n": "American Tower Corporation (REI",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "AJG",
+   "n": "Arthur J. Gallagher & Co.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -689,8 +689,8 @@
    ]
   },
   {
-   "s": "AJG",
-   "n": "Arthur J. Gallagher & Co.",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -759,24 +759,23 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "USB",
+   "n": "U.S. Bancorp",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
    ]
   },
   {
@@ -913,13 +912,13 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1063,13 +1062,14 @@
    ]
   },
   {
-   "s": "USB",
-   "n": "U.S. Bancorp",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1243,8 +1243,8 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1259,8 +1259,8 @@
    "why": []
   },
   {
-   "s": "CHRW",
-   "n": "C.H. Robinson Worldwide, Inc.",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1299,8 +1299,8 @@
    "why": []
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "XYZ",
+   "n": "Block, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1531,24 +1531,24 @@
    "why": []
   },
   {
-   "s": "XYZ",
-   "n": "Block, Inc.",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "CHRW",
+   "n": "C.H. Robinson Worldwide, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -5062,8 +5062,8 @@
    32.1948
   ],
   "KEYS": [
-   "rozwaz",
-   276.784
+   "sprzedaj",
+   296.926
   ],
   "KHC": [
    "rozwaz",
@@ -5099,7 +5099,7 @@
   ],
   "KMB": [
    "sprzedaj",
-   99.7772
+   99.693
   ],
   "L": [
    "trzymaj",
@@ -5367,7 +5367,7 @@
   ],
   "NVR": [
    "sprzedaj",
-   4642.04
+   4637.86
   ],
   "NUE": [
    "trzymaj",
@@ -5558,7 +5558,7 @@
    144.362
   ],
   "REGN": [
-   "trzymaj",
+   "rozwaz",
    987.495
   ],
   "RCL": [
@@ -5691,7 +5691,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   127.918
+   127.472
   ],
   "SW": [
    "rozwaz",
@@ -5947,7 +5947,7 @@
   ],
   "WSM": [
    "trzymaj",
-   171.042
+   163.855
   ],
   "WELL": [
    "trzymaj",
@@ -10191,7 +10191,7 @@
   "RDDT": "nie",
   "RCL": "obserwuj",
   "REG": "nie",
-  "REGN": "czekaj",
+  "REGN": "uwaga",
   "RF": "obserwuj",
   "RL": "czekaj",
   "RJF": "czekaj",
