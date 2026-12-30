@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:16:15.297883Z",
+ "updated": "2026-12-30T20:21:14.877778Z",
  "top": [
   {
    "s": "TXT.WA",
@@ -43,6 +43,19 @@
   {
    "s": "AVY",
    "n": "Avery Dennison Corporation",
+   "sig": "kup",
+   "score": 3.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "PYPL",
+   "n": "PayPal Holdings, Inc.",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -205,18 +218,6 @@
    ]
   },
   {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
-   "sig": "kup",
-   "score": 2.0,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "MLM",
    "n": "Martin Marietta Materials, Inc.",
    "sig": "kup",
@@ -226,6 +227,18 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu słabo: 0/1",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "tu działało 1/2",
     "tydzień potwierdza"
    ]
   },
@@ -348,17 +361,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
    ]
   },
   {
@@ -527,8 +529,19 @@
    ]
   },
   {
-   "s": "STE",
-   "n": "STERIS plc (Ireland)",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "SHW",
+   "n": "Sherwin-Williams Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -539,16 +552,6 @@
   {
    "s": "ELV",
    "n": "Elevance Health, Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "AJG",
-   "n": "Arthur J. Gallagher & Co.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -687,8 +690,8 @@
    ]
   },
   {
-   "s": "SHW",
-   "n": "Sherwin-Williams Company (The)",
+   "s": "STE",
+   "n": "STERIS plc (Ireland)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -747,33 +750,33 @@
    ]
   },
   {
-   "s": "DDOG",
-   "n": "Datadog, Inc.",
+   "s": "AJG",
+   "n": "Arthur J. Gallagher & Co.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "COHR",
-   "n": "Coherent Corp.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "NWSA",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "OXY",
+   "n": "Occidental Petroleum Corporatio",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/3"
    ]
   },
   {
@@ -930,13 +933,13 @@
    ]
   },
   {
-   "s": "NWSA",
-   "n": "News Corporation",
+   "s": "DDOG",
+   "n": "Datadog, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -992,16 +995,6 @@
   {
    "s": "GEV",
    "n": "GE Vernova Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1071,13 +1064,13 @@
    ]
   },
   {
-   "s": "OXY",
-   "n": "Occidental Petroleum Corporatio",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1121,17 +1114,6 @@
    ]
   },
   {
-   "s": "PPG",
-   "n": "PPG Industries, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
    "s": "DVA",
    "n": "DaVita Inc.",
    "sig": "obserwuj",
@@ -1152,12 +1134,14 @@
    ]
   },
   {
-   "s": "HUBB",
-   "n": "Hubbell Inc",
+   "s": "COHR",
+   "n": "Coherent Corp.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
    "s": "INTC",
@@ -1280,8 +1264,8 @@
    "why": []
   },
   {
-   "s": "BXP",
-   "n": "BXP, Inc.",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1296,8 +1280,8 @@
    "why": []
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "HUBB",
+   "n": "Hubbell Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1336,8 +1320,8 @@
    "why": []
   },
   {
-   "s": "APO",
-   "n": "Apollo Global Management, Inc. ",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1576,30 +1560,28 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "APO",
+   "n": "Apollo Global Management, Inc. ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "BXP",
+   "n": "BXP, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SNPS",
-   "n": "Synopsys, Inc.",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "CVS",
@@ -1834,6 +1816,16 @@
   {
    "s": "LHX",
    "n": "L3Harris Technologies, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "SNPS",
+   "n": "Synopsys, Inc.",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -5036,7 +5028,7 @@
   ],
   "INVH": [
    "sprzedaj",
-   26.5419
+   26.9824
   ],
   "IQV": [
    "trzymaj",
@@ -5579,8 +5571,8 @@
    101.039
   ],
   "PYPL": [
-   "rozwaz",
-   51.8364
+   "dokup",
+   38.0754
   ],
   "PWR": [
    "trzymaj",
@@ -6151,20 +6143,8 @@
    78.3585
   ]
  },
- "nextId": 1160,
+ "nextId": 1161,
  "events": [
-  {
-   "id": 860,
-   "at": "2026-12-16T18:17:18.984813Z",
-   "s": "ABBV",
-   "n": "AbbVie Inc.",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 286.0150146484375,
-   "h": "Cena w strefie, korekta A-B-C kompletna - czekam na impuls w górę jako potwierdzenie.",
-   "score": 1.5,
-   "wok": null
-  },
   {
    "id": 861,
    "at": "2026-12-16T18:17:18.984813Z",
@@ -9848,6 +9828,21 @@
    "st": 81.76409637451172,
    "t1": 102.11000061035156,
    "t2": 113.54528608874601
+  },
+  {
+   "id": 1160,
+   "at": "2026-12-30T20:21:14.877778Z",
+   "s": "PYPL",
+   "n": "PayPal Holdings, Inc.",
+   "t": "pos",
+   "why": "korekta A-B-C + impuls",
+   "p": 55.59000015258789,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 3.5,
+   "wok": true,
+   "st": 38.07539909362793,
+   "t1": 79.21499633789062,
+   "t2": 90.52926335346449
   }
  ],
  "sig": {
@@ -10074,7 +10069,7 @@
   "GPC": "obserwuj",
   "GPN": "czekaj",
   "GRMN": "czekaj",
-  "GS": "obserwuj",
+  "GS": "czekaj",
   "GWW": "czekaj",
   "HAS": "czekaj",
   "HBAN": "obserwuj",
@@ -10232,7 +10227,7 @@
   "PNC": "czekaj",
   "PNR": "nie",
   "PODD": "nie",
-  "PPG": "obserwuj",
+  "PPG": "czekaj",
   "PNW": "czekaj",
   "PRU": "uwaga",
   "PPL": "nie",
@@ -10240,7 +10235,7 @@
   "PSX": "czekaj",
   "PTC": "czekaj",
   "PWR": "czekaj",
-  "PYPL": "nie",
+  "PYPL": "kup",
   "Q": "obserwuj",
   "QCOM": "obserwuj",
   "RDDT": "nie",
@@ -11515,7 +11510,7 @@
   "DELL|neg": "2026-12-24T14:51:14.778380Z",
   "HPE|neg": "2026-11-24T20:53:57.685534Z",
   "ISRG|pos": "2026-12-21T15:45:53.102139Z",
-  "PYPL|pos": "2026-12-23T16:40:52.740896Z",
+  "PYPL|pos": "2026-12-30T20:21:14.877778Z",
   "ROST|kup": "2026-11-24T20:53:57.685534Z",
   "ASE.WA|kup": "2026-11-29T02:22:00.192356Z",
   "AON|pos": "2026-12-08T08:23:48.630756Z",
