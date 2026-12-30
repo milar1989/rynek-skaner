@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:36:13.394998Z",
+ "updated": "2026-12-30T09:41:16.697304Z",
  "top": [
   {
    "s": "LOW",
@@ -148,14 +148,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -196,14 +196,14 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -354,14 +354,14 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -519,19 +519,19 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "DOC",
-   "n": "Healthpeak Properties, Inc.",
+   "s": "RMD",
+   "n": "ResMed Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -680,8 +680,8 @@
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
+   "s": "DOC",
+   "n": "Healthpeak Properties, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -760,23 +760,23 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -903,13 +903,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1054,13 +1054,13 @@
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1218,8 +1218,8 @@
    "why": []
   },
   {
-   "s": "ETN",
-   "n": "Eaton Corporation, PLC",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1234,8 +1234,8 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1274,8 +1274,8 @@
    "why": []
   },
   {
-   "s": "TXT",
-   "n": "Textron Inc.",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1498,24 +1498,24 @@
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "TXT",
+   "n": "Textron Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "ETN",
+   "n": "Eaton Corporation, PLC",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
