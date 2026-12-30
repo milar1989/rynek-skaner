@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:51:13.347658Z",
+ "updated": "2026-12-30T08:56:28.841613Z",
  "top": [
   {
    "s": "LOW",
@@ -135,8 +135,8 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -195,8 +195,8 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
@@ -238,18 +238,6 @@
    "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "SKA.WA",
-   "n": "SKA C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.0,
-   "wok": false,
-   "why": [
-    "realny cel",
     "tu działało 1/2",
     "tydzień nie potwierdza"
    ]
@@ -366,14 +354,14 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -531,14 +519,24 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -682,16 +680,6 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "CCI",
    "n": "Crown Castle Inc.",
    "sig": "obserwuj",
@@ -772,13 +760,23 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "SYY",
+   "n": "Sysco Holdings Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -895,13 +893,13 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "SKA.WA",
+   "n": "SKA C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1046,13 +1044,13 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Holdings Corporation",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1230,16 +1228,16 @@
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1286,8 +1284,8 @@
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "ETN",
+   "n": "Eaton Corporation, PLC",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1510,24 +1508,24 @@
    "why": []
   },
   {
-   "s": "ETN",
-   "n": "Eaton Corporation, PLC",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -3879,7 +3877,7 @@
    17.8398
   ],
   "SKA.WA": [
-   "dokup",
+   "trzymaj",
    78.21
   ],
   "SNT.WA": [
@@ -10406,7 +10404,7 @@
   "RVU.WA": "nie",
   "SGN.WA": "czekaj",
   "SEL.WA": "czekaj",
-  "SKA.WA": "kup",
+  "SKA.WA": "obserwuj",
   "SLV.WA": "nie",
   "SNT.WA": "czekaj",
   "STP.WA": "nie",
