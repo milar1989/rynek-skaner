@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:01:14.014458Z",
+ "updated": "2026-12-30T17:06:17.033969Z",
  "top": [
   {
    "s": "PYPL",
@@ -93,20 +93,6 @@
    ]
   },
   {
-   "s": "ABT",
-   "n": "Abbott Laboratories",
-   "sig": "kup",
-   "score": 4.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "SKA.WA",
    "n": "SKA C.XWAR PLN",
    "sig": "kup",
@@ -162,6 +148,31 @@
    ]
   },
   {
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "T",
+   "n": "AT&T Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "FDS",
    "n": "FactSet Research Systems Inc.",
    "sig": "kup",
@@ -195,18 +206,6 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "T",
-   "n": "AT&T Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
    ]
   },
   {
@@ -356,14 +355,14 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "ABT",
+   "n": "Abbott Laboratories",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -532,8 +531,19 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "UHS",
+   "n": "Universal Health Services, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -544,16 +554,6 @@
   {
    "s": "AJG",
    "n": "Arthur J. Gallagher & Co.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -692,8 +692,8 @@
    ]
   },
   {
-   "s": "UHS",
-   "n": "Universal Health Services, Inc.",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -762,24 +762,23 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -886,13 +885,14 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -926,13 +926,13 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1006,13 +1006,13 @@
    ]
   },
   {
-   "s": "CIEN",
-   "n": "Ciena Corporation",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1126,13 +1126,13 @@
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "CIEN",
+   "n": "Ciena Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1256,16 +1256,16 @@
    "why": []
   },
   {
-   "s": "HWM",
-   "n": "Howmet Aerospace Inc.",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1552,16 +1552,16 @@
    "why": []
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "HWM",
+   "n": "Howmet Aerospace Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4055,8 +4055,8 @@
    273.022
   ],
   "ABT": [
-   "dokup",
-   81.1503
+   "trzymaj",
+   99.396
   ],
   "ACGL": [
    "trzymaj",
@@ -5076,7 +5076,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   296.505
+   296.456
   ],
   "KHC": [
    "rozwaz",
@@ -5112,7 +5112,7 @@
   ],
   "KMB": [
    "sprzedaj",
-   99.6188
+   99.6138
   ],
   "L": [
    "trzymaj",
@@ -5179,8 +5179,8 @@
    33.561
   ],
   "LOW": [
-   "trzymaj",
-   210.365
+   "dokup",
+   176.665
   ],
   "LYV": [
    "trzymaj",
@@ -5324,7 +5324,7 @@
   ],
   "MU": [
    "sprzedaj",
-   692.525
+   691.891
   ],
   "NFLX": [
    "rozwaz",
@@ -5571,7 +5571,7 @@
    144.362
   ],
   "REGN": [
-   "rozwaz",
+   "trzymaj",
    987.495
   ],
   "RCL": [
@@ -5659,7 +5659,7 @@
    406.771
   ],
   "SNDK": [
-   "rozwaz",
+   "sprzedaj",
    81.2889
   ],
   "SNA": [
@@ -5703,8 +5703,8 @@
    147.589
   ],
   "STZ": [
-   "rozwaz",
-   109.494
+   "sprzedaj",
+   127.373
   ],
   "SW": [
    "rozwaz",
@@ -6096,11 +6096,11 @@
   ],
   "GLD": [
    "sprzedaj",
-   318.627
+   318.602
   ],
   "SLV": [
    "sprzedaj",
-   35.9865
+   35.9618
   ],
   "VTI": [
    "trzymaj",
@@ -9829,7 +9829,7 @@
   "AAPL": "czekaj",
   "GC=F": "obserwuj",
   "ACGL": "obserwuj",
-  "ABT": "kup",
+  "ABT": "obserwuj",
   "ADBE": "nie",
   "ACN": "kup",
   "ADI": "obserwuj",
@@ -10106,7 +10106,7 @@
   "LLY": "kup",
   "LNT": "czekaj",
   "LMT": "czekaj",
-  "LOW": "obserwuj",
+  "LOW": "kup",
   "LRCX": "nie",
   "LULU": "nie",
   "LYV": "czekaj",
@@ -10209,7 +10209,7 @@
   "RDDT": "nie",
   "RCL": "obserwuj",
   "REG": "nie",
-  "REGN": "uwaga",
+  "REGN": "czekaj",
   "RF": "obserwuj",
   "RL": "czekaj",
   "RJF": "czekaj",
