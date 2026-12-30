@@ -1,22 +1,9 @@
 {
- "updated": "2026-12-30T16:06:15.069035Z",
+ "updated": "2026-12-30T16:11:29.480960Z",
  "top": [
   {
    "s": "ARES",
    "n": "Ares Management Corporation",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "XOM",
-   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -161,6 +148,18 @@
    ]
   },
   {
+   "s": "ACN",
+   "n": "Accenture plc",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "MNC.WA",
    "n": "MNC C.XWAR PLN",
    "sig": "kup",
@@ -209,14 +208,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "XOM",
+   "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -366,8 +365,8 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -399,8 +398,8 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "CNC",
+   "n": "Centene Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -531,8 +530,8 @@
    ]
   },
   {
-   "s": "CNC",
-   "n": "Centene Corporation",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -542,8 +541,8 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -553,8 +552,8 @@
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -683,8 +682,8 @@
    ]
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -773,23 +772,23 @@
    ]
   },
   {
-   "s": "USB",
-   "n": "U.S. Bancorp",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -916,13 +915,13 @@
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "USB",
+   "n": "U.S. Bancorp",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1066,13 +1065,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1247,16 +1246,16 @@
    "why": []
   },
   {
-   "s": "XYZ",
-   "n": "Block, Inc.",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "HWM",
+   "n": "Howmet Aerospace Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1303,8 +1302,8 @@
    "why": []
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1527,30 +1526,28 @@
    "why": []
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "WFC",
+   "n": "Wells Fargo & Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "XYZ",
+   "n": "Block, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MTX.DE",
-   "n": "MTU Aero Engines AG           N",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "STX",
@@ -1790,6 +1787,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/2"
+   ]
+  },
+  {
+   "s": "MTX.DE",
+   "n": "MTU Aero Engines AG           N",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
    ]
   }
  ],
@@ -4011,11 +4018,11 @@
   ],
   "SI=F": [
    "sprzedaj",
-   40.3425
+   40.3524
   ],
   "GC=F": [
    "trzymaj",
-   3514.7
+   3496.38
   ],
   "ABNB": [
    "trzymaj",
@@ -4454,7 +4461,7 @@
    314.602
   ],
   "CPT": [
-   "rozwaz",
+   "sprzedaj",
    94.1292
   ],
   "CRM": [
@@ -5051,7 +5058,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   297.851
+   297.703
   ],
   "KHC": [
    "rozwaz",
@@ -5106,7 +5113,7 @@
    90.7731
   ],
   "LH": [
-   "trzymaj",
+   "rozwaz",
    366.3
   ],
   "LEN": [
@@ -5299,7 +5306,7 @@
   ],
   "MU": [
    "sprzedaj",
-   694.495
+   694.465
   ],
   "NFLX": [
    "rozwaz",
@@ -5782,7 +5789,7 @@
    88.605
   ],
   "TTWO": [
-   "rozwaz",
+   "sprzedaj",
    195.565
   ],
   "TSN": [
@@ -6071,11 +6078,11 @@
   ],
   "GLD": [
    "sprzedaj",
-   319.948
+   319.612
   ],
   "SLV": [
    "sprzedaj",
-   36.3033
+   36.1993
   ],
   "VTI": [
    "trzymaj",
@@ -10037,7 +10044,7 @@
   "HSY": "nie",
   "HUBB": "obserwuj",
   "HUM": "czekaj",
-  "HWM": "czekaj",
+  "HWM": "obserwuj",
   "IBKR": "nie",
   "ICE": "uwaga",
   "IBM": "nie",
@@ -10078,7 +10085,7 @@
   "L": "czekaj",
   "LDOS": "kup",
   "LEN": "nie",
-  "LH": "czekaj",
+  "LH": "uwaga",
   "LHX": "obserwuj",
   "LII": "nie",
   "LIN": "nie",
