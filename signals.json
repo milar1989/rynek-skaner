@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:26:16.428635Z",
+ "updated": "2026-12-30T19:31:13.555092Z",
  "top": [
   {
    "s": "AVY",
@@ -349,8 +349,8 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -525,8 +525,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -536,8 +536,8 @@
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "AJG",
+   "n": "Arthur J. Gallagher & Co.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -686,8 +686,8 @@
    ]
   },
   {
-   "s": "AJG",
-   "n": "Arthur J. Gallagher & Co.",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -746,18 +746,18 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "GS",
+   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -930,13 +930,13 @@
    ]
   },
   {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1060,8 +1060,8 @@
    ]
   },
   {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1260,8 +1260,8 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "EIX",
+   "n": "Edison International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1276,8 +1276,8 @@
    "why": []
   },
   {
-   "s": "XYZ",
-   "n": "Block, Inc.",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1316,8 +1316,8 @@
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "GC=F",
+   "n": "Gold Feb 27",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1556,24 +1556,24 @@
    "why": []
   },
   {
-   "s": "GC=F",
-   "n": "Gold Feb 27",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "EIX",
-   "n": "Edison International",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "XYZ",
+   "n": "Block, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4144,7 +4144,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   286.191
+   286.204
   ],
   "ALL": [
    "trzymaj",
@@ -4368,7 +4368,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   267.648
+   267.468
   ],
   "CEG": [
    "rozwaz",
@@ -4392,7 +4392,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   254.331
+   254.282
   ],
   "CHRW": [
    "trzymaj",
@@ -4636,7 +4636,7 @@
   ],
   "EBAY": [
    "trzymaj",
-   94.4262
+   94.3569
   ],
   "DVN": [
    "trzymaj",
@@ -4908,7 +4908,7 @@
   ],
   "HAS": [
    "trzymaj",
-   102.802
+   102.792
   ],
   "HCA": [
    "trzymaj",
@@ -5088,7 +5088,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   294.584
+   294.441
   ],
   "KHC": [
    "rozwaz",
@@ -5596,7 +5596,7 @@
   ],
   "RL": [
    "trzymaj",
-   367.518
+   367.186
   ],
   "RF": [
    "trzymaj",
@@ -5668,7 +5668,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   402.534
+   402.188
   ],
   "SNDK": [
    "sprzedaj",
@@ -5764,7 +5764,7 @@
   ],
   "TER": [
    "trzymaj",
-   213.998
+   213.929
   ],
   "TKO": [
    "trzymaj",
