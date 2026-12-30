@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:41:17.510221Z",
+ "updated": "2026-12-30T20:46:13.381737Z",
  "top": [
   {
    "s": "TXT.WA",
@@ -54,20 +54,6 @@
    ]
   },
   {
-   "s": "ABT",
-   "n": "Abbott Laboratories",
-   "sig": "kup",
-   "score": 4.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "LDOS",
    "n": "Leidos Holdings, Inc.",
    "sig": "kup",
@@ -106,6 +92,18 @@
     "realny cel",
     "tu działało 1/2",
     "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "BXP",
+   "n": "BXP, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": false,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -193,18 +191,6 @@
    ]
   },
   {
-   "s": "BXP",
-   "n": "BXP, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "LLY",
    "n": "Eli Lilly and Company",
    "sig": "kup",
@@ -242,8 +228,8 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -253,8 +239,8 @@
    ]
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -268,10 +254,10 @@
    "n": "O'Reilly Automotive, Inc.",
    "sig": "kup",
    "score": 1.5,
-   "wok": true,
+   "wok": false,
    "why": [
     "realny cel",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -283,6 +269,17 @@
    "why": [
     "tu działało 2/2",
     "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "ABT",
+   "n": "Abbott Laboratories",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -352,8 +349,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -385,8 +382,8 @@
    ]
   },
   {
-   "s": "CVX",
-   "n": "Chevron Corporation",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -517,8 +514,8 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "CVX",
+   "n": "Chevron Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -528,8 +525,8 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -539,8 +536,8 @@
    ]
   },
   {
-   "s": "SHW",
-   "n": "Sherwin-Williams Company (The)",
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -699,8 +696,8 @@
    ]
   },
   {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
+   "s": "SHW",
+   "n": "Sherwin-Williams Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -769,24 +766,23 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "GL",
+   "n": "Globe Life Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ZBH",
-   "n": "Zimmer Biomet Holdings, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
    ]
   },
   {
@@ -922,13 +918,13 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1073,13 +1069,14 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "ZBH",
+   "n": "Zimmer Biomet Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1153,12 +1150,15 @@
    ]
   },
   {
-   "s": "EFX",
-   "n": "Equifax, Inc.",
+   "s": "PPG",
+   "n": "PPG Industries, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "IMC.WA",
@@ -1273,8 +1273,8 @@
    "why": []
   },
   {
-   "s": "COF",
-   "n": "Capital One Financial Corporati",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1289,8 +1289,8 @@
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "EFX",
+   "n": "Equifax, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1329,8 +1329,8 @@
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1569,30 +1569,28 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "COF",
+   "n": "Capital One Financial Corporati",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "CVS",
-   "n": "CVS Health Corporation",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "TT",
@@ -1827,6 +1825,16 @@
   {
    "s": "SNPS",
    "n": "Synopsys, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "CVS",
+   "n": "CVS Health Corporation",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -4072,8 +4080,8 @@
    273.022
   ],
   "ABT": [
-   "dokup",
-   81.1503
+   "trzymaj",
+   99.396
   ],
   "ACGL": [
    "trzymaj",
@@ -4585,7 +4593,7 @@
   ],
   "DHI": [
    "sprzedaj",
-   126.156
+   126.086
   ],
   "DHR": [
    "trzymaj",
@@ -5052,7 +5060,7 @@
    161.4
   ],
   "IP": [
-   "rozwaz",
+   "sprzedaj",
    28.2348
   ],
   "IVZ": [
@@ -5129,7 +5137,7 @@
   ],
   "KMB": [
    "sprzedaj",
-   98.7129
+   98.6932
   ],
   "L": [
    "trzymaj",
@@ -5152,8 +5160,7 @@
    366.3
   ],
   "LEN": [
-   "sprzedaj",
-   60.2712
+   "sprzedaj"
   ],
   "LHX": [
    "trzymaj",
@@ -5588,7 +5595,7 @@
    144.362
   ],
   "REGN": [
-   "trzymaj",
+   "rozwaz",
    987.495
   ],
   "RCL": [
@@ -9862,7 +9869,7 @@
   "AAPL": "czekaj",
   "GC=F": "obserwuj",
   "ACGL": "obserwuj",
-  "ABT": "kup",
+  "ABT": "obserwuj",
   "ADBE": "nie",
   "ACN": "kup",
   "ADI": "obserwuj",
@@ -10228,7 +10235,7 @@
   "PNC": "czekaj",
   "PNR": "nie",
   "PODD": "nie",
-  "PPG": "czekaj",
+  "PPG": "obserwuj",
   "PNW": "czekaj",
   "PRU": "uwaga",
   "PPL": "nie",
@@ -10242,7 +10249,7 @@
   "RDDT": "nie",
   "RCL": "obserwuj",
   "REG": "nie",
-  "REGN": "czekaj",
+  "REGN": "uwaga",
   "RF": "obserwuj",
   "RL": "czekaj",
   "RJF": "czekaj",
