@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:51:12.642354Z",
+ "updated": "2026-12-30T18:56:15.631026Z",
  "top": [
   {
    "s": "ARES",
@@ -43,19 +43,6 @@
   {
    "s": "TXT.WA",
    "n": "TXT C.XWAR PLN",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ACN",
-   "n": "Accenture plc",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -122,20 +109,6 @@
    ]
   },
   {
-   "s": "MLM",
-   "n": "Martin Marietta Materials, Inc.",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "SKA.WA",
    "n": "SKA C.XWAR PLN",
    "sig": "kup",
@@ -145,6 +118,18 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -209,18 +194,6 @@
    ]
   },
   {
-   "s": "JKHY",
-   "n": "Jack Henry & Associates, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "XOM",
    "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
@@ -229,6 +202,31 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "ACN",
+   "n": "Accenture plc",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "MLM",
+   "n": "Martin Marietta Materials, Inc.",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/1",
     "tydzień potwierdza"
    ]
   },
@@ -257,8 +255,8 @@
    ]
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -268,8 +266,8 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -301,8 +299,8 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -367,14 +365,14 @@
    ]
   },
   {
-   "s": "PSA",
-   "n": "Public Storage",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -400,14 +398,14 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -532,8 +530,19 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "PSA",
+   "n": "Public Storage",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -543,8 +552,8 @@
    ]
   },
   {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -555,16 +564,6 @@
   {
    "s": "STE",
    "n": "STERIS plc (Ireland)",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -693,8 +692,8 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -763,28 +762,28 @@
    ]
   },
   {
-   "s": "COHR",
-   "n": "Coherent Corp.",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "EME",
+   "n": "EMCOR Group, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/4"
-   ]
-  },
-  {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -937,13 +936,13 @@
    ]
   },
   {
-   "s": "EME",
-   "n": "EMCOR Group, Inc.",
+   "s": "COHR",
+   "n": "Coherent Corp.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1087,8 +1086,8 @@
    ]
   },
   {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1147,12 +1146,14 @@
    ]
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "LYB",
+   "n": "LyondellBasell Industries NV",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 2/4"
+   ]
   },
   {
    "s": "TJX",
@@ -1267,8 +1268,8 @@
    "why": []
   },
   {
-   "s": "IVZ",
-   "n": "Invesco Ltd",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1283,8 +1284,8 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1323,8 +1324,8 @@
    "why": []
   },
   {
-   "s": "TRMB",
-   "n": "Trimble Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1563,30 +1564,28 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "TRMB",
+   "n": "Trimble Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "IVZ",
+   "n": "Invesco Ltd",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SYF",
-   "n": "Synchrony Financial",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "DAT.WA",
@@ -1821,6 +1820,16 @@
   {
    "s": "MDB",
    "n": "MongoDB, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "SYF",
+   "n": "Synchrony Financial",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -4338,7 +4347,7 @@
    102.544
   ],
   "CARR": [
-   "rozwaz",
+   "sprzedaj",
    46.7923
   ],
   "CAH": [
@@ -4402,7 +4411,7 @@
    103.396
   ],
   "CHD": [
-   "trzymaj",
+   "rozwaz",
    92.1096
   ],
   "CLX": [
@@ -4635,7 +4644,7 @@
   ],
   "EBAY": [
    "trzymaj",
-   94.6638
+   94.644
   ],
   "DVN": [
    "trzymaj",
@@ -5087,7 +5096,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   296.01
+   295.936
   ],
   "KHC": [
    "rozwaz",
@@ -5142,7 +5151,7 @@
    90.7731
   ],
   "LH": [
-   "trzymaj",
+   "rozwaz",
    366.3
   ],
   "LEN": [
@@ -5667,7 +5676,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   404.732
+   404.514
   ],
   "SNDK": [
    "sprzedaj",
@@ -6138,18 +6147,8 @@
    78.3585
   ]
  },
- "nextId": 1156,
+ "nextId": 1157,
  "events": [
-  {
-   "id": 856,
-   "at": "2026-12-16T07:29:47.047727Z",
-   "s": "PDD",
-   "n": "PDD Holdings Inc.",
-   "t": "neg",
-   "why": "scenariusz zanegowany",
-   "p": 86.08000183105469,
-   "h": "Cena poniżej 86.67 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
-  },
   {
    "id": 857,
    "at": "2026-12-16T07:29:47.047727Z",
@@ -9830,6 +9829,16 @@
    "why": "poprawa",
    "p": 107.51000213623047,
    "h": "Korekta trwa (A). Strefa zakupu 92.99–93.04; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 1156,
+   "at": "2026-12-30T18:56:15.631026Z",
+   "s": "CHD",
+   "n": "Church & Dwight Company, Inc.",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 107.44999694824219,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
   }
  ],
  "sig": {
@@ -9929,7 +9938,7 @@
   "CDNS": "obserwuj",
   "CF": "obserwuj",
   "CEG": "nie",
-  "CHD": "czekaj",
+  "CHD": "uwaga",
   "CFG": "obserwuj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
@@ -10117,7 +10126,7 @@
   "L": "czekaj",
   "LDOS": "kup",
   "LEN": "nie",
-  "LH": "czekaj",
+  "LH": "uwaga",
   "LHX": "obserwuj",
   "LII": "nie",
   "LIN": "nie",
@@ -10138,7 +10147,7 @@
   "MAS": "uwaga",
   "MCHP": "czekaj",
   "MCD": "czekaj",
-  "MDLZ": "czekaj",
+  "MDLZ": "obserwuj",
   "MCO": "czekaj",
   "MCK": "czekaj",
   "MDT": "nie",
@@ -11536,7 +11545,7 @@
   "AME|neg": "2026-12-02T09:22:53.828764Z",
   "BE|neg": "2026-12-02T09:22:53.828764Z",
   "CAH|pos": "2026-12-02T09:22:53.828764Z",
-  "CHD|neg": "2026-12-28T19:56:13.527347Z",
+  "CHD|neg": "2026-12-30T18:56:15.631026Z",
   "GOOG|neg": "2026-12-02T09:22:53.828764Z",
   "HPE|pos": "2026-12-02T09:22:53.828764Z",
   "JBL|neg": "2026-12-02T09:22:53.828764Z",
