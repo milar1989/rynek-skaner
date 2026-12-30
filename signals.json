@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:31:13.491705Z",
+ "updated": "2026-12-30T17:36:21.232301Z",
  "top": [
   {
    "s": "JKHY",
@@ -80,35 +80,22 @@
    ]
   },
   {
-   "s": "SKA.WA",
-   "n": "SKA C.XWAR PLN",
+   "s": "ABT",
+   "n": "Abbott Laboratories",
    "sig": "kup",
-   "score": 3.0,
-   "wok": true,
+   "score": 4.0,
+   "wok": false,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "tu działało 1/2",
-    "tydzień potwierdza"
+    "duże ruchy (szeroki stop)",
+    "tu działało 1/1",
+    "tydzień nie potwierdza"
    ]
   },
   {
    "s": "IR",
    "n": "Ingersoll Rand Inc.",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "LDOS",
-   "n": "Leidos Holdings, Inc.",
    "sig": "kup",
    "score": 3.0,
    "wok": true,
@@ -131,6 +118,45 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu słabo: 0/1",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "SKA.WA",
+   "n": "SKA C.XWAR PLN",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "LDOS",
+   "n": "Leidos Holdings, Inc.",
+   "sig": "kup",
+   "score": 3.0,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/1",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -183,18 +209,6 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ILMN",
    "n": "Illumina, Inc.",
    "sig": "kup",
@@ -231,6 +245,17 @@
    ]
   },
   {
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "CINF",
    "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
@@ -250,28 +275,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ABT",
-   "n": "Abbott Laboratories",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
    ]
   },
   {
@@ -341,14 +344,14 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -363,14 +366,14 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -495,8 +498,19 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -506,19 +520,8 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
+   "s": "UHS",
+   "n": "Universal Health Services, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -687,8 +690,8 @@
    ]
   },
   {
-   "s": "UHS",
-   "n": "Universal Health Services, Inc.",
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -747,23 +750,23 @@
    ]
   },
   {
-   "s": "MNST",
-   "n": "Monster Beverage Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "USB",
+   "n": "U.S. Bancorp",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
    ]
   },
   {
@@ -911,13 +914,13 @@
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1061,13 +1064,13 @@
    ]
   },
   {
-   "s": "USB",
-   "n": "U.S. Bancorp",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1243,8 +1246,8 @@
    "why": []
   },
   {
-   "s": "CHRW",
-   "n": "C.H. Robinson Worldwide, Inc.",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1259,8 +1262,8 @@
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1299,8 +1302,8 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1539,24 +1542,24 @@
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "CHRW",
+   "n": "C.H. Robinson Worldwide, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4050,8 +4053,8 @@
    273.022
   ],
   "ABT": [
-   "trzymaj",
-   99.396
+   "dokup",
+   81.1503
   ],
   "ACGL": [
    "trzymaj",
@@ -4651,7 +4654,7 @@
   ],
   "EL": [
    "rozwaz",
-   99.9207
+   99.8415
   ],
   "EIX": [
    "trzymaj",
@@ -9824,7 +9827,7 @@
   "AAPL": "czekaj",
   "GC=F": "obserwuj",
   "ACGL": "obserwuj",
-  "ABT": "obserwuj",
+  "ABT": "kup",
   "ADBE": "nie",
   "ACN": "kup",
   "ADI": "obserwuj",
