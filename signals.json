@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:26:13.384028Z",
+ "updated": "2026-12-30T11:31:14.035435Z",
  "top": [
   {
    "s": "LOW",
@@ -135,6 +135,18 @@
    ]
   },
   {
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "ACN",
    "n": "Accenture plc",
    "sig": "kup",
@@ -143,18 +155,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -195,18 +195,6 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "CINF",
    "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
@@ -215,6 +203,18 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -265,6 +265,29 @@
    ]
   },
   {
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
+   "sig": "kup",
+   "score": 1.0,
+   "wok": false,
+   "why": [
+    "tu działało 2/2",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "CRI.WA",
+   "n": "CRI C.XWAR PLN",
+   "sig": "kup",
+   "score": 1.0,
+   "wok": false,
+   "why": [
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/1",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "PDD",
    "n": "PDD Holdings Inc.",
    "sig": "kup",
@@ -274,17 +297,6 @@
     "duże ruchy (szeroki stop)",
     "tu słabo: 0/1",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "MNST",
-   "n": "Monster Beverage Corporation",
-   "sig": "kup",
-   "score": 1.0,
-   "wok": false,
-   "why": [
-    "tu działało 2/2",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -353,17 +365,6 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "D",
    "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
@@ -386,14 +387,14 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -518,19 +519,30 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "SHW",
+   "n": "Sherwin-Williams Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -541,16 +553,6 @@
   {
    "s": "VTRS",
    "n": "Viatris Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "DOC",
-   "n": "Healthpeak Properties, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -679,8 +681,8 @@
    ]
   },
   {
-   "s": "SHW",
-   "n": "Sherwin-Williams Company (The)",
+   "s": "RMD",
+   "n": "ResMed Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -759,18 +761,18 @@
    ]
   },
   {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
+   "s": "DOC",
+   "n": "Healthpeak Properties, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -779,13 +781,13 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -912,13 +914,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1063,13 +1065,13 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1113,12 +1115,14 @@
    ]
   },
   {
-   "s": "VOO",
-   "n": "Vanguard S&P 500 ETF",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
    "s": "JCI",
@@ -1225,16 +1229,16 @@
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "XYZ",
+   "n": "Block, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "VOO",
+   "n": "Vanguard S&P 500 ETF",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1281,8 +1285,8 @@
    "why": []
   },
   {
-   "s": "RBW.WA",
-   "n": "RBW C.XWAR PLN",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1505,30 +1509,28 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "RBW.WA",
+   "n": "RBW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "XYZ",
-   "n": "Block, Inc.",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "CRI.WA",
-   "n": "CRI C.XWAR PLN",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "ENR.DE",
@@ -3644,8 +3646,8 @@
    3.9996
   ],
   "CRI.WA": [
-   "trzymaj",
-   629.64
+   "dokup",
+   595.98
   ],
   "DVL.WA": [
    "trzymaj",
@@ -3852,8 +3854,8 @@
    11.385
   ],
   "PZU.WA": [
-   "trzymaj",
-   68.3496
+   "rozwaz",
+   60.1722
   ],
   "RBW.WA": [
    "trzymaj",
@@ -10343,7 +10345,7 @@
   "CIG.WA": "czekaj",
   "COG.WA": "nie",
   "CPS.WA": "obserwuj",
-  "CRI.WA": "obserwuj",
+  "CRI.WA": "kup",
   "DAT.WA": "obserwuj",
   "DNP.WA": "obserwuj",
   "DCR.WA": "obserwuj",
@@ -10397,7 +10399,7 @@
   "PLW.WA": "nie",
   "PKO.WA": "czekaj",
   "PXM.WA": "czekaj",
-  "PZU.WA": "czekaj",
+  "PZU.WA": "uwaga",
   "QRS.WA": "czekaj",
   "RBW.WA": "obserwuj",
   "RVU.WA": "nie",
