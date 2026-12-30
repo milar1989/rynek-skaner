@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:01:14.092758Z",
+ "updated": "2026-12-30T20:06:18.015102Z",
  "top": [
   {
    "s": "TXT.WA",
@@ -106,18 +106,6 @@
     "realny cel",
     "tu działało 1/2",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "BXP",
-   "n": "BXP, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -363,8 +351,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "CNC",
+   "n": "Centene Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -528,14 +516,24 @@
    ]
   },
   {
-   "s": "CNC",
-   "n": "Centene Corporation",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -699,16 +697,6 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "VMC",
    "n": "Vulcan Materials Company (Holdi",
    "sig": "obserwuj",
@@ -749,13 +737,23 @@
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "KEY",
+   "n": "KeyCorp",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
    ]
   },
   {
@@ -923,16 +921,6 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "CL=F",
    "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
@@ -1063,13 +1051,13 @@
    ]
   },
   {
-   "s": "KEY",
-   "n": "KeyCorp",
+   "s": "DVA",
+   "n": "DaVita Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1140,6 +1128,17 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "PPG",
+   "n": "PPG Industries, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1271,8 +1270,8 @@
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "BAC",
+   "n": "Bank of America Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1287,8 +1286,8 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "BXP",
+   "n": "BXP, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1319,8 +1318,8 @@
    "why": []
   },
   {
-   "s": "EFX",
-   "n": "Equifax, Inc.",
+   "s": "TRMB",
+   "n": "Trimble Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1575,32 +1574,28 @@
    "why": []
   },
   {
-   "s": "TRMB",
-   "n": "Trimble Inc.",
+   "s": "EFX",
+   "n": "Equifax, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "CRI.WA",
-   "n": "CRI C.XWAR PLN",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
-   "s": "LHX",
-   "n": "L3Harris Technologies, Inc.",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "SNPS",
@@ -1830,6 +1825,26 @@
    "wok": null,
    "why": [
     "tu słabo: 1/4"
+   ]
+  },
+  {
+   "s": "CRI.WA",
+   "n": "CRI C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "LHX",
+   "n": "L3Harris Technologies, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
    ]
   }
  ],
@@ -4334,8 +4349,8 @@
    105.811
   ],
   "BXP": [
-   "dokup",
-   49.2228
+   "trzymaj",
+   59.6673
   ],
   "C": [
    "trzymaj",
@@ -4583,7 +4598,7 @@
   ],
   "DHI": [
    "sprzedaj",
-   126.334
+   126.156
   ],
   "DHR": [
    "trzymaj",
@@ -4911,7 +4926,7 @@
   ],
   "HAS": [
    "trzymaj",
-   102.604
+   102.465
   ],
   "HCA": [
    "trzymaj",
@@ -5151,7 +5166,7 @@
   ],
   "LEN": [
    "sprzedaj",
-   60.5286
+   60.4395
   ],
   "LHX": [
    "trzymaj",
@@ -5719,7 +5734,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   126.675
+   126.552
   ],
   "SW": [
    "sprzedaj",
@@ -9898,7 +9913,7 @@
   "AXP": "nie",
   "ARE": "nie",
   "AZO": "nie",
-  "BAC": "czekaj",
+  "BAC": "obserwuj",
   "BA": "obserwuj",
   "BALL": "czekaj",
   "BAX": "nie",
@@ -9918,7 +9933,7 @@
   "BRK-B": "czekaj",
   "BSX": "nie",
   "BRO": "obserwuj",
-  "BXP": "kup",
+  "BXP": "obserwuj",
   "BX": "nie",
   "C": "czekaj",
   "CARR": "nie",
@@ -10218,7 +10233,7 @@
   "PNC": "czekaj",
   "PNR": "nie",
   "PODD": "nie",
-  "PPG": "czekaj",
+  "PPG": "obserwuj",
   "PNW": "czekaj",
   "PRU": "uwaga",
   "PPL": "nie",
