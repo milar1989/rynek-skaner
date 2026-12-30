@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:56:28.841613Z",
+ "updated": "2026-12-30T09:01:12.864561Z",
  "top": [
   {
    "s": "LOW",
@@ -135,25 +135,13 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -183,14 +171,14 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -243,6 +231,17 @@
    ]
   },
   {
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "TEAM",
    "n": "Atlassian Corporation",
    "sig": "kup",
@@ -261,18 +260,6 @@
    "wok": false,
    "why": [
     "tu działało 2/2",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
-   "s": "CRI.WA",
-   "n": "CRI C.XWAR PLN",
-   "sig": "kup",
-   "score": 1.0,
-   "wok": false,
-   "why": [
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
     "tydzień nie potwierdza"
    ]
   },
@@ -354,14 +341,14 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -519,14 +506,24 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -680,16 +677,6 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "DOC",
    "n": "Healthpeak Properties, Inc.",
    "sig": "obserwuj",
@@ -760,13 +747,23 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "ATO",
+   "n": "Atmos Energy Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "OXY",
+   "n": "Occidental Petroleum Corporatio",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/3"
    ]
   },
   {
@@ -880,16 +877,6 @@
    "wok": null,
    "why": [
     "tu działało 2/3"
-   ]
-  },
-  {
-   "s": "ATO",
-   "n": "Atmos Energy Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
    ]
   },
   {
@@ -1034,13 +1021,13 @@
    ]
   },
   {
-   "s": "OXY",
-   "n": "Occidental Petroleum Corporatio",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1122,6 +1109,14 @@
    "why": [
     "tu działało 1/1"
    ]
+  },
+  {
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "XYZ",
@@ -1220,8 +1215,8 @@
    "why": []
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1236,8 +1231,8 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1276,8 +1271,8 @@
    "why": []
   },
   {
-   "s": "GRX.WA",
-   "n": "GRX C.XWAR PLN",
+   "s": "TXT",
+   "n": "Textron Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1500,36 +1495,38 @@
    "why": []
   },
   {
-   "s": "TXT",
-   "n": "Textron Inc.",
+   "s": "GRX.WA",
+   "n": "GRX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "CRI.WA",
+   "n": "CRI C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 0.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "ENT.WA",
@@ -3437,7 +3434,7 @@
    48.7872
   ],
   "HEI.DE": [
-   "rozwaz",
+   "sprzedaj",
    160.925
   ],
   "G1A.DE": [
@@ -3645,8 +3642,8 @@
    3.9996
   ],
   "CRI.WA": [
-   "dokup",
-   595.98
+   "trzymaj",
+   629.64
   ],
   "DVL.WA": [
    "trzymaj",
@@ -10344,7 +10341,7 @@
   "CIG.WA": "czekaj",
   "COG.WA": "nie",
   "CPS.WA": "obserwuj",
-  "CRI.WA": "kup",
+  "CRI.WA": "obserwuj",
   "DAT.WA": "obserwuj",
   "DNP.WA": "obserwuj",
   "DCR.WA": "obserwuj",
