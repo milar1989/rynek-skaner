@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:36:15.102874Z",
+ "updated": "2026-12-30T19:41:16.285952Z",
  "top": [
   {
    "s": "AVY",
@@ -143,18 +143,6 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "XOM",
    "n": "ExxonMobil Holdings Corporation",
    "sig": "kup",
@@ -179,6 +167,18 @@
    ]
   },
   {
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "MLM",
    "n": "Martin Marietta Materials, Inc.",
    "sig": "kup",
@@ -188,18 +188,6 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu słabo: 0/1",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
-   "sig": "kup",
-   "score": 2.0,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "tu działało 1/2",
     "tydzień potwierdza"
    ]
   },
@@ -249,6 +237,17 @@
    ]
   },
   {
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "MNST",
    "n": "Monster Beverage Corporation",
    "sig": "kup",
@@ -257,6 +256,17 @@
    "why": [
     "tu działało 2/2",
     "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -345,17 +355,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
    ]
   },
   {
@@ -513,8 +512,19 @@
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "UHS",
+   "n": "Universal Health Services, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -525,16 +535,6 @@
   {
    "s": "AJG",
    "n": "Arthur J. Gallagher & Co.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "STE",
-   "n": "STERIS plc (Ireland)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -683,8 +683,8 @@
    ]
   },
   {
-   "s": "UHS",
-   "n": "Universal Health Services, Inc.",
+   "s": "RMD",
+   "n": "ResMed Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -723,33 +723,33 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "STE",
+   "n": "STERIS plc (Ireland)",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 3/3"
    ]
   },
   {
@@ -907,13 +907,13 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1047,13 +1047,13 @@
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1117,12 +1117,14 @@
    ]
   },
   {
-   "s": "BXP",
-   "n": "BXP, Inc.",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
    "s": "TJX",
@@ -1253,8 +1255,8 @@
    "why": []
   },
   {
-   "s": "XYZ",
-   "n": "Block, Inc.",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1269,16 +1271,8 @@
    "why": []
   },
   {
-   "s": "BAC",
-   "n": "Bank of America Corporation",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "BXP",
+   "n": "BXP, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1309,8 +1303,8 @@
    "why": []
   },
   {
-   "s": "COF",
-   "n": "Capital One Financial Corporati",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1557,30 +1551,28 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "COF",
+   "n": "Capital One Financial Corporati",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "XYZ",
+   "n": "Block, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "XTB.WA",
-   "n": "XTB C.XWAR PLN",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "ENR.DE",
@@ -1820,6 +1812,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/2"
+   ]
+  },
+  {
+   "s": "XTB.WA",
+   "n": "XTB C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
    ]
   }
  ],
@@ -4137,7 +4139,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   285.991
+   285.902
   ],
   "ALL": [
    "trzymaj",
@@ -4361,7 +4363,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   267.315
+   267.31
   ],
   "CEG": [
    "rozwaz",
@@ -4385,7 +4387,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   253.935
+   225.126
   ],
   "CHRW": [
    "trzymaj",
@@ -4901,7 +4903,7 @@
   ],
   "HAS": [
    "trzymaj",
-   84.5163
+   102.604
   ],
   "HCA": [
    "trzymaj",
@@ -5081,7 +5083,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   294.04
+   293.971
   ],
   "KHC": [
    "rozwaz",
@@ -5169,7 +5171,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   173.389
+   173.3
   ],
   "LLY": [
    "dokup",
@@ -5329,7 +5331,7 @@
   ],
   "MU": [
    "sprzedaj",
-   687.397
+   687.218
   ],
   "NFLX": [
    "rozwaz",
@@ -5661,7 +5663,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   384.803
+   401.688
   ],
   "SNDK": [
    "sprzedaj",
@@ -5757,7 +5759,7 @@
   ],
   "TER": [
    "trzymaj",
-   206.91
+   212.989
   ],
   "TKO": [
    "trzymaj",
@@ -9883,7 +9885,7 @@
   "AXP": "nie",
   "ARE": "nie",
   "AZO": "nie",
-  "BAC": "obserwuj",
+  "BAC": "czekaj",
   "BA": "obserwuj",
   "BALL": "czekaj",
   "BAX": "nie",
@@ -10127,7 +10129,7 @@
   "MAS": "uwaga",
   "MCHP": "czekaj",
   "MCD": "czekaj",
-  "MDLZ": "czekaj",
+  "MDLZ": "obserwuj",
   "MCO": "czekaj",
   "MCK": "czekaj",
   "MDT": "nie",
