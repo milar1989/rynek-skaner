@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:31:13.555092Z",
+ "updated": "2026-12-30T19:36:15.102874Z",
  "top": [
   {
    "s": "AVY",
@@ -128,18 +128,6 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "BXP",
-   "n": "BXP, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -349,8 +337,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -514,8 +502,8 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -525,14 +513,13 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "RMD",
+   "n": "ResMed Inc.",
    "sig": "obserwuj",
-   "score": 2.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -696,16 +683,6 @@
    ]
   },
   {
-   "s": "RMD",
-   "n": "ResMed Inc.",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "UHS",
    "n": "Universal Health Services, Inc.",
    "sig": "obserwuj",
@@ -746,8 +723,18 @@
    ]
   },
   {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
+   "s": "NWS",
+   "n": "News Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -920,16 +907,6 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "LOW",
    "n": "Lowe's Companies, Inc.",
    "sig": "obserwuj",
@@ -1060,8 +1037,8 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "GS",
+   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1138,6 +1115,14 @@
    "why": [
     "tu działało 2/3"
    ]
+  },
+  {
+   "s": "BXP",
+   "n": "BXP, Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "TJX",
@@ -1268,8 +1253,8 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "XYZ",
+   "n": "Block, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1284,8 +1269,8 @@
    "why": []
   },
   {
-   "s": "TEAM",
-   "n": "Atlassian Corporation",
+   "s": "BAC",
+   "n": "Bank of America Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1316,8 +1301,8 @@
    "why": []
   },
   {
-   "s": "GC=F",
-   "n": "Gold Feb 27",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1564,30 +1549,28 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "GC=F",
+   "n": "Gold Feb 27",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "XYZ",
-   "n": "Block, Inc.",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ENT.WA",
-   "n": "ENT C.XWAR PLN",
+   "s": "TEAM",
+   "n": "Atlassian Corporation",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/2"
-   ]
+   "why": []
   },
   {
    "s": "XTB.WA",
@@ -1827,6 +1810,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/3"
+   ]
+  },
+  {
+   "s": "ENT.WA",
+   "n": "ENT C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/2"
    ]
   }
  ],
@@ -3089,7 +3082,7 @@
   "BAC": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-24"
+   "d": "2026-12-30"
   },
   "CTSH": {
    "w": 0,
@@ -4144,7 +4137,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   286.204
+   285.991
   ],
   "ALL": [
    "trzymaj",
@@ -4331,8 +4324,8 @@
    105.811
   ],
   "BXP": [
-   "dokup",
-   49.2228
+   "trzymaj",
+   59.6673
   ],
   "C": [
    "trzymaj",
@@ -4368,7 +4361,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   267.468
+   267.315
   ],
   "CEG": [
    "rozwaz",
@@ -4392,7 +4385,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   254.282
+   253.935
   ],
   "CHRW": [
    "trzymaj",
@@ -4908,7 +4901,7 @@
   ],
   "HAS": [
    "trzymaj",
-   102.792
+   84.5163
   ],
   "HCA": [
    "trzymaj",
@@ -5088,7 +5081,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   294.441
+   294.04
   ],
   "KHC": [
    "rozwaz",
@@ -5215,7 +5208,7 @@
    387.565
   ],
   "MAA": [
-   "rozwaz",
+   "sprzedaj",
    113.375
   ],
   "MAS": [
@@ -5336,7 +5329,7 @@
   ],
   "MU": [
    "sprzedaj",
-   687.529
+   687.397
   ],
   "NFLX": [
    "rozwaz",
@@ -5668,7 +5661,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   402.188
+   384.803
   ],
   "SNDK": [
    "sprzedaj",
@@ -5764,7 +5757,7 @@
   ],
   "TER": [
    "trzymaj",
-   213.929
+   206.91
   ],
   "TKO": [
    "trzymaj",
@@ -5972,7 +5965,7 @@
   ],
   "WSM": [
    "trzymaj",
-   170.547
+   170.389
   ],
   "WELL": [
    "trzymaj",
@@ -9890,7 +9883,7 @@
   "AXP": "nie",
   "ARE": "nie",
   "AZO": "nie",
-  "BAC": "czekaj",
+  "BAC": "obserwuj",
   "BA": "obserwuj",
   "BALL": "czekaj",
   "BAX": "nie",
@@ -9910,7 +9903,7 @@
   "BRK-B": "czekaj",
   "BSX": "nie",
   "BRO": "obserwuj",
-  "BXP": "kup",
+  "BXP": "obserwuj",
   "BX": "nie",
   "C": "czekaj",
   "CARR": "nie",
@@ -10134,7 +10127,7 @@
   "MAS": "uwaga",
   "MCHP": "czekaj",
   "MCD": "czekaj",
-  "MDLZ": "obserwuj",
+  "MDLZ": "czekaj",
   "MCO": "czekaj",
   "MCK": "czekaj",
   "MDT": "nie",
