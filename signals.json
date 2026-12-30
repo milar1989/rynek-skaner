@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:46:12.248577Z",
+ "updated": "2026-12-30T18:51:12.642354Z",
  "top": [
   {
    "s": "ARES",
@@ -149,27 +149,14 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
-   "sig": "kup",
-   "score": 3.0,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -210,14 +197,14 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -369,8 +356,8 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -545,14 +532,24 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -706,16 +703,6 @@
    ]
   },
   {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "ELV",
    "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
@@ -776,13 +763,23 @@
    ]
   },
   {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
+   "s": "COHR",
+   "n": "Coherent Corp.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "LYB",
+   "n": "LyondellBasell Industries NV",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/4"
    ]
   },
   {
@@ -930,8 +927,8 @@
    ]
   },
   {
-   "s": "COHR",
-   "n": "Coherent Corp.",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1080,13 +1077,13 @@
    ]
   },
   {
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/4"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1262,8 +1259,8 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "^GSPC",
+   "n": "S&P 500",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1278,8 +1275,8 @@
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "EIX",
+   "n": "Edison International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1318,8 +1315,8 @@
    "why": []
   },
   {
-   "s": "SPY",
-   "n": "State Street SPDR S&P 500 ETF T",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1558,24 +1555,24 @@
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "SPY",
+   "n": "State Street SPDR S&P 500 ETF T",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "^GSPC",
-   "n": "S&P 500",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "EIX",
-   "n": "Edison International",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4394,7 +4391,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   225.126
+   255.935
   ],
   "CHRW": [
    "trzymaj",
@@ -4406,7 +4403,7 @@
   ],
   "CHD": [
    "trzymaj",
-   106.425
+   92.1096
   ],
   "CLX": [
    "sprzedaj",
@@ -4509,7 +4506,7 @@
    30.4524
   ],
   "CRH": [
-   "rozwaz",
+   "sprzedaj",
    81.6948
   ],
   "CSCO": [
@@ -5193,8 +5190,8 @@
    33.561
   ],
   "LOW": [
-   "dokup",
-   176.665
+   "trzymaj",
+   210.365
   ],
   "LYV": [
    "trzymaj",
@@ -5670,7 +5667,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   404.989
+   404.732
   ],
   "SNDK": [
    "sprzedaj",
@@ -10128,7 +10125,7 @@
   "LLY": "kup",
   "LNT": "czekaj",
   "LMT": "czekaj",
-  "LOW": "kup",
+  "LOW": "obserwuj",
   "LRCX": "nie",
   "LULU": "nie",
   "LYV": "czekaj",
