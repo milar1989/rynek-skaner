@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:16:13.778457Z",
+ "updated": "2026-12-30T08:21:15.379650Z",
  "top": [
   {
    "s": "LOW",
@@ -135,14 +135,14 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -195,14 +195,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -255,19 +255,6 @@
    ]
   },
   {
-   "s": "CRI.WA",
-   "n": "CRI C.XWAR PLN",
-   "sig": "kup",
-   "score": 2.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "TEAM",
    "n": "Atlassian Corporation",
    "sig": "kup",
@@ -281,6 +268,18 @@
   {
    "s": "PDD",
    "n": "PDD Holdings Inc.",
+   "sig": "kup",
+   "score": 1.0,
+   "wok": true,
+   "why": [
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/1",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "CRI.WA",
+   "n": "CRI C.XWAR PLN",
    "sig": "kup",
    "score": 1.0,
    "wok": true,
@@ -356,8 +355,8 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -389,14 +388,14 @@
    ]
   },
   {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -521,8 +520,19 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -532,19 +542,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "JKHY",
-   "n": "Jack Henry & Associates, Inc.",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -683,8 +682,8 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -773,8 +772,8 @@
    ]
   },
   {
-   "s": "AIG",
-   "n": "American International Group, I",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -783,8 +782,8 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Holdings Corporation",
+   "s": "DOW",
+   "n": "Dow Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -906,8 +905,8 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "AIG",
+   "n": "American International Group, I",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1058,8 +1057,8 @@
    ]
   },
   {
-   "s": "DOW",
-   "n": "Dow Inc.",
+   "s": "SYY",
+   "n": "Sysco Holdings Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1242,8 +1241,8 @@
    "why": []
   },
   {
-   "s": "BX",
-   "n": "Blackstone Inc.",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1298,8 +1297,8 @@
    "why": []
   },
   {
-   "s": "ETN",
-   "n": "Eaton Corporation, PLC",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1522,16 +1521,8 @@
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "ETN",
+   "n": "Eaton Corporation, PLC",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1540,6 +1531,14 @@
   {
    "s": "ECHO",
    "n": "EchoStar Corporation",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
+  },
+  {
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1763,6 +1762,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "DAT.WA",
+   "n": "DAT C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/3"
    ]
   }
  ],
@@ -2500,7 +2509,7 @@
   "DAT.WA": {
    "w": 0,
    "n": 3,
-   "d": "2026-11-10"
+   "d": "2026-12-30"
   },
   "DCR.WA": {
    "w": 0,
@@ -3372,7 +3381,7 @@
   ],
   "BEI.DE": [
    "trzymaj",
-   75.042
+   75.0222
   ],
   "BMW.DE": [
    "rozwaz",
@@ -3615,7 +3624,7 @@
    13.1274
   ],
   "DAT.WA": [
-   "rozwaz",
+   "trzymaj",
    80.487
   ],
   "CDR.WA": [
@@ -6075,23 +6084,8 @@
    78.4723
   ]
  },
- "nextId": 1133,
+ "nextId": 1134,
  "events": [
-  {
-   "id": 833,
-   "at": "2026-12-15T15:43:35.910903Z",
-   "s": "SOLV",
-   "n": "Solventum Corporation",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 86.0999984741211,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 3 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
-   "score": 3.0,
-   "wok": true,
-   "st": 79.95240211486816,
-   "t1": 94.16000366210938,
-   "t2": 110.19861155692551
-  },
   {
    "id": 834,
    "at": "2026-12-15T15:43:35.910903Z",
@@ -9747,6 +9741,18 @@
    "why": "wypadek z klina",
    "p": 69.5199966430664,
    "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 1133,
+   "at": "2026-12-30T08:21:15.379650Z",
+   "s": "DAT.WA",
+   "n": "DAT C.XWAR PLN",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 99.5999984741211,
+   "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
+   "score": 0.0,
+   "wok": null
   }
  ],
  "sig": {
@@ -10342,7 +10348,7 @@
   "COG.WA": "nie",
   "CPS.WA": "obserwuj",
   "CRI.WA": "kup",
-  "DAT.WA": "nie",
+  "DAT.WA": "obserwuj",
   "DNP.WA": "obserwuj",
   "DCR.WA": "obserwuj",
   "DOM.WA": "czekaj",
@@ -11185,7 +11191,7 @@
   "TXN|kup": "2026-11-19T17:38:27.262817Z",
   "VMC|kup": "2026-12-15T15:43:35.910903Z",
   "VMRK|neg": "2026-12-23T02:49:38.015960Z",
-  "DAT.WA|pos": "2026-11-10T02:10:54.990863Z",
+  "DAT.WA|pos": "2026-12-30T08:21:15.379650Z",
   "ENT.WA|neg": "2026-12-28T09:21:16.528347Z",
   "GPP.WA|pos": "2026-12-03T11:51:27.575593Z",
   "SGN.WA|neg": "2026-11-17T03:07:15.822380Z",
