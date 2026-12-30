@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:06:18.015102Z",
+ "updated": "2026-12-30T20:11:13.497974Z",
  "top": [
   {
    "s": "TXT.WA",
@@ -109,14 +109,14 @@
    ]
   },
   {
-   "s": "JKHY",
-   "n": "Jack Henry & Associates, Inc.",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -181,14 +181,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -248,17 +248,6 @@
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -351,8 +340,8 @@
    ]
   },
   {
-   "s": "CNC",
-   "n": "Centene Corporation",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -373,8 +362,8 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -505,8 +494,8 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -516,14 +505,24 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "CNC",
+   "n": "Centene Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -697,16 +696,6 @@
    ]
   },
   {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "STE",
    "n": "STERIS plc (Ireland)",
    "sig": "obserwuj",
@@ -737,13 +726,23 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "DVA",
+   "n": "DaVita Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
    ]
   },
   {
@@ -911,16 +910,6 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
-   ]
-  },
-  {
    "s": "CL=F",
    "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
@@ -1051,13 +1040,13 @@
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1140,6 +1129,14 @@
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/1"
    ]
+  },
+  {
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "ELV",
@@ -1262,16 +1259,8 @@
    "why": []
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "BAC",
-   "n": "Bank of America Corporation",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1294,8 +1283,8 @@
    "why": []
   },
   {
-   "s": "COF",
-   "n": "Capital One Financial Corporati",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1318,8 +1307,8 @@
    "why": []
   },
   {
-   "s": "TRMB",
-   "n": "Trimble Inc.",
+   "s": "EFX",
+   "n": "Equifax, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1574,24 +1563,24 @@
    "why": []
   },
   {
-   "s": "EFX",
-   "n": "Equifax, Inc.",
+   "s": "TRMB",
+   "n": "Trimble Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "COF",
+   "n": "Capital One Financial Corporati",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4162,7 +4151,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   285.813
+   285.555
   ],
   "ALL": [
    "trzymaj",
@@ -4654,7 +4643,7 @@
   ],
   "EBAY": [
    "trzymaj",
-   94.2975
+   77.2497
   ],
   "DVN": [
    "trzymaj",
@@ -4926,7 +4915,7 @@
   ],
   "HAS": [
    "trzymaj",
-   102.465
+   102.262
   ],
   "HCA": [
    "trzymaj",
@@ -5142,7 +5131,7 @@
   ],
   "KMB": [
    "sprzedaj",
-   98.8914
+   98.8614
   ],
   "L": [
    "trzymaj",
@@ -5166,7 +5155,7 @@
   ],
   "LEN": [
    "sprzedaj",
-   60.4395
+   60.4098
   ],
   "LHX": [
    "trzymaj",
@@ -5194,7 +5183,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   173.28
+   173.022
   ],
   "LLY": [
    "dokup",
@@ -5473,8 +5462,8 @@
    298.267
   ],
   "ORLY": [
-   "dokup",
-   81.7641
+   "trzymaj",
+   83.16
   ],
   "OXY": [
    "trzymaj",
@@ -5601,7 +5590,7 @@
    144.362
   ],
   "REGN": [
-   "trzymaj",
+   "rozwaz",
    987.495
   ],
   "RCL": [
@@ -5733,8 +5722,8 @@
    147.589
   ],
   "STZ": [
-   "sprzedaj",
-   126.552
+   "rozwaz",
+   109.494
   ],
   "SW": [
    "sprzedaj",
@@ -5782,7 +5771,7 @@
   ],
   "TER": [
    "trzymaj",
-   212.989
+   212.781
   ],
   "TKO": [
    "trzymaj",
@@ -9913,7 +9902,7 @@
   "AXP": "nie",
   "ARE": "nie",
   "AZO": "nie",
-  "BAC": "obserwuj",
+  "BAC": "czekaj",
   "BA": "obserwuj",
   "BALL": "czekaj",
   "BAX": "nie",
@@ -10210,7 +10199,7 @@
   "OMC": "czekaj",
   "ON": "nie",
   "ORCL": "nie",
-  "ORLY": "kup",
+  "ORLY": "obserwuj",
   "PANW": "czekaj",
   "OTIS": "nie",
   "P": "czekaj",
@@ -10247,7 +10236,7 @@
   "RDDT": "nie",
   "RCL": "obserwuj",
   "REG": "nie",
-  "REGN": "czekaj",
+  "REGN": "uwaga",
   "RF": "obserwuj",
   "RL": "czekaj",
   "RJF": "czekaj",
