@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:16:14.208723Z",
+ "updated": "2026-12-30T15:21:25.817449Z",
  "top": [
   {
    "s": "FDS",
@@ -134,13 +134,13 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "MNC.WA",
+   "n": "MNC C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -194,13 +194,13 @@
    ]
   },
   {
-   "s": "MNC.WA",
-   "n": "MNC C.XWAR PLN",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -242,13 +242,13 @@
    ]
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
+   "s": "ORLY",
+   "n": "O'Reilly Automotive, Inc.",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -275,13 +275,13 @@
    ]
   },
   {
-   "s": "ORLY",
-   "n": "O'Reilly Automotive, Inc.",
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "tydzień potwierdza"
    ]
   },
@@ -352,14 +352,14 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "D",
+   "n": "Dominion Energy, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -385,14 +385,14 @@
    ]
   },
   {
-   "s": "TRV",
-   "n": "The Travelers Companies, Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -517,30 +517,30 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "TRV",
+   "n": "The Travelers Companies, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "D",
-   "n": "Dominion Energy, Inc.",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "AVY",
-   "n": "Avery Dennison Corporation",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -679,8 +679,8 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "AVY",
+   "n": "Avery Dennison Corporation",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -759,18 +759,18 @@
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "NWSA",
-   "n": "News Corporation",
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -902,13 +902,13 @@
    ]
   },
   {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 3/3"
    ]
   },
   {
@@ -1043,8 +1043,8 @@
    ]
   },
   {
-   "s": "CPS.WA",
-   "n": "CPS C.XWAR PLN",
+   "s": "NWSA",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1216,8 +1216,8 @@
    "why": []
   },
   {
-   "s": "TXT",
-   "n": "Textron Inc.",
+   "s": "PKG",
+   "n": "Packaging Corporation of Americ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1232,8 +1232,8 @@
    "why": []
   },
   {
-   "s": "BA",
-   "n": "Boeing Company (The)",
+   "s": "BX",
+   "n": "Blackstone Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1264,8 +1264,8 @@
    "why": []
   },
   {
-   "s": "Q",
-   "n": "Qnity Electronics, Inc.",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1488,30 +1488,28 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "Q",
+   "n": "Qnity Electronics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "PKG",
-   "n": "Packaging Corporation of Americ",
+   "s": "TXT",
+   "n": "Textron Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "BF-B",
-   "n": "Brown Forman Inc",
+   "s": "BA",
+   "n": "Boeing Company (The)",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "HAL",
@@ -1761,6 +1759,16 @@
    "wok": null,
    "why": [
     "tu słabo: 1/3"
+   ]
+  },
+  {
+   "s": "BF-B",
+   "n": "Brown Forman Inc",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
    ]
   }
  ],
@@ -3982,7 +3990,7 @@
   ],
   "SI=F": [
    "sprzedaj",
-   40.3425
+   40.3524
   ],
   "GC=F": [
    "trzymaj",
@@ -4261,7 +4269,7 @@
    69.4188
   ],
   "BX": [
-   "rozwaz",
+   "trzymaj",
    105.811
   ],
   "BXP": [
@@ -5270,7 +5278,7 @@
   ],
   "MU": [
    "sprzedaj",
-   701.613
+   700.326
   ],
   "NFLX": [
    "rozwaz",
@@ -5757,7 +5765,7 @@
    195.565
   ],
   "TSN": [
-   "rozwaz",
+   "sprzedaj",
    61.1721
   ],
   "TRV": [
@@ -9842,7 +9850,7 @@
   "BSX": "nie",
   "BRO": "kup",
   "BXP": "kup",
-  "BX": "nie",
+  "BX": "obserwuj",
   "C": "czekaj",
   "CARR": "nie",
   "CAH": "czekaj",
