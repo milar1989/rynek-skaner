@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T15:31:26.978533Z",
+ "updated": "2026-12-30T15:36:15.053718Z",
  "top": [
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
+   "s": "AVY",
+   "n": "Avery Dennison Corporation",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -161,14 +161,14 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -209,14 +209,26 @@
    ]
   },
   {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
+    "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "ACN",
+   "n": "Accenture plc",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -356,17 +368,6 @@
   {
    "s": "D",
    "n": "Dominion Energy, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -541,18 +542,19 @@
    ]
   },
   {
-   "s": "AVY",
-   "n": "Avery Dennison Corporation",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "CCI",
+   "n": "Crown Castle Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -681,8 +683,8 @@
    ]
   },
   {
-   "s": "CCI",
-   "n": "Crown Castle Inc.",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -771,8 +773,8 @@
    ]
   },
   {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -781,13 +783,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -924,8 +926,8 @@
    ]
   },
   {
-   "s": "CPS.WA",
-   "n": "CPS C.XWAR PLN",
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1054,13 +1056,13 @@
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1235,8 +1237,8 @@
    "why": []
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1251,8 +1253,8 @@
    "why": []
   },
   {
-   "s": "XYZ",
-   "n": "Block, Inc.",
+   "s": "HWM",
+   "n": "Howmet Aerospace Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1291,8 +1293,8 @@
    "why": []
   },
   {
-   "s": "^GSPC",
-   "n": "S&P 500",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1515,30 +1517,28 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "^GSPC",
+   "n": "S&P 500",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "NTRS",
-   "n": "Northern Trust Corporation",
+   "s": "XYZ",
+   "n": "Block, Inc.",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 1/3"
-   ]
+   "why": []
   },
   {
    "s": "RF",
@@ -1783,6 +1783,16 @@
   {
    "s": "TROW",
    "n": "T. Rowe Price Group, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/3"
+   ]
+  },
+  {
+   "s": "NTRS",
+   "n": "Northern Trust Corporation",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -2095,7 +2105,7 @@
   "HWM": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-24"
+   "d": "2026-12-30"
   },
   "ILMN": {
    "w": 0,
@@ -3564,7 +3574,7 @@
    11.3355
   ],
   "AMC.WA": [
-   "sprzedaj",
+   "rozwaz",
    39.2535
   ],
   "AMB.WA": [
@@ -4105,7 +4115,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   287.694
+   287.051
   ],
   "ALL": [
    "trzymaj",
@@ -4188,8 +4198,8 @@
    158.895
   ],
   "AVY": [
-   "trzymaj",
-   167.993
+   "dokup",
+   150.896
   ],
   "AWK": [
    "rozwaz",
@@ -5049,7 +5059,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   299.267
+   298.534
   ],
   "KHC": [
    "rozwaz",
@@ -5297,7 +5307,7 @@
   ],
   "MU": [
    "sprzedaj",
-   699.98
+   696.732
   ],
   "NFLX": [
    "rozwaz",
@@ -5328,7 +5338,7 @@
    73.4976
   ],
   "NKE": [
-   "rozwaz",
+   "sprzedaj",
    31.0167
   ],
   "NOC": [
@@ -6069,7 +6079,7 @@
   ],
   "GLD": [
    "sprzedaj",
-   320.681
+   320.671
   ],
   "SLV": [
    "sprzedaj",
@@ -6100,18 +6110,8 @@
    78.3585
   ]
  },
- "nextId": 1146,
+ "nextId": 1147,
  "events": [
-  {
-   "id": 846,
-   "at": "2026-12-16T07:29:47.047727Z",
-   "s": "CMCSA",
-   "n": "Comcast Corporation",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 26.110000610351562,
-   "h": "Korekta trwa (A). Strefa zakupu 24.36–24.68; kupuję dopiero po A-B-C i impulsie w górę."
-  },
   {
    "id": 847,
    "at": "2026-12-16T07:29:47.047727Z",
@@ -9784,6 +9784,21 @@
    "st": 67.38929969787597,
    "t1": 100.95999908447266,
    "t2": 119.02873802013367
+  },
+  {
+   "id": 1146,
+   "at": "2026-12-30T15:36:15.053718Z",
+   "s": "AVY",
+   "n": "Avery Dennison Corporation",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 175.16000366210938,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 3.5,
+   "wok": true,
+   "st": 150.89579818725585,
+   "t1": 199.5399932861328,
+   "t2": 219.09041935829663
   }
  ],
  "sig": {
@@ -9844,7 +9859,7 @@
   "AWK": "uwaga",
   "AVGO": "nie",
   "ATO": "obserwuj",
-  "AVY": "obserwuj",
+  "AVY": "kup",
   "AXP": "nie",
   "ARE": "nie",
   "AZO": "nie",
@@ -10030,7 +10045,7 @@
   "HSY": "nie",
   "HUBB": "obserwuj",
   "HUM": "czekaj",
-  "HWM": "czekaj",
+  "HWM": "obserwuj",
   "IBKR": "nie",
   "ICE": "uwaga",
   "IBM": "nie",
@@ -11607,7 +11622,7 @@
   "ECL|pos": "2026-12-16T07:29:47.047727Z",
   "FDX|pos": "2026-12-16T07:29:47.047727Z",
   "APH|neg": "2026-12-16T18:17:18.984813Z",
-  "AVY|kup": "2026-12-29T15:16:14.726709Z",
+  "AVY|kup": "2026-12-30T15:36:15.053718Z",
   "CDW|pos": "2026-12-16T18:17:18.984813Z",
   "FCX|pos": "2026-12-16T18:17:18.984813Z",
   "HSY|neg": "2026-12-16T18:17:18.984813Z",
