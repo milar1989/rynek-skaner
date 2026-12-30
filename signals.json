@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-30T19:01:14.413513Z",
+ "updated": "2026-12-30T19:06:13.943719Z",
  "top": [
-  {
-   "s": "ARES",
-   "n": "Ares Management Corporation",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
   {
    "s": "AVY",
    "n": "Avery Dennison Corporation",
@@ -54,8 +41,8 @@
    ]
   },
   {
-   "s": "DOC",
-   "n": "Healthpeak Properties, Inc.",
+   "s": "ARES",
+   "n": "Ares Management Corporation",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -67,17 +54,17 @@
    ]
   },
   {
-   "s": "ABT",
-   "n": "Abbott Laboratories",
+   "s": "MLM",
+   "n": "Martin Marietta Materials, Inc.",
    "sig": "kup",
-   "score": 4.0,
-   "wok": false,
+   "score": 3.0,
+   "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień nie potwierdza"
+    "tu słabo: 0/1",
+    "tydzień potwierdza"
    ]
   },
   {
@@ -122,25 +109,13 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ILMN",
-   "n": "Illumina, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -206,27 +181,26 @@
    ]
   },
   {
-   "s": "JKHY",
-   "n": "Jack Henry & Associates, Inc.",
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
+    "wyraźnie nad średnią 200 sesji",
     "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
   {
-   "s": "MLM",
-   "n": "Martin Marietta Materials, Inc.",
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
    "sig": "kup",
-   "score": 2.0,
+   "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
     "tydzień potwierdza"
    ]
   },
@@ -255,8 +229,8 @@
    ]
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -266,8 +240,8 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -296,6 +270,17 @@
    "why": [
     "tu działało 2/2",
     "tydzień nie potwierdza"
+   ]
+  },
+  {
+   "s": "ABT",
+   "n": "Abbott Laboratories",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -365,14 +350,14 @@
    ]
   },
   {
-   "s": "PSA",
-   "n": "Public Storage",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -398,14 +383,14 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -530,8 +515,19 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "PSA",
+   "n": "Public Storage",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -541,14 +537,13 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
-   "score": 2.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -692,8 +687,8 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "DOC",
+   "n": "Healthpeak Properties, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -762,18 +757,18 @@
    ]
   },
   {
-   "s": "COHR",
-   "n": "Coherent Corp.",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -936,13 +931,13 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "COHR",
+   "n": "Coherent Corp.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1066,8 +1061,8 @@
    ]
   },
   {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1266,8 +1261,8 @@
    "why": []
   },
   {
-   "s": "IVZ",
-   "n": "Invesco Ltd",
+   "s": "ALB",
+   "n": "Albemarle Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1282,8 +1277,8 @@
    "why": []
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1322,8 +1317,8 @@
    "why": []
   },
   {
-   "s": "TRMB",
-   "n": "Trimble Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1562,24 +1557,24 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "TRMB",
+   "n": "Trimble Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ALB",
-   "n": "Albemarle Corporation",
+   "s": "IVZ",
+   "n": "Invesco Ltd",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4073,8 +4068,8 @@
    273.022
   ],
   "ABT": [
-   "dokup",
-   81.1503
+   "trzymaj",
+   99.396
   ],
   "ACGL": [
    "trzymaj",
@@ -4150,7 +4145,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   286.191
+   286.204
   ],
   "ALL": [
    "trzymaj",
@@ -4605,8 +4600,8 @@
    24.3936
   ],
   "DOC": [
-   "dokup",
-   18.1566
+   "trzymaj",
+   19.3347
   ],
   "DPZ": [
    "rozwaz",
@@ -4642,7 +4637,7 @@
   ],
   "EBAY": [
    "trzymaj",
-   94.6044
+   94.5758
   ],
   "DVN": [
    "trzymaj",
@@ -5149,7 +5144,7 @@
    90.7731
   ],
   "LH": [
-   "rozwaz",
+   "trzymaj",
    366.3
   ],
   "LEN": [
@@ -5221,7 +5216,7 @@
    387.565
   ],
   "MAA": [
-   "sprzedaj",
+   "rozwaz",
    113.375
   ],
   "MAS": [
@@ -6085,7 +6080,7 @@
    248.322
   ],
   "TTD": [
-   "rozwaz",
+   "sprzedaj",
    13.4234
   ],
   "CCEP": [
@@ -9855,7 +9850,7 @@
   "AAPL": "czekaj",
   "GC=F": "obserwuj",
   "ACGL": "obserwuj",
-  "ABT": "kup",
+  "ABT": "obserwuj",
   "ADBE": "nie",
   "ACN": "kup",
   "ADI": "obserwuj",
@@ -9989,7 +9984,7 @@
   "DLR": "obserwuj",
   "DIS": "czekaj",
   "DLTR": "czekaj",
-  "DOC": "kup",
+  "DOC": "obserwuj",
   "DOW": "obserwuj",
   "DOV": "nie",
   "DPZ": "nie",
@@ -10124,7 +10119,7 @@
   "L": "czekaj",
   "LDOS": "kup",
   "LEN": "nie",
-  "LH": "uwaga",
+  "LH": "czekaj",
   "LHX": "obserwuj",
   "LII": "nie",
   "LIN": "nie",
