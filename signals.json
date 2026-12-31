@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:11:15.138429Z",
+ "updated": "2026-12-31T18:16:23.877246Z",
  "top": [
   {
    "s": "AMT",
@@ -31,6 +31,19 @@
   {
    "s": "XOM",
    "n": "ExxonMobil Holdings Corporation",
+   "sig": "kup",
+   "score": 3.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "ACN",
+   "n": "Accenture plc",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -133,18 +146,6 @@
    ]
   },
   {
-   "s": "ACN",
-   "n": "Accenture plc",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "BOS.WA",
    "n": "BOS C.XWAR PLN",
    "sig": "kup",
@@ -204,14 +205,14 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
+   "s": "MRSH",
+   "n": "Marsh",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
+    "tu działało 1/1"
    ]
   },
   {
@@ -237,8 +238,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -424,17 +425,6 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "SPGI",
    "n": "S&P Global Inc.",
    "sig": "obserwuj",
@@ -443,6 +433,16 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "GE",
+   "n": "GE Aerospace",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -626,8 +626,8 @@
    ]
   },
   {
-   "s": "GE",
-   "n": "GE Aerospace",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -636,23 +636,23 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "CF",
+   "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "DDOG",
+   "n": "Datadog, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -707,13 +707,13 @@
    ]
   },
   {
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -998,13 +998,13 @@
    ]
   },
   {
-   "s": "DDOG",
-   "n": "Datadog, Inc.",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1272,16 +1272,16 @@
    "why": []
   },
   {
-   "s": "ARES",
-   "n": "Ares Management Corporation",
+   "s": "PNC",
+   "n": "PNC Financial Services Group, I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "BKR",
-   "n": "Baker Hughes Company",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1560,22 +1560,20 @@
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "BKR",
+   "n": "Baker Hughes Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "CVS",
-   "n": "CVS Health Corporation",
+   "s": "ARES",
+   "n": "Ares Management Corporation",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "TT",
@@ -1830,6 +1828,16 @@
   {
    "s": "PPG",
    "n": "PPG Industries, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "CVS",
+   "n": "CVS Health Corporation",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -4301,7 +4309,7 @@
   ],
   "BKNG": [
    "sprzedaj",
-   142.926
+   142.758
   ],
   "BF-B": [
    "trzymaj",
@@ -4345,7 +4353,7 @@
   ],
   "BXP": [
    "trzymaj",
-   60.1878
+   60.1771
   ],
   "C": [
    "trzymaj",
@@ -4360,7 +4368,7 @@
    257.677
   ],
   "CBRE": [
-   "sprzedaj",
+   "rozwaz",
    127.453
   ],
   "CASY": [
@@ -4405,7 +4413,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   249.129
+   248.553
   ],
   "CHRW": [
    "trzymaj",
@@ -4428,7 +4436,7 @@
    240.322
   ],
   "CINF": [
-   "dokup",
+   "trzymaj",
    169.3
   ],
   "CMCSA": [
@@ -4457,7 +4465,7 @@
   ],
   "COHR": [
    "trzymaj",
-   235.392
+   235.323
   ],
   "CMI": [
    "sprzedaj",
@@ -4593,7 +4601,7 @@
   ],
   "DHI": [
    "sprzedaj",
-   123.552
+   123.448
   ],
   "DHR": [
    "trzymaj",
@@ -4865,7 +4873,7 @@
   ],
   "GE": [
    "trzymaj",
-   335.263
+   335.273
   ],
   "GEV": [
    "trzymaj",
@@ -4881,7 +4889,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.18
+   275.171
   ],
   "GNRC": [
    "trzymaj",
@@ -4948,7 +4956,7 @@
    286.179
   ],
   "HONA": [
-   "rozwaz",
+   "sprzedaj",
    156.727
   ],
   "HLT": [
@@ -4977,7 +4985,7 @@
   ],
   "HST": [
    "trzymaj",
-   23.2056
+   23.1858
   ],
   "HSY": [
    "rozwaz",
@@ -5077,7 +5085,7 @@
   ],
   "IFF": [
    "trzymaj",
-   76.428
+   71.3889
   ],
   "JBL": [
    "sprzedaj",
@@ -5349,7 +5357,7 @@
   ],
   "MU": [
    "sprzedaj",
-   671.158
+   671.121
   ],
   "NFLX": [
    "sprzedaj",
@@ -5441,7 +5449,7 @@
   ],
   "O": [
    "trzymaj",
-   57.3804
+   56.8953
   ],
   "OMC": [
    "trzymaj",
@@ -5525,7 +5533,7 @@
   ],
   "PHM": [
    "sprzedaj",
-   107.544
+   106.088
   ],
   "PM": [
    "trzymaj",
@@ -5545,7 +5553,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9838
+   62.9739
   ],
   "PRU": [
    "rozwaz",
@@ -5909,7 +5917,7 @@
   ],
   "VICI": [
    "sprzedaj",
-   23.0472
+   22.7799
   ],
   "VEEV": [
    "trzymaj",
@@ -5945,7 +5953,7 @@
   ],
   "VRTX": [
    "trzymaj",
-   505.36
+   497.871
   ],
   "VST": [
    "trzymaj",
@@ -9970,7 +9978,7 @@
   "CHTR": "nie",
   "CIEN": "obserwuj",
   "CI": "nie",
-  "CINF": "kup",
+  "CINF": "obserwuj",
   "CL": "czekaj",
   "CLX": "nie",
   "CMCSA": "czekaj",
@@ -10246,7 +10254,7 @@
   "PLTR": "czekaj",
   "PLD": "obserwuj",
   "PM": "czekaj",
-  "PNC": "czekaj",
+  "PNC": "obserwuj",
   "PNR": "nie",
   "PODD": "nie",
   "PPG": "obserwuj",
