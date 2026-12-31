@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:41:15.557508Z",
+ "updated": "2026-12-31T19:46:14.170726Z",
  "top": [
   {
    "s": "AMT",
@@ -463,8 +463,8 @@
    ]
   },
   {
-   "s": "CNC",
-   "n": "Centene Corporation",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -485,8 +485,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "CNC",
+   "n": "Centene Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -676,23 +676,23 @@
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "TWLO",
-   "n": "Twilio Inc.",
+   "s": "AIG",
+   "n": "American International Group, I",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -706,13 +706,13 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1030,13 +1030,13 @@
    ]
   },
   {
-   "s": "AIG",
-   "n": "American International Group, I",
+   "s": "TWLO",
+   "n": "Twilio Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 3/3"
    ]
   },
   {
@@ -1280,8 +1280,8 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1296,8 +1296,8 @@
    "why": []
   },
   {
-   "s": "PLD",
-   "n": "Prologis, Inc.",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1568,16 +1568,16 @@
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "PLD",
+   "n": "Prologis, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4351,7 +4351,7 @@
   ],
   "BXP": [
    "trzymaj",
-   60.0435
+   60.0336
   ],
   "C": [
    "trzymaj",
@@ -4719,7 +4719,7 @@
   ],
   "ESS": [
    "trzymaj",
-   264.3
+   268.597
   ],
   "ES": [
    "trzymaj",
@@ -4887,7 +4887,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.171
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -4954,7 +4954,7 @@
    286.179
   ],
   "HONA": [
-   "sprzedaj",
+   "rozwaz",
    156.727
   ],
   "HLT": [
@@ -5106,8 +5106,8 @@
    32.1948
   ],
   "KEYS": [
-   "rozwaz",
-   276.784
+   "sprzedaj",
+   290.961
   ],
   "KHC": [
    "sprzedaj",
@@ -5131,7 +5131,7 @@
   ],
   "KIM": [
    "trzymaj",
-   24.1659
+   24.156
   ],
   "KLAC": [
    "sprzedaj",
@@ -5551,7 +5551,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9739
+   62.9838
   ],
   "PRU": [
    "rozwaz",
@@ -5611,7 +5611,7 @@
   ],
   "REG": [
    "sprzedaj",
-   71.1365
+   71.0919
   ],
   "RL": [
    "trzymaj",
