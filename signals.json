@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:46:14.879259Z",
+ "updated": "2026-12-31T17:51:08.737712Z",
  "top": [
   {
    "s": "AMT",
@@ -190,25 +190,25 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "TRV",
+   "n": "The Travelers Companies, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
@@ -220,17 +220,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
    ]
   },
   {
@@ -333,14 +322,14 @@
    ]
   },
   {
-   "s": "TRV",
-   "n": "The Travelers Companies, Inc.",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -421,8 +410,18 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -461,8 +460,8 @@
    ]
   },
   {
-   "s": "GE",
-   "n": "GE Aerospace",
+   "s": "UHS",
+   "n": "Universal Health Services, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -591,8 +590,8 @@
    ]
   },
   {
-   "s": "UHS",
-   "n": "Universal Health Services, Inc.",
+   "s": "GE",
+   "n": "GE Aerospace",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -601,8 +600,8 @@
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -611,24 +610,23 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "APT.WA",
-   "n": "APT C.XWAR PLN",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -693,13 +691,14 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -973,13 +972,13 @@
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "APT.WA",
+   "n": "APT C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/3"
    ]
   },
   {
@@ -1257,8 +1256,8 @@
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1545,22 +1544,20 @@
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "PNC",
+   "n": "PNC Financial Services Group, I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "PPG",
-   "n": "PPG Industries, Inc.",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "LHX",
@@ -1820,6 +1817,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/3"
+   ]
+  },
+  {
+   "s": "PPG",
+   "n": "PPG Industries, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
    ]
   }
  ],
@@ -4330,15 +4337,14 @@
   ],
   "BXP": [
    "trzymaj",
-   60.2266
+   59.6673
   ],
   "C": [
    "trzymaj",
    102.544
   ],
   "CARR": [
-   "sprzedaj",
-   46.5745
+   "sprzedaj"
   ],
   "CAH": [
    "trzymaj",
@@ -4406,14 +4412,14 @@
   ],
   "CLX": [
    "sprzedaj",
-   99.8316
+   99.8217
   ],
   "CI": [
    "rozwaz",
    240.322
   ],
   "CINF": [
-   "dokup",
+   "trzymaj",
    169.3
   ],
   "CMCSA": [
@@ -4577,8 +4583,8 @@
    184.368
   ],
   "DHI": [
-   "sprzedaj",
-   123.726
+   "rozwaz",
+   109.336
   ],
   "DHR": [
    "trzymaj",
@@ -4786,7 +4792,7 @@
   ],
   "FICO": [
    "sprzedaj",
-   580.189
+   584.739
   ],
   "FIS": [
    "rozwaz",
@@ -4850,7 +4856,7 @@
   ],
   "GE": [
    "trzymaj",
-   335.57
+   335.402
   ],
   "GEV": [
    "trzymaj",
@@ -4866,7 +4872,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.18
+   275.171
   ],
   "GNRC": [
    "trzymaj",
@@ -4925,8 +4931,8 @@
    120.8
   ],
   "HD": [
-   "rozwaz",
-   274.378
+   "sprzedaj",
+   313.216
   ],
   "HII": [
    "trzymaj",
@@ -4962,7 +4968,7 @@
   ],
   "HST": [
    "trzymaj",
-   21.2949
+   23.2056
   ],
   "HSY": [
    "rozwaz",
@@ -4982,7 +4988,7 @@
   ],
   "IBKR": [
    "sprzedaj",
-   76.7151
+   76.6755
   ],
   "HUM": [
    "trzymaj",
@@ -5062,7 +5068,7 @@
   ],
   "IFF": [
    "trzymaj",
-   71.3889
+   76.428
   ],
   "JBL": [
    "sprzedaj",
@@ -5122,7 +5128,7 @@
   ],
   "KMB": [
    "sprzedaj",
-   97.8318
+   97.7873
   ],
   "L": [
    "trzymaj",
@@ -5154,7 +5160,7 @@
   ],
   "LII": [
    "sprzedaj",
-   323.76
+   318.78
   ],
   "LITE": [
    "trzymaj",
@@ -5190,7 +5196,7 @@
   ],
   "LOW": [
    "trzymaj",
-   208.395
+   207.999
   ],
   "LYV": [
    "trzymaj",
@@ -5218,7 +5224,7 @@
   ],
   "MAS": [
    "trzymaj",
-   73.1239
+   65.5974
   ],
   "MCHP": [
    "trzymaj",
@@ -5326,7 +5332,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.6864
+   16.6815
   ],
   "NDAQ": [
    "trzymaj",
@@ -5406,7 +5412,7 @@
   ],
   "NWSA": [
    "trzymaj",
-   25.7351
+   25.0371
   ],
   "NXPI": [
    "trzymaj",
@@ -5426,7 +5432,7 @@
   ],
   "O": [
    "trzymaj",
-   57.4497
+   56.8953
   ],
   "OMC": [
    "trzymaj",
@@ -5510,7 +5516,7 @@
   ],
   "PHM": [
    "sprzedaj",
-   106.088
+   107.544
   ],
   "PM": [
    "trzymaj",
@@ -5530,7 +5536,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9887
+   62.9739
   ],
   "PRU": [
    "rozwaz",
@@ -5713,8 +5719,8 @@
    147.589
   ],
   "STZ": [
-   "rozwaz",
-   109.494
+   "sprzedaj",
+   125.304
   ],
   "SW": [
    "sprzedaj",
@@ -5782,7 +5788,7 @@
   ],
   "TGT": [
    "trzymaj",
-   153.594
+   143.867
   ],
   "TJX": [
    "trzymaj",
@@ -5810,7 +5816,7 @@
   ],
   "TSCO": [
    "sprzedaj",
-   34.6104
+   34.551
   ],
   "TROW": [
    "trzymaj",
@@ -5834,7 +5840,7 @@
   ],
   "TT": [
    "trzymaj",
-   375.784
+   375.462
   ],
   "TYL": [
    "rozwaz",
@@ -5970,7 +5976,7 @@
   ],
   "WSM": [
    "trzymaj",
-   166.988
+   163.855
   ],
   "WELL": [
    "trzymaj",
@@ -6002,7 +6008,7 @@
   ],
   "WYNN": [
    "trzymaj",
-   77.1606
+   77.121
   ],
   "XYL": [
    "rozwaz",
@@ -6010,7 +6016,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.1019
+   70.0524
   ],
   "WFC": [
    "trzymaj",
@@ -6102,7 +6108,7 @@
   ],
   "IWM": [
    "trzymaj",
-   255.534
+   255.509
   ],
   "GLD": [
    "sprzedaj",
@@ -9955,7 +9961,7 @@
   "CHTR": "nie",
   "CIEN": "obserwuj",
   "CI": "nie",
-  "CINF": "kup",
+  "CINF": "obserwuj",
   "CL": "czekaj",
   "CLX": "nie",
   "CMCSA": "czekaj",
@@ -10231,7 +10237,7 @@
   "PLTR": "czekaj",
   "PLD": "obserwuj",
   "PM": "czekaj",
-  "PNC": "czekaj",
+  "PNC": "obserwuj",
   "PNR": "nie",
   "PODD": "nie",
   "PPG": "obserwuj",
