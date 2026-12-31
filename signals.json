@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:01:12.642236Z",
+ "updated": "2026-12-31T18:06:08.849837Z",
  "top": [
   {
    "s": "AMT",
@@ -193,19 +193,6 @@
    ]
   },
   {
-   "s": "PPG",
-   "n": "PPG Industries, Inc.",
-   "sig": "kup",
-   "score": 2.0,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "FDS",
    "n": "FactSet Research Systems Inc.",
    "sig": "kup",
@@ -228,8 +215,8 @@
    ]
   },
   {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -239,8 +226,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -437,17 +424,6 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
    "s": "VOX.WA",
    "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
@@ -456,6 +432,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
    ]
   },
   {
@@ -639,13 +626,24 @@
    ]
   },
   {
-   "s": "CL=F",
-   "n": "Crude Oil Feb 27",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
    ]
   },
   {
@@ -697,17 +695,6 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
    ]
   },
   {
@@ -981,13 +968,13 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "CL=F",
+   "n": "Crude Oil Feb 27",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1041,6 +1028,14 @@
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/1"
    ]
+  },
+  {
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "GLW",
@@ -1267,8 +1262,8 @@
    "why": []
   },
   {
-   "s": "ARES",
-   "n": "Ares Management Corporation",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1547,14 +1542,6 @@
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
    "s": "WSM",
    "n": "Williams-Sonoma, Inc.",
    "sig": "obserwuj",
@@ -1563,12 +1550,22 @@
    "why": []
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "ARES",
+   "n": "Ares Management Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
+  },
+  {
+   "s": "PPG",
+   "n": "PPG Industries, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "CVS",
@@ -4338,7 +4335,7 @@
   ],
   "BXP": [
    "trzymaj",
-   60.197
+   60.1878
   ],
   "C": [
    "trzymaj",
@@ -4453,7 +4450,7 @@
    235.392
   ],
   "CMI": [
-   "rozwaz",
+   "sprzedaj",
    416.038
   ],
   "COF": [
@@ -5258,7 +5255,7 @@
   ],
   "MGM": [
    "trzymaj",
-   26.4429
+   31.3236
   ],
   "MKC": [
    "sprzedaj",
@@ -5545,8 +5542,8 @@
    101.594
   ],
   "PPG": [
-   "dokup",
-   95.0994
+   "trzymaj",
+   110.088
   ],
   "PSA": [
    "trzymaj",
@@ -10242,7 +10239,7 @@
   "PNC": "czekaj",
   "PNR": "nie",
   "PODD": "nie",
-  "PPG": "kup",
+  "PPG": "obserwuj",
   "PNW": "czekaj",
   "PRU": "uwaga",
   "PPL": "nie",
