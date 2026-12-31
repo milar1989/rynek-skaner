@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:56:26.520909Z",
+ "updated": "2026-12-31T17:01:09.479474Z",
  "top": [
   {
    "s": "AMT",
@@ -194,6 +194,18 @@
    ]
   },
   {
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "LLY",
    "n": "Eli Lilly and Company",
    "sig": "kup",
@@ -219,17 +231,6 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "CINF",
    "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
@@ -241,17 +242,6 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
-   ]
-  },
-  {
    "s": "MDLZ",
    "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
@@ -260,6 +250,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "URI",
+   "n": "United Rentals, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 3/3"
    ]
   },
   {
@@ -450,17 +451,6 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
    "s": "MRSH",
    "n": "Marsh",
    "sig": "obserwuj",
@@ -469,6 +459,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
@@ -662,24 +663,24 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "SYY",
+   "n": "Sysco Holdings Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "CIEN",
-   "n": "Ciena Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
    ]
   },
   {
@@ -703,13 +704,14 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Holdings Corporation",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1013,14 +1015,13 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "CIEN",
+   "n": "Ciena Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1274,8 +1275,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1298,8 +1299,8 @@
    "why": []
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1570,16 +1571,16 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4165,7 +4166,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   281.952
+   281.784
   ],
   "ALL": [
    "trzymaj",
@@ -4468,7 +4469,7 @@
    237.055
   ],
   "CMI": [
-   "sprzedaj",
+   "rozwaz",
    416.038
   ],
   "COF": [
@@ -4513,7 +4514,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   97.1388
+   94.1292
   ],
   "CRM": [
    "sprzedaj",
@@ -5137,7 +5138,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   132.403
+   132.309
   ],
   "KMI": [
    "trzymaj",
@@ -5197,7 +5198,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   170.151
+   170.082
   ],
   "LLY": [
    "dokup",
@@ -5241,7 +5242,7 @@
   ],
   "MAS": [
    "trzymaj",
-   73.6461
+   73.6263
   ],
   "MCHP": [
    "trzymaj",
@@ -5737,7 +5738,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   125.641
+   125.631
   ],
   "SW": [
    "sprzedaj",
@@ -5833,7 +5834,7 @@
   ],
   "TSCO": [
    "sprzedaj",
-   34.6302
+   34.6203
   ],
   "TROW": [
    "trzymaj",
@@ -6092,7 +6093,7 @@
    170.617
   ],
   "ZS": [
-   "rozwaz",
+   "trzymaj",
    245.233
   ],
   "MDB": [
@@ -6160,18 +6161,8 @@
    77.2795
   ]
  },
- "nextId": 1194,
+ "nextId": 1195,
  "events": [
-  {
-   "id": 894,
-   "at": "2026-12-17T00:20:04.462320Z",
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
-   "t": "neg",
-   "why": "scenariusz zanegowany",
-   "p": 357.5899963378906,
-   "h": "Cena poniżej 360.40 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
-  },
   {
    "id": 895,
    "at": "2026-12-17T00:20:04.462320Z",
@@ -9880,6 +9871,16 @@
    "why": "wypadek z klina",
    "p": 297.29998779296875,
    "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 1194,
+   "at": "2026-12-31T17:01:09.479474Z",
+   "s": "ZS",
+   "n": "Zscaler, Inc.",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 297.8699951171875,
+   "h": "Trwa wzrost - nie gonię ceny. Okazja pojawi się po korekcie trójfalowej do strefy 247.71–247.71."
   }
  ],
  "sig": {
@@ -10398,7 +10399,7 @@
   "PDD": "nie",
   "MELI": "nie",
   "TEAM": "obserwuj",
-  "ZS": "uwaga",
+  "ZS": "czekaj",
   "AZN": "nie",
   "CCEP": "uwaga",
   "MDB": "obserwuj",
@@ -11795,6 +11796,7 @@
   "MAR|neg": "2026-12-31T14:51:19.435981Z",
   "MAR|pos": "2026-12-31T15:01:13.936255Z",
   "D|kup": "2026-12-31T15:31:13.633934Z",
-  "ZS|neg": "2026-12-31T16:44:21.413970Z"
+  "ZS|neg": "2026-12-31T16:44:21.413970Z",
+  "ZS|pos": "2026-12-31T17:01:09.479474Z"
  }
 }
