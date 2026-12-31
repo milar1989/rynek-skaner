@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:21:11.025276Z",
+ "updated": "2026-12-31T15:26:31.725189Z",
  "top": [
   {
    "s": "AMT",
@@ -44,19 +44,6 @@
   {
    "s": "ACN",
    "n": "Accenture plc",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -149,6 +136,18 @@
    ]
   },
   {
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "BOS.WA",
    "n": "BOS C.XWAR PLN",
    "sig": "kup",
@@ -213,22 +212,10 @@
    "n": "Ares Management Corporation",
    "sig": "kup",
    "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
-   "sig": "kup",
-   "score": 2.0,
    "wok": false,
    "why": [
     "realny cel",
-    "tu działało 1/2",
+    "duże ruchy (szeroki stop)",
     "tydzień nie potwierdza"
    ]
   },
@@ -478,8 +465,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -489,8 +476,8 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -700,8 +687,8 @@
    ]
   },
   {
-   "s": "CIEN",
-   "n": "Ciena Corporation",
+   "s": "GS",
+   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -710,13 +697,23 @@
    ]
   },
   {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
    ]
   },
   {
@@ -1043,13 +1040,13 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "CIEN",
+   "n": "Ciena Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1287,8 +1284,8 @@
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1311,8 +1308,8 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "AEP",
+   "n": "American Electric Power Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1583,16 +1580,16 @@
    "why": []
   },
   {
-   "s": "AEP",
-   "n": "American Electric Power Company",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4213,7 +4210,7 @@
    84.051
   ],
   "AON": [
-   "rozwaz",
+   "sprzedaj",
    306.346
   ],
   "APP": [
@@ -4326,7 +4323,7 @@
   ],
   "BF-B": [
    "trzymaj",
-   25.2945
+   26.4776
   ],
   "BLK": [
    "trzymaj",
@@ -4426,7 +4423,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   253.747
+   253.547
   ],
   "CHRW": [
    "trzymaj",
@@ -4530,7 +4527,7 @@
   ],
   "CRM": [
    "sprzedaj",
-   150.173
+   144.857
   ],
   "CRWD": [
    "trzymaj",
@@ -4733,8 +4730,8 @@
    44.8767
   ],
   "ESS": [
-   "dokup",
-   256.4
+   "trzymaj",
+   264.3
   ],
   "ES": [
    "trzymaj",
@@ -4762,7 +4759,7 @@
   ],
   "EXPE": [
    "trzymaj",
-   222.522
+   221.899
   ],
   "EXC": [
    "sprzedaj",
@@ -4822,7 +4819,7 @@
   ],
   "FICO": [
    "sprzedaj",
-   594.465
+   580.189
   ],
   "FIS": [
    "rozwaz",
@@ -5362,7 +5359,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.9983
+   16.9884
   ],
   "NDAQ": [
    "trzymaj",
@@ -5374,7 +5371,7 @@
   ],
   "NFLX": [
    "sprzedaj",
-   60.9147
+   60.8949
   ],
   "NDSN": [
    "trzymaj",
@@ -5474,7 +5471,7 @@
   ],
   "ORCL": [
    "sprzedaj",
-   110.157
+   109.959
   ],
   "OTIS": [
    "sprzedaj",
@@ -5750,7 +5747,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   126.067
+   126.037
   ],
   "SW": [
    "sprzedaj",
@@ -5818,7 +5815,7 @@
   ],
   "TGT": [
    "trzymaj",
-   154.44
+   154.044
   ],
   "TJX": [
    "trzymaj",
@@ -5966,7 +5963,7 @@
   ],
   "VRTX": [
    "trzymaj",
-   505.776
+   505.573
   ],
   "VST": [
    "trzymaj",
@@ -6006,7 +6003,7 @@
   ],
   "WSM": [
    "trzymaj",
-   168.543
+   163.855
   ],
   "WELL": [
    "trzymaj",
@@ -10060,7 +10057,7 @@
   "ERIE": "nie",
   "EQT": "obserwuj",
   "ES": "czekaj",
-  "ESS": "kup",
+  "ESS": "obserwuj",
   "ETN": "obserwuj",
   "ETR": "nie",
   "EW": "czekaj",
