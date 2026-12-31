@@ -1,16 +1,17 @@
 {
- "updated": "2026-12-31T15:06:14.144616Z",
+ "updated": "2026-12-31T15:11:15.785200Z",
  "top": [
   {
-   "s": "AVY",
-   "n": "Avery Dennison Corporation",
+   "s": "AMT",
+   "n": "American Tower Corporation (REI",
    "sig": "kup",
-   "score": 3.5,
+   "score": 4.0,
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "duże ruchy (szeroki stop)",
+    "tu działało 1/1",
     "tydzień potwierdza"
    ]
   },
@@ -56,6 +57,32 @@
   {
    "s": "ACN",
    "n": "Accenture plc",
+   "sig": "kup",
+   "score": 3.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
+   "sig": "kup",
+   "score": 3.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "AVY",
+   "n": "Avery Dennison Corporation",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -129,18 +156,6 @@
    "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -246,12 +261,12 @@
    "n": "PPG Industries, Inc.",
    "sig": "kup",
    "score": 2.0,
-   "wok": false,
+   "wok": true,
    "why": [
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu słabo: 0/1",
-    "tydzień nie potwierdza"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -268,17 +283,6 @@
   {
    "s": "RCL",
    "n": "Royal Caribbean Cruises Ltd.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -354,8 +358,8 @@
    ]
   },
   {
-   "s": "AMT",
-   "n": "American Tower Corporation (REI",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -486,8 +490,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -497,8 +501,8 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -718,13 +722,13 @@
    ]
   },
   {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1041,13 +1045,13 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "GS",
+   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1287,8 +1291,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1311,8 +1315,8 @@
    "why": []
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "AEP",
+   "n": "American Electric Power Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1575,24 +1579,20 @@
    "why": []
   },
   {
-   "s": "DASH",
-   "n": "DoorDash, Inc.",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/2"
-   ]
+   "why": []
   },
   {
-   "s": "MDB",
-   "n": "MongoDB, Inc.",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "SYF",
@@ -1832,6 +1832,26 @@
    "wok": null,
    "why": [
     "tu słabo: 1/3"
+   ]
+  },
+  {
+   "s": "DASH",
+   "n": "DoorDash, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/2"
+   ]
+  },
+  {
+   "s": "MDB",
+   "n": "MongoDB, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
    ]
   }
  ],
@@ -3124,7 +3144,7 @@
   "AEP": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-23"
+   "d": "2026-12-31"
   },
   "BRK-B": {
    "w": 0,
@@ -4181,8 +4201,8 @@
    152.965
   ],
   "AMT": [
-   "trzymaj",
-   176.428
+   "dokup",
+   158.459
   ],
   "AKAM": [
    "rozwaz",
@@ -5681,7 +5701,7 @@
    401.168
   ],
   "SNDK": [
-   "sprzedaj",
+   "rozwaz",
    81.2889
   ],
   "SNA": [
@@ -5794,7 +5814,7 @@
   ],
   "TGT": [
    "trzymaj",
-   154.539
+   154.44
   ],
   "TJX": [
    "trzymaj",
@@ -5942,7 +5962,7 @@
   ],
   "VRTX": [
    "trzymaj",
-   506.405
+   505.776
   ],
   "VST": [
    "trzymaj",
@@ -9885,7 +9905,7 @@
   "ADSK": "nie",
   "AEE": "czekaj",
   "AES": "uwaga",
-  "AEP": "czekaj",
+  "AEP": "obserwuj",
   "AFL": "czekaj",
   "AIG": "obserwuj",
   "XRP-USD": "nie",
@@ -9903,7 +9923,7 @@
   "AME": "nie",
   "AMP": "czekaj",
   "AMZN": "czekaj",
-  "AMT": "obserwuj",
+  "AMT": "kup",
   "ANET": "czekaj",
   "AON": "nie",
   "AOS": "obserwuj",
@@ -10270,7 +10290,7 @@
   "RVTY": "obserwuj",
   "SBUX": "czekaj",
   "SBAC": "obserwuj",
-  "SCHW": "czekaj",
+  "SCHW": "obserwuj",
   "SHW": "obserwuj",
   "SJM": "czekaj",
   "SKYD": "nie",
