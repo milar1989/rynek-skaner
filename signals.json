@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:51:12.253406Z",
+ "updated": "2026-12-31T16:56:26.520909Z",
  "top": [
   {
    "s": "AMT",
@@ -241,17 +241,6 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "URI",
    "n": "United Rentals, Inc.",
    "sig": "obserwuj",
@@ -260,6 +249,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -450,17 +450,6 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "EMR",
    "n": "Emerson Electric Company",
    "sig": "obserwuj",
@@ -469,6 +458,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "MRSH",
+   "n": "Marsh",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -662,24 +662,24 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Holdings Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "CIEN",
+   "n": "Ciena Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -703,14 +703,13 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "SYY",
+   "n": "Sysco Holdings Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1014,13 +1013,14 @@
    ]
   },
   {
-   "s": "CIEN",
-   "n": "Ciena Corporation",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1274,8 +1274,8 @@
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1298,8 +1298,8 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1570,16 +1570,16 @@
    "why": []
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4165,7 +4165,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   282.378
+   281.952
   ],
   "ALL": [
    "trzymaj",
@@ -4361,7 +4361,7 @@
   ],
   "CARR": [
    "sprzedaj",
-   46.9507
+   46.9111
   ],
   "CAH": [
    "trzymaj",
@@ -4389,7 +4389,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   264.429
+   264.379
   ],
   "CEG": [
    "rozwaz",
@@ -4401,7 +4401,7 @@
   ],
   "CCL": [
    "sprzedaj",
-   28.5071
+   28.4823
   ],
   "CFG": [
    "trzymaj",
@@ -4468,7 +4468,7 @@
    237.055
   ],
   "CMI": [
-   "rozwaz",
+   "sprzedaj",
    416.038
   ],
   "COF": [
@@ -4513,7 +4513,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   94.1292
+   97.1388
   ],
   "CRM": [
    "sprzedaj",
@@ -4805,11 +4805,11 @@
   ],
   "FISV": [
    "sprzedaj",
-   46.8963
+   46.8567
   ],
   "FICO": [
    "sprzedaj",
-   589.109
+   588.159
   ],
   "FIS": [
    "rozwaz",
@@ -4873,7 +4873,7 @@
   ],
   "GE": [
    "trzymaj",
-   316.879
+   336.244
   ],
   "GEV": [
    "trzymaj",
@@ -5108,8 +5108,8 @@
    32.1948
   ],
   "KEYS": [
-   "rozwaz",
-   276.784
+   "sprzedaj",
+   292.04
   ],
   "KHC": [
    "sprzedaj",
@@ -5137,7 +5137,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   132.432
+   132.403
   ],
   "KMI": [
    "trzymaj",
@@ -5197,7 +5197,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   170.31
+   170.151
   ],
   "LLY": [
    "dokup",
@@ -5241,7 +5241,7 @@
   ],
   "MAS": [
    "trzymaj",
-   65.5974
+   73.6461
   ],
   "MCHP": [
    "trzymaj",
@@ -5349,7 +5349,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.7508
+   16.7409
   ],
   "NDAQ": [
    "trzymaj",
@@ -5357,7 +5357,7 @@
   ],
   "MU": [
    "sprzedaj",
-   675.031
+   674.418
   ],
   "NFLX": [
    "sprzedaj",
@@ -5461,7 +5461,7 @@
   ],
   "ORCL": [
    "sprzedaj",
-   109.123
+   109.042
   ],
   "OTIS": [
    "sprzedaj",
@@ -5609,7 +5609,7 @@
   ],
   "RCL": [
    "trzymaj",
-   293.134
+   292.847
   ],
   "REG": [
    "sprzedaj",
@@ -5736,8 +5736,8 @@
    147.589
   ],
   "STZ": [
-   "rozwaz",
-   109.494
+   "sprzedaj",
+   125.641
   ],
   "SW": [
    "sprzedaj",
@@ -5833,7 +5833,7 @@
   ],
   "TSCO": [
    "sprzedaj",
-   34.6995
+   34.6302
   ],
   "TROW": [
    "trzymaj",
@@ -5857,7 +5857,7 @@
   ],
   "TT": [
    "trzymaj",
-   376.715
+   376.568
   ],
   "TYL": [
    "rozwaz",
@@ -6033,7 +6033,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.5276
+   70.486
   ],
   "WFC": [
    "trzymaj",
