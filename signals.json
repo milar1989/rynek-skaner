@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:51:08.737712Z",
+ "updated": "2026-12-31T17:56:12.484301Z",
  "top": [
   {
    "s": "AMT",
@@ -190,8 +190,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "UNP",
+   "n": "Union Pacific Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -201,14 +201,14 @@
    ]
   },
   {
-   "s": "TRV",
-   "n": "The Travelers Companies, Inc.",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -223,8 +223,8 @@
    ]
   },
   {
-   "s": "UNP",
-   "n": "Union Pacific Corporation",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -344,14 +344,14 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
+   "s": "TRV",
+   "n": "The Travelers Companies, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -410,18 +410,19 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -470,8 +471,8 @@
    ]
   },
   {
-   "s": "KR",
-   "n": "Kroger Company (The)",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -600,8 +601,8 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "KR",
+   "n": "Kroger Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -610,33 +611,35 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "ZBH",
+   "n": "Zimmer Biomet Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -691,14 +694,13 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -982,14 +984,13 @@
    ]
   },
   {
-   "s": "ZBH",
-   "n": "Zimmer Biomet Holdings, Inc.",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1256,16 +1257,16 @@
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HWM",
-   "n": "Howmet Aerospace Inc.",
+   "s": "PNC",
+   "n": "PNC Financial Services Group, I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1544,16 +1545,16 @@
    "why": []
   },
   {
-   "s": "PNC",
-   "n": "PNC Financial Services Group, I",
+   "s": "HWM",
+   "n": "Howmet Aerospace Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4337,14 +4338,15 @@
   ],
   "BXP": [
    "trzymaj",
-   59.6673
+   60.197
   ],
   "C": [
    "trzymaj",
    102.544
   ],
   "CARR": [
-   "sprzedaj"
+   "sprzedaj",
+   46.431
   ],
   "CAH": [
    "trzymaj",
@@ -4583,8 +4585,8 @@
    184.368
   ],
   "DHI": [
-   "rozwaz",
-   109.336
+   "sprzedaj",
+   123.552
   ],
   "DHR": [
    "trzymaj",
@@ -4792,7 +4794,7 @@
   ],
   "FICO": [
    "sprzedaj",
-   584.739
+   584.595
   ],
   "FIS": [
    "rozwaz",
@@ -4856,7 +4858,7 @@
   ],
   "GE": [
    "trzymaj",
-   335.402
+   335.263
   ],
   "GEV": [
    "trzymaj",
@@ -4872,7 +4874,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.171
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -4988,7 +4990,7 @@
   ],
   "IBKR": [
    "sprzedaj",
-   76.6755
+   76.6359
   ],
   "HUM": [
    "trzymaj",
@@ -5160,7 +5162,7 @@
   ],
   "LII": [
    "sprzedaj",
-   318.78
+   323.21
   ],
   "LITE": [
    "trzymaj",
@@ -5224,7 +5226,7 @@
   ],
   "MAS": [
    "trzymaj",
-   65.5974
+   73.0422
   ],
   "MCHP": [
    "trzymaj",
@@ -5256,7 +5258,7 @@
   ],
   "MGM": [
    "trzymaj",
-   31.4028
+   31.3879
   ],
   "MKC": [
    "sprzedaj",
@@ -5332,7 +5334,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.6815
+   16.6716
   ],
   "NDAQ": [
    "trzymaj",
@@ -5412,7 +5414,7 @@
   ],
   "NWSA": [
    "trzymaj",
-   25.0371
+   25.7252
   ],
   "NXPI": [
    "trzymaj",
@@ -5432,7 +5434,7 @@
   ],
   "O": [
    "trzymaj",
-   56.8953
+   57.3804
   ],
   "OMC": [
    "trzymaj",
@@ -5448,7 +5450,7 @@
   ],
   "OTIS": [
    "sprzedaj",
-   66.8943
+   67.622
   ],
   "P": [
    "trzymaj",
@@ -5536,7 +5538,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9739
+   62.9838
   ],
   "PRU": [
    "rozwaz",
@@ -5680,7 +5682,7 @@
   ],
   "SNA": [
    "sprzedaj",
-   326.769
+   338.709
   ],
   "SOLV": [
    "trzymaj",
@@ -5788,7 +5790,7 @@
   ],
   "TGT": [
    "trzymaj",
-   143.867
+   153.42
   ],
   "TJX": [
    "trzymaj",
@@ -5900,7 +5902,7 @@
   ],
   "VICI": [
    "sprzedaj",
-   23.0571
+   23.0472
   ],
   "VEEV": [
    "trzymaj",
@@ -5936,7 +5938,7 @@
   ],
   "VRTX": [
    "trzymaj",
-   505.524
+   505.36
   ],
   "VST": [
    "trzymaj",
@@ -5976,7 +5978,7 @@
   ],
   "WSM": [
    "trzymaj",
-   163.855
+   166.869
   ],
   "WELL": [
    "trzymaj",
@@ -6108,7 +6110,7 @@
   ],
   "IWM": [
    "trzymaj",
-   255.509
+   255.499
   ],
   "GLD": [
    "sprzedaj",
