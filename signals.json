@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:06:08.849837Z",
+ "updated": "2026-12-31T18:11:15.138429Z",
  "top": [
   {
    "s": "AMT",
@@ -215,8 +215,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "KMI",
+   "n": "Kinder Morgan, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -237,8 +237,8 @@
    ]
   },
   {
-   "s": "KMI",
-   "n": "Kinder Morgan, Inc.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -626,35 +626,33 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "GE",
+   "n": "GE Aerospace",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -698,13 +696,14 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -988,13 +987,14 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1030,12 +1030,14 @@
    ]
   },
   {
-   "s": "AOS",
-   "n": "A.O. Smith Corporation",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
    "s": "GLW",
@@ -1262,16 +1264,16 @@
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "AOS",
+   "n": "A.O. Smith Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "ARES",
+   "n": "Ares Management Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1550,22 +1552,20 @@
    "why": []
   },
   {
-   "s": "ARES",
-   "n": "Ares Management Corporation",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "PPG",
-   "n": "PPG Industries, Inc.",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "CVS",
@@ -1820,6 +1820,16 @@
   {
    "s": "SNPS",
    "n": "Synopsys, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "PPG",
+   "n": "PPG Industries, Inc.",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -4291,7 +4301,7 @@
   ],
   "BKNG": [
    "sprzedaj",
-   142.946
+   142.926
   ],
   "BF-B": [
    "trzymaj",
@@ -4350,7 +4360,7 @@
    257.677
   ],
   "CBRE": [
-   "rozwaz",
+   "sprzedaj",
    127.453
   ],
   "CASY": [
@@ -4855,7 +4865,7 @@
   ],
   "GE": [
    "trzymaj",
-   335.273
+   335.263
   ],
   "GEV": [
    "trzymaj",
@@ -4871,7 +4881,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.171
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -5063,7 +5073,7 @@
   ],
   "J": [
    "trzymaj",
-   139.842
+   139.836
   ],
   "IFF": [
    "trzymaj",
@@ -5535,7 +5545,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9739
+   62.9838
   ],
   "PRU": [
    "rozwaz",
@@ -10069,7 +10079,7 @@
   "GEHC": "nie",
   "GEV": "obserwuj",
   "GEN": "czekaj",
-  "GE": "czekaj",
+  "GE": "obserwuj",
   "GILD": "czekaj",
   "GIS": "nie",
   "GL": "obserwuj",
