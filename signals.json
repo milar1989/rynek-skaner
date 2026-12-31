@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:16:23.877246Z",
+ "updated": "2026-12-31T18:21:11.264225Z",
  "top": [
   {
    "s": "AMT",
@@ -205,8 +205,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -227,8 +227,8 @@
    ]
   },
   {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -414,17 +414,6 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "SPGI",
    "n": "S&P Global Inc.",
    "sig": "obserwuj",
@@ -436,13 +425,14 @@
    ]
   },
   {
-   "s": "GE",
-   "n": "GE Aerospace",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -636,23 +626,24 @@
    ]
   },
   {
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
+   "s": "BNR.DE",
+   "n": "Brenntag SE                   N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "DDOG",
-   "n": "Datadog, Inc.",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -707,13 +698,13 @@
    ]
   },
   {
-   "s": "BNR.DE",
-   "n": "Brenntag SE                   N",
+   "s": "CF",
+   "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -987,14 +978,13 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "DDOG",
+   "n": "Datadog, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1272,16 +1262,8 @@
    "why": []
   },
   {
-   "s": "PNC",
-   "n": "PNC Financial Services Group, I",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "BKR",
+   "n": "Baker Hughes Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1560,16 +1542,16 @@
    "why": []
   },
   {
-   "s": "BKR",
-   "n": "Baker Hughes Company",
+   "s": "ARES",
+   "n": "Ares Management Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ARES",
-   "n": "Ares Management Corporation",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4353,7 +4335,7 @@
   ],
   "BXP": [
    "trzymaj",
-   60.1771
+   60.1425
   ],
   "C": [
    "trzymaj",
@@ -4408,12 +4390,12 @@
    51.9998
   ],
   "CHTR": [
-   "rozwaz",
+   "sprzedaj",
    165.894
   ],
   "CIEN": [
    "trzymaj",
-   248.553
+   248.431
   ],
   "CHRW": [
    "trzymaj",
@@ -4465,10 +4447,10 @@
   ],
   "COHR": [
    "trzymaj",
-   235.323
+   235.144
   ],
   "CMI": [
-   "sprzedaj",
+   "rozwaz",
    416.038
   ],
   "COF": [
@@ -4601,7 +4583,7 @@
   ],
   "DHI": [
    "sprzedaj",
-   123.448
+   123.413
   ],
   "DHR": [
    "trzymaj",
@@ -4873,7 +4855,7 @@
   ],
   "GE": [
    "trzymaj",
-   335.273
+   335.263
   ],
   "GEV": [
    "trzymaj",
@@ -4889,7 +4871,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.171
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -4956,7 +4938,7 @@
    286.179
   ],
   "HONA": [
-   "sprzedaj",
+   "rozwaz",
    156.727
   ],
   "HLT": [
@@ -4985,7 +4967,7 @@
   ],
   "HST": [
    "trzymaj",
-   23.1858
+   23.1809
   ],
   "HSY": [
    "rozwaz",
@@ -5085,7 +5067,7 @@
   ],
   "IFF": [
    "trzymaj",
-   71.3889
+   76.3141
   ],
   "JBL": [
    "sprzedaj",
@@ -5133,7 +5115,7 @@
   ],
   "KIM": [
    "trzymaj",
-   23.8392
+   24.1956
   ],
   "KLAC": [
    "sprzedaj",
@@ -5357,7 +5339,7 @@
   ],
   "MU": [
    "sprzedaj",
-   671.121
+   671.022
   ],
   "NFLX": [
    "sprzedaj",
@@ -5449,7 +5431,7 @@
   ],
   "O": [
    "trzymaj",
-   56.8953
+   57.3507
   ],
   "OMC": [
    "trzymaj",
@@ -5533,7 +5515,7 @@
   ],
   "PHM": [
    "sprzedaj",
-   106.088
+   107.498
   ],
   "PM": [
    "trzymaj",
@@ -5553,7 +5535,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9739
+   62.9838
   ],
   "PRU": [
    "rozwaz",
@@ -5609,7 +5591,7 @@
   ],
   "RCL": [
    "trzymaj",
-   291.496
+   291.377
   ],
   "REG": [
    "sprzedaj",
@@ -5917,7 +5899,7 @@
   ],
   "VICI": [
    "sprzedaj",
-   22.7799
+   23.0422
   ],
   "VEEV": [
    "trzymaj",
@@ -5953,7 +5935,7 @@
   ],
   "VRTX": [
    "trzymaj",
-   497.871
+   505.197
   ],
   "VST": [
    "trzymaj",
@@ -10087,7 +10069,7 @@
   "GEHC": "nie",
   "GEV": "obserwuj",
   "GEN": "czekaj",
-  "GE": "obserwuj",
+  "GE": "czekaj",
   "GILD": "czekaj",
   "GIS": "nie",
   "GL": "obserwuj",
@@ -10254,7 +10236,7 @@
   "PLTR": "czekaj",
   "PLD": "obserwuj",
   "PM": "czekaj",
-  "PNC": "obserwuj",
+  "PNC": "czekaj",
   "PNR": "nie",
   "PODD": "nie",
   "PPG": "obserwuj",
