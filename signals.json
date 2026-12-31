@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:36:08.348574Z",
+ "updated": "2026-12-31T17:41:15.845786Z",
  "top": [
   {
    "s": "AMT",
@@ -228,8 +228,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -239,8 +239,8 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -437,17 +437,6 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
-   ]
-  },
-  {
    "s": "^GDAXI",
    "n": "DAX                           P",
    "sig": "obserwuj",
@@ -456,6 +445,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "URI",
+   "n": "United Rentals, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 3/3"
    ]
   },
   {
@@ -649,19 +649,18 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "LOW",
+   "n": "Lowe's Companies, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "ZBH",
-   "n": "Zimmer Biomet Holdings, Inc.",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -711,13 +710,14 @@
    ]
   },
   {
-   "s": "LOW",
-   "n": "Lowe's Companies, Inc.",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1011,8 +1011,8 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "ZBH",
+   "n": "Zimmer Biomet Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1277,8 +1277,8 @@
    "why": []
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "PNC",
+   "n": "PNC Financial Services Group, I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1293,8 +1293,8 @@
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "HWM",
+   "n": "Howmet Aerospace Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1573,22 +1573,20 @@
    "why": []
   },
   {
-   "s": "HWM",
-   "n": "Howmet Aerospace Inc.",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "WYNN",
-   "n": "Wynn Resorts, Limited",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/3"
-   ]
+   "why": []
   },
   {
    "s": "LHX",
@@ -1838,6 +1836,16 @@
    "wok": null,
    "why": [
     "tu słabo: 1/4"
+   ]
+  },
+  {
+   "s": "WYNN",
+   "n": "Wynn Resorts, Limited",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/3"
    ]
   }
  ],
@@ -3175,7 +3183,7 @@
   "PNC": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-19"
+   "d": "2026-12-31"
   },
   "RF": {
    "w": 0,
@@ -4160,7 +4168,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   281.388
+   152.925
   ],
   "ALL": [
    "trzymaj",
@@ -4304,7 +4312,7 @@
   ],
   "BKNG": [
    "sprzedaj",
-   143.134
+   143.105
   ],
   "BF-B": [
    "trzymaj",
@@ -4356,7 +4364,7 @@
   ],
   "CARR": [
    "sprzedaj",
-   46.6884
+   46.5745
   ],
   "CAH": [
    "trzymaj",
@@ -4384,7 +4392,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   264.379
+   260.123
   ],
   "CEG": [
    "rozwaz",
@@ -4396,7 +4404,7 @@
   ],
   "CCL": [
    "sprzedaj",
-   28.3239
+   28.309
   ],
   "CFG": [
    "trzymaj",
@@ -4408,7 +4416,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   250.371
+   249.896
   ],
   "CHRW": [
    "trzymaj",
@@ -4424,7 +4432,7 @@
   ],
   "CLX": [
    "sprzedaj",
-   99.9801
+   99.8316
   ],
   "CI": [
    "rozwaz",
@@ -4460,7 +4468,7 @@
   ],
   "COHR": [
    "trzymaj",
-   236.551
+   236.055
   ],
   "CMI": [
    "sprzedaj",
@@ -4744,7 +4752,7 @@
   ],
   "EXPE": [
    "trzymaj",
-   221.265
+   220.893
   ],
   "EXC": [
    "sprzedaj",
@@ -4800,11 +4808,11 @@
   ],
   "FISV": [
    "sprzedaj",
-   45.4212
+   46.6141
   ],
   "FICO": [
    "sprzedaj",
-   586.474
+   585.545
   ],
   "FIS": [
    "rozwaz",
@@ -4868,7 +4876,7 @@
   ],
   "GE": [
    "trzymaj",
-   335.758
+   335.64
   ],
   "GEV": [
    "trzymaj",
@@ -4884,7 +4892,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.542
+   275.418
   ],
   "GNRC": [
    "trzymaj",
@@ -4951,7 +4959,7 @@
    286.179
   ],
   "HONA": [
-   "rozwaz",
+   "sprzedaj",
    156.727
   ],
   "HLT": [
@@ -4980,7 +4988,7 @@
   ],
   "HST": [
    "trzymaj",
-   23.2254
+   21.2949
   ],
   "HSY": [
    "rozwaz",
@@ -5084,7 +5092,7 @@
   ],
   "JBL": [
    "sprzedaj",
-   282.526
+   281.997
   ],
   "JBHT": [
    "trzymaj",
@@ -5104,7 +5112,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   292.04
+   291.877
   ],
   "KHC": [
    "sprzedaj",
@@ -5132,7 +5140,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   131.323
+   131.591
   ],
   "KMI": [
    "trzymaj",
@@ -5140,7 +5148,7 @@
   ],
   "KMB": [
    "sprzedaj",
-   97.9506
+   97.9209
   ],
   "L": [
    "trzymaj",
@@ -5172,7 +5180,7 @@
   ],
   "LII": [
    "sprzedaj",
-   324.532
+   318.78
   ],
   "LITE": [
    "trzymaj",
@@ -5192,7 +5200,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   169.468
+   169.181
   ],
   "LLY": [
    "dokup",
@@ -5208,7 +5216,7 @@
   ],
   "LOW": [
    "trzymaj",
-   208.712
+   208.553
   ],
   "LYV": [
    "trzymaj",
@@ -5236,7 +5244,7 @@
   ],
   "MAS": [
    "trzymaj",
-   73.3095
+   65.5974
   ],
   "MCHP": [
    "trzymaj",
@@ -5268,7 +5276,7 @@
   ],
   "MGM": [
    "trzymaj",
-   26.4429
+   31.4028
   ],
   "MKC": [
    "sprzedaj",
@@ -5344,7 +5352,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.7013
+   16.6914
   ],
   "NDAQ": [
    "trzymaj",
@@ -5352,7 +5360,7 @@
   ],
   "MU": [
    "sprzedaj",
-   672.458
+   671.497
   ],
   "NFLX": [
    "sprzedaj",
@@ -5456,11 +5464,11 @@
   ],
   "ORCL": [
    "sprzedaj",
-   108.638
+   108.573
   ],
   "OTIS": [
    "sprzedaj",
-   66.8943
+   67.6665
   ],
   "P": [
    "trzymaj",
@@ -5547,8 +5555,8 @@
    125.235
   ],
   "PNR": [
-   "rozwaz",
-   50.6187
+   "sprzedaj",
+   62.9887
   ],
   "PRU": [
    "rozwaz",
@@ -5604,7 +5612,7 @@
   ],
   "RCL": [
    "trzymaj",
-   291.723
+   291.684
   ],
   "REG": [
    "sprzedaj",
@@ -5684,7 +5692,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   400.475
+   400.277
   ],
   "SNDK": [
    "sprzedaj",
@@ -5780,7 +5788,7 @@
   ],
   "TER": [
    "trzymaj",
-   206.91
+   210.098
   ],
   "TKO": [
    "trzymaj",
@@ -5800,7 +5808,7 @@
   ],
   "TGT": [
    "trzymaj",
-   154.044
+   153.945
   ],
   "TJX": [
    "trzymaj",
@@ -5852,7 +5860,7 @@
   ],
   "TT": [
    "trzymaj",
-   344.579
+   375.784
   ],
   "TYL": [
    "rozwaz",
@@ -6020,7 +6028,7 @@
   ],
   "WYNN": [
    "trzymaj",
-   77.324
+   77.22
   ],
   "XYL": [
    "rozwaz",
@@ -6028,7 +6036,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.3197
+   68.7258
   ],
   "WFC": [
    "trzymaj",
@@ -6120,14 +6128,14 @@
   ],
   "IWM": [
    "trzymaj",
-   255.816
+   255.667
   ],
   "GLD": [
    "sprzedaj",
    318.364
   ],
   "SLV": [
-   "rozwaz",
+   "sprzedaj",
    35.9271
   ],
   "VTI": [
@@ -10249,7 +10257,7 @@
   "PLTR": "czekaj",
   "PLD": "obserwuj",
   "PM": "czekaj",
-  "PNC": "czekaj",
+  "PNC": "obserwuj",
   "PNR": "nie",
   "PODD": "nie",
   "PPG": "kup",
