@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:56:12.457864Z",
+ "updated": "2026-12-31T16:01:26.669956Z",
  "top": [
   {
    "s": "AMT",
@@ -464,17 +464,6 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
    "s": "VOX.WA",
    "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
@@ -483,6 +472,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
@@ -676,8 +676,8 @@
    ]
   },
   {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -686,13 +686,13 @@
    ]
   },
   {
-   "s": "ESS",
-   "n": "Essex Property Trust, Inc.",
+   "s": "F",
+   "n": "Ford Motor Company",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/3"
    ]
   },
   {
@@ -706,8 +706,8 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "GS",
+   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1018,13 +1018,13 @@
    ]
   },
   {
-   "s": "F",
-   "n": "Ford Motor Company",
+   "s": "ESS",
+   "n": "Essex Property Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1281,8 +1281,8 @@
    "why": []
   },
   {
-   "s": "MCO",
-   "n": "Moody's Corporation",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1305,8 +1305,8 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "AEP",
+   "n": "American Electric Power Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1577,16 +1577,16 @@
    "why": []
   },
   {
-   "s": "AEP",
-   "n": "American Electric Power Company",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "MCO",
+   "n": "Moody's Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4520,11 +4520,11 @@
   ],
   "CPT": [
    "sprzedaj",
-   94.1292
+   97.3269
   ],
   "CRM": [
    "sprzedaj",
-   149.045
+   148.896
   ],
   "CRWD": [
    "trzymaj",
@@ -4816,7 +4816,7 @@
   ],
   "FICO": [
    "sprzedaj",
-   590.337
+   590.307
   ],
   "FIS": [
    "rozwaz",
@@ -5011,7 +5011,7 @@
    200.97
   ],
   "IBKR": [
-   "sprzedaj",
+   "rozwaz",
    74.2797
   ],
   "HUM": [
@@ -5019,7 +5019,7 @@
    369.438
   ],
   "IDXX": [
-   "rozwaz",
+   "sprzedaj",
    677.16
   ],
   "ICE": [
@@ -5052,7 +5052,7 @@
   ],
   "INVH": [
    "sprzedaj",
-   26.7303
+   26.7251
   ],
   "IQV": [
    "trzymaj",
@@ -5176,7 +5176,7 @@
   ],
   "LEN": [
    "sprzedaj",
-   59.1807
+   59.1327
   ],
   "LHX": [
    "trzymaj",
@@ -5364,7 +5364,7 @@
   ],
   "MU": [
    "sprzedaj",
-   677.794
+   677.378
   ],
   "NFLX": [
    "sprzedaj",
@@ -5456,7 +5456,7 @@
   ],
   "O": [
    "trzymaj",
-   56.8953
+   57.5784
   ],
   "OMC": [
    "trzymaj",
@@ -5560,7 +5560,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   63.2016
+   63.1868
   ],
   "PRU": [
    "rozwaz",
@@ -5620,7 +5620,7 @@
   ],
   "REG": [
    "sprzedaj",
-   71.2701
+   69.6762
   ],
   "RL": [
    "trzymaj",
@@ -6000,7 +6000,7 @@
   ],
   "WSM": [
    "trzymaj",
-   167.934
+   167.884
   ],
   "WELL": [
    "trzymaj",
@@ -6164,7 +6164,7 @@
   ],
   "TLT": [
    "sprzedaj",
-   77.3734
+   77.3606
   ]
  },
  "nextId": 1188,
