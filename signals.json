@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:01:29.935859Z",
+ "updated": "2026-12-31T19:06:24.898638Z",
  "top": [
   {
    "s": "AMT",
@@ -206,6 +206,18 @@
    ]
   },
   {
+   "s": "T",
+   "n": "AT&T Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "PPG",
    "n": "PPG Industries, Inc.",
    "sig": "kup",
@@ -261,17 +273,6 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
    ]
   },
   {
@@ -484,13 +485,14 @@
    ]
   },
   {
-   "s": "MIL.WA",
-   "n": "MIL C.XWAR PLN",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -684,34 +686,13 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "MIL.WA",
+   "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "USB",
-   "n": "U.S. Bancorp",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -722,6 +703,27 @@
    "wok": null,
    "why": [
     "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "OXY",
+   "n": "Occidental Petroleum Corporatio",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/3"
+   ]
+  },
+  {
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1048,13 +1050,13 @@
    ]
   },
   {
-   "s": "OXY",
-   "n": "Occidental Petroleum Corporatio",
+   "s": "USB",
+   "n": "U.S. Bancorp",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1088,12 +1090,14 @@
    ]
   },
   {
-   "s": "ADI",
-   "n": "Analog Devices, Inc.",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
    "s": "DCR.WA",
@@ -1288,8 +1292,8 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1312,8 +1316,8 @@
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1480,8 +1484,8 @@
    "why": []
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "ADI",
+   "n": "Analog Devices, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1584,16 +1588,16 @@
    "why": []
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4367,7 +4371,7 @@
   ],
   "BXP": [
    "trzymaj",
-   60.1425
+   60.1277
   ],
   "C": [
    "trzymaj",
@@ -4735,7 +4739,7 @@
   ],
   "ESS": [
    "trzymaj",
-   269.518
+   269.28
   ],
   "ES": [
    "trzymaj",
@@ -4774,7 +4778,7 @@
    191.149
   ],
   "EXR": [
-   "trzymaj",
+   "rozwaz",
    148.827
   ],
   "FANG": [
@@ -4970,7 +4974,7 @@
    286.179
   ],
   "HONA": [
-   "sprzedaj",
+   "rozwaz",
    156.727
   ],
   "HLT": [
@@ -5026,7 +5030,7 @@
    369.438
   ],
   "IDXX": [
-   "sprzedaj",
+   "rozwaz",
    677.16
   ],
   "ICE": [
@@ -5251,7 +5255,7 @@
   ],
   "MAA": [
    "sprzedaj",
-   117.355
+   117.28
   ],
   "MAS": [
    "trzymaj",
@@ -5463,7 +5467,7 @@
   ],
   "O": [
    "trzymaj",
-   57.3507
+   57.2913
   ],
   "OMC": [
    "trzymaj",
@@ -5790,8 +5794,8 @@
    74.6064
   ],
   "T": [
-   "trzymaj",
-   21.5424
+   "dokup",
+   19.6911
   ],
   "TEL": [
    "rozwaz",
@@ -5931,7 +5935,7 @@
   ],
   "VICI": [
    "sprzedaj",
-   23.0373
+   22.7799
   ],
   "VEEV": [
    "trzymaj",
@@ -6174,18 +6178,8 @@
    77.1408
   ]
  },
- "nextId": 1201,
+ "nextId": 1202,
  "events": [
-  {
-   "id": 901,
-   "at": "2026-12-17T00:20:04.462320Z",
-   "s": "HUG.WA",
-   "n": "HUG C.XWAR PLN",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 26.950000762939453,
-   "h": "Trwa wzrost - nie gonię ceny. Okazja pojawi się po korekcie trójfalowej do strefy 20.55–20.78."
-  },
   {
    "id": 902,
    "at": "2026-12-17T00:20:04.462320Z",
@@ -9889,6 +9883,16 @@
    "h": "Cena w strefie, ale to dopiero A-B - jedno narzędzie (wsparcie) to za mało. Czekam na ruch trójfalowy.",
    "score": 1.5,
    "wok": null
+  },
+  {
+   "id": 1201,
+   "at": "2026-12-31T19:06:24.898638Z",
+   "s": "EXR",
+   "n": "Extra Space Storage Inc",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 154.8000030517578,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
   }
  ],
  "sig": {
@@ -10076,7 +10080,7 @@
   "EXC": "nie",
   "EXPE": "czekaj",
   "EXPD": "czekaj",
-  "EXR": "czekaj",
+  "EXR": "uwaga",
   "FANG": "czekaj",
   "F": "obserwuj",
   "FAST": "czekaj",
@@ -10327,7 +10331,7 @@
   "SYK": "nie",
   "SYY": "obserwuj",
   "TDG": "nie",
-  "T": "obserwuj",
+  "T": "kup",
   "TDY": "czekaj",
   "TECH": "czekaj",
   "TEL": "nie",
@@ -11805,6 +11809,7 @@
   "MAR|pos": "2026-12-31T15:01:13.936255Z",
   "D|kup": "2026-12-31T15:31:13.633934Z",
   "ZS|neg": "2026-12-31T16:44:21.413970Z",
-  "ZS|pos": "2026-12-31T17:01:09.479474Z"
+  "ZS|pos": "2026-12-31T17:01:09.479474Z",
+  "EXR|neg": "2026-12-31T19:06:24.898638Z"
  }
 }
