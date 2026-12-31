@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:01:21.832559Z",
+ "updated": "2026-12-31T20:06:08.785091Z",
  "top": [
   {
    "s": "AMT",
@@ -52,20 +52,6 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ABT",
-   "n": "Abbott Laboratories",
-   "sig": "kup",
-   "score": 4.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -254,17 +240,6 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "SPGI",
    "n": "S&P Global Inc.",
    "sig": "obserwuj",
@@ -273,6 +248,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "MRSH",
+   "n": "Marsh",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -463,8 +449,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -474,8 +460,8 @@
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -675,23 +661,23 @@
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/2"
    ]
   },
   {
@@ -705,13 +691,13 @@
    ]
   },
   {
-   "s": "CPS.WA",
-   "n": "CPS C.XWAR PLN",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1029,13 +1015,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1279,8 +1265,8 @@
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1295,8 +1281,8 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1567,16 +1553,16 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4085,8 +4071,8 @@
    273.022
   ],
   "ABT": [
-   "dokup",
-   81.1503
+   "rozwaz",
+   99.396
   ],
   "ACGL": [
    "trzymaj",
@@ -4405,7 +4391,7 @@
    51.9998
   ],
   "CHTR": [
-   "rozwaz",
+   "sprzedaj",
    165.894
   ],
   "CIEN": [
@@ -4465,7 +4451,7 @@
    235.144
   ],
   "CMI": [
-   "sprzedaj",
+   "rozwaz",
    416.038
   ],
   "COF": [
@@ -4718,7 +4704,7 @@
   ],
   "ESS": [
    "trzymaj",
-   268.458
+   264.3
   ],
   "ES": [
    "trzymaj",
@@ -4886,7 +4872,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.18
+   275.171
   ],
   "GNRC": [
    "trzymaj",
@@ -5042,7 +5028,7 @@
   ],
   "INVH": [
    "sprzedaj",
-   26.5419
+   26.6805
   ],
   "IQV": [
    "trzymaj",
@@ -5082,7 +5068,7 @@
   ],
   "IFF": [
    "trzymaj",
-   71.3889
+   76.0815
   ],
   "JBL": [
    "sprzedaj",
@@ -5130,7 +5116,7 @@
   ],
   "KIM": [
    "trzymaj",
-   24.1263
+   23.8392
   ],
   "KLAC": [
    "sprzedaj",
@@ -5234,7 +5220,7 @@
   ],
   "MAA": [
    "sprzedaj",
-   116.998
+   113.375
   ],
   "MAS": [
    "trzymaj",
@@ -5426,7 +5412,7 @@
   ],
   "NWSA": [
    "trzymaj",
-   25.7202
+   25.7103
   ],
   "NXPI": [
    "trzymaj",
@@ -5550,7 +5536,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9838
+   62.9739
   ],
   "PRU": [
    "rozwaz",
@@ -5610,7 +5596,7 @@
   ],
   "REG": [
    "sprzedaj",
-   71.0573
+   69.6762
   ],
   "RL": [
    "trzymaj",
@@ -5882,7 +5868,7 @@
   ],
   "UDR": [
    "sprzedaj",
-   36.927
+   35.7687
   ],
   "UHS": [
    "trzymaj",
@@ -6101,7 +6087,7 @@
    13.8303
   ],
   "CCEP": [
-   "rozwaz",
+   "trzymaj",
    112.514
   ],
   "GFS": [
@@ -6157,23 +6143,8 @@
    77.0715
   ]
  },
- "nextId": 1202,
+ "nextId": 1203,
  "events": [
-  {
-   "id": 902,
-   "at": "2026-12-17T00:20:04.462320Z",
-   "s": "TXT.WA",
-   "n": "TXT C.XWAR PLN",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 42.0,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
-   "score": 2.5,
-   "wok": false,
-   "st": 35.54100151062012,
-   "t1": 54.79999923706055,
-   "t2": 63.00033304570775
-  },
   {
    "id": 903,
    "at": "2026-12-17T13:09:22.998423Z",
@@ -9872,6 +9843,16 @@
    "why": "wypadek z klina",
    "p": 154.8000030517578,
    "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
+  },
+  {
+   "id": 1202,
+   "at": "2026-12-31T20:06:08.785091Z",
+   "s": "CCEP",
+   "n": "Coca-Cola Europacific Partners ",
+   "t": "pos",
+   "why": "poprawa",
+   "p": 113.75,
+   "h": "Korekta trwa (A). Strefa zakupu 97.65–99.00; kupuję dopiero po A-B-C i impulsie w górę."
   }
  ],
  "sig": {
@@ -9890,7 +9871,7 @@
   "AAPL": "czekaj",
   "GC=F": "nie",
   "ACGL": "obserwuj",
-  "ABT": "kup",
+  "ABT": "nie",
   "ADBE": "nie",
   "ACN": "kup",
   "ADI": "obserwuj",
@@ -10392,7 +10373,7 @@
   "TEAM": "obserwuj",
   "ZS": "czekaj",
   "AZN": "nie",
-  "CCEP": "uwaga",
+  "CCEP": "czekaj",
   "MDB": "obserwuj",
   "TTD": "nie",
   "GFS": "obserwuj",
@@ -11789,6 +11770,7 @@
   "D|kup": "2026-12-31T15:31:13.633934Z",
   "ZS|neg": "2026-12-31T16:44:21.413970Z",
   "ZS|pos": "2026-12-31T17:01:09.479474Z",
-  "EXR|neg": "2026-12-31T19:06:24.898638Z"
+  "EXR|neg": "2026-12-31T19:06:24.898638Z",
+  "CCEP|pos": "2026-12-31T20:06:08.785091Z"
  }
 }
