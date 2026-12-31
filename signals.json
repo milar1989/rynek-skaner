@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:51:19.435981Z",
+ "updated": "2026-12-31T14:56:17.177586Z",
  "top": [
   {
    "s": "RMD",
@@ -135,13 +135,13 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -183,13 +183,13 @@
    ]
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -345,14 +345,14 @@
    ]
   },
   {
-   "s": "COP",
-   "n": "ConocoPhillips",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 3/3"
    ]
   },
   {
@@ -510,19 +510,19 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
+   "s": "COP",
+   "n": "ConocoPhillips",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "VWCE.DE",
-   "n": "Vanguard FTSE All-World U.ETF R",
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -711,8 +711,8 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "VWCE.DE",
+   "n": "Vanguard FTSE All-World U.ETF R",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -721,8 +721,8 @@
    ]
   },
   {
-   "s": "AIG",
-   "n": "American International Group, I",
+   "s": "CIEN",
+   "n": "Ciena Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -731,14 +731,13 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "GS",
+   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -923,8 +922,8 @@
    ]
   },
   {
-   "s": "CIEN",
-   "n": "Ciena Corporation",
+   "s": "AIG",
+   "n": "American International Group, I",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1044,13 +1043,14 @@
    ]
   },
   {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1268,8 +1268,8 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "BA",
+   "n": "Boeing Company (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1292,8 +1292,8 @@
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "EQT",
+   "n": "EQT Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1316,8 +1316,8 @@
    "why": []
   },
   {
-   "s": "TXT",
-   "n": "Textron Inc.",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1572,24 +1572,24 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "TXT",
+   "n": "Textron Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "BA",
-   "n": "Boeing Company (The)",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "EQT",
-   "n": "EQT Corporation",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4175,7 +4175,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   284.14
+   283.843
   ],
   "ALL": [
    "trzymaj",
@@ -4363,7 +4363,7 @@
   ],
   "BXP": [
    "trzymaj",
-   60.39
+   60.3009
   ],
   "C": [
    "trzymaj",
@@ -4371,7 +4371,7 @@
   ],
   "CARR": [
    "sprzedaj",
-   46.7923
+   47.124
   ],
   "CAH": [
    "trzymaj",
@@ -4759,7 +4759,7 @@
   ],
   "EXPE": [
    "trzymaj",
-   223.126
+   222.938
   ],
   "EXC": [
    "sprzedaj",
@@ -4815,7 +4815,7 @@
   ],
   "FISV": [
    "sprzedaj",
-   45.4212
+   46.9755
   ],
   "FICO": [
    "sprzedaj",
@@ -5022,7 +5022,7 @@
    369.438
   ],
   "IDXX": [
-   "sprzedaj",
+   "rozwaz",
    677.16
   ],
   "ICE": [
@@ -5207,7 +5207,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   169.498
+   171.29
   ],
   "LLY": [
    "dokup",
@@ -5371,7 +5371,7 @@
   ],
   "NFLX": [
    "sprzedaj",
-   61.0434
+   60.9989
   ],
   "NDSN": [
    "trzymaj",
@@ -5471,7 +5471,7 @@
   ],
   "ORCL": [
    "sprzedaj",
-   110.62
+   110.514
   ],
   "OTIS": [
    "sprzedaj",
@@ -5514,7 +5514,7 @@
    90.1989
   ],
   "PEP": [
-   "sprzedaj",
+   "rozwaz",
    131.116
   ],
   "PFE": [
@@ -5563,7 +5563,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   63.2115
+   63.2016
   ],
   "PRU": [
    "rozwaz",
@@ -5627,7 +5627,7 @@
   ],
   "RL": [
    "trzymaj",
-   360.489
+   362.721
   ],
   "RF": [
    "trzymaj",
@@ -5747,7 +5747,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   126.225
+   126.18
   ],
   "SW": [
    "sprzedaj",
@@ -5795,7 +5795,7 @@
   ],
   "TER": [
    "trzymaj",
-   212.781
+   212.702
   ],
   "TKO": [
    "trzymaj",
@@ -5867,7 +5867,7 @@
   ],
   "TT": [
    "trzymaj",
-   379.774
+   379.754
   ],
   "TYL": [
    "rozwaz",
@@ -5963,7 +5963,7 @@
   ],
   "VRTX": [
    "trzymaj",
-   507.103
+   497.871
   ],
   "VST": [
    "trzymaj",
@@ -6043,7 +6043,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.7751
+   70.7652
   ],
   "WFC": [
    "trzymaj",
@@ -6051,7 +6051,7 @@
   ],
   "WY": [
    "sprzedaj",
-   18.3002
+   18.2853
   ],
   "XOM": [
    "dokup",
@@ -6111,7 +6111,7 @@
   ],
   "TTD": [
    "sprzedaj",
-   13.841
+   13.8303
   ],
   "CCEP": [
    "rozwaz",
