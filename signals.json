@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:26:08.733575Z",
+ "updated": "2026-12-31T16:31:19.262738Z",
  "top": [
   {
    "s": "AMT",
@@ -194,18 +194,6 @@
    ]
   },
   {
-   "s": "JKHY",
-   "n": "Jack Henry & Associates, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "LLY",
    "n": "Eli Lilly and Company",
    "sig": "kup",
@@ -242,14 +230,14 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -264,14 +252,14 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "EMR",
+   "n": "Emerson Electric Company",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -451,8 +439,8 @@
    ]
   },
   {
-   "s": "RCL",
-   "n": "Royal Caribbean Cruises Ltd.",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -462,8 +450,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "RCL",
+   "n": "Royal Caribbean Cruises Ltd.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -673,13 +661,24 @@
    ]
   },
   {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "ZBH",
+   "n": "Zimmer Biomet Holdings, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -695,16 +694,6 @@
   {
    "s": "JSW.WA",
    "n": "JSW C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1014,14 +1003,13 @@
    ]
   },
   {
-   "s": "ZBH",
-   "n": "Zimmer Biomet Holdings, Inc.",
+   "s": "GS",
+   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1075,6 +1063,14 @@
    "why": [
     "tu działało 1/2"
    ]
+  },
+  {
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "SCHW",
@@ -1277,8 +1273,8 @@
    "why": []
   },
   {
-   "s": "MCO",
-   "n": "Moody's Corporation",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1301,8 +1297,8 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "AEP",
+   "n": "American Electric Power Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1573,16 +1569,16 @@
    "why": []
   },
   {
-   "s": "AEP",
-   "n": "American Electric Power Company",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "MCO",
+   "n": "Moody's Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4168,7 +4164,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   283.219
+   283.1
   ],
   "ALL": [
    "trzymaj",
@@ -4183,7 +4179,7 @@
    233.6
   ],
   "AME": [
-   "rozwaz",
+   "sprzedaj",
    221.512
   ],
   "AMP": [
@@ -4364,7 +4360,7 @@
   ],
   "CARR": [
    "sprzedaj",
-   47.0596
+   46.9507
   ],
   "CAH": [
    "trzymaj",
@@ -4392,7 +4388,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   265.082
+   264.449
   ],
   "CEG": [
    "rozwaz",
@@ -4403,8 +4399,8 @@
    126.492
   ],
   "CCL": [
-   "rozwaz",
-   26.2251
+   "sprzedaj",
+   28.5565
   ],
   "CFG": [
    "trzymaj",
@@ -4416,7 +4412,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   252.242
+   251.876
   ],
   "CHRW": [
    "trzymaj",
@@ -4808,7 +4804,7 @@
   ],
   "FISV": [
    "sprzedaj",
-   46.9211
+   46.9181
   ],
   "FICO": [
    "sprzedaj",
@@ -4876,7 +4872,7 @@
   ],
   "GE": [
    "trzymaj",
-   337.521
+   336.679
   ],
   "GEV": [
    "trzymaj",
@@ -5092,7 +5088,7 @@
   ],
   "JBL": [
    "sprzedaj",
-   284.16
+   283.831
   ],
   "JBHT": [
    "trzymaj",
@@ -5103,8 +5099,8 @@
    130.7
   ],
   "JKHY": [
-   "dokup",
-   119.83
+   "trzymaj",
+   139.937
   ],
   "KDP": [
    "trzymaj",
@@ -5112,7 +5108,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   292.733
+   292.555
   ],
   "KHC": [
    "sprzedaj",
@@ -5140,7 +5136,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   132.947
+   132.828
   ],
   "KMI": [
    "trzymaj",
@@ -5352,7 +5348,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.8399
+   16.83
   ],
   "NDAQ": [
    "trzymaj",
@@ -5367,7 +5363,7 @@
    60.8554
   ],
   "NDSN": [
-   "trzymaj",
+   "rozwaz",
    311.296
   ],
   "MTD": [
@@ -5464,7 +5460,7 @@
   ],
   "ORCL": [
    "sprzedaj",
-   109.278
+   109.128
   ],
   "OTIS": [
    "sprzedaj",
@@ -5555,8 +5551,8 @@
    125.235
   ],
   "PNR": [
-   "rozwaz",
-   50.6187
+   "sprzedaj",
+   63.0184
   ],
   "PRU": [
    "rozwaz",
@@ -5692,7 +5688,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   401.168
+   400.915
   ],
   "SNDK": [
    "sprzedaj",
@@ -5788,7 +5784,7 @@
   ],
   "TER": [
    "trzymaj",
-   211.801
+   211.424
   ],
   "TKO": [
    "trzymaj",
@@ -5860,7 +5856,7 @@
   ],
   "TT": [
    "trzymaj",
-   377.387
+   376.913
   ],
   "TYL": [
    "rozwaz",
@@ -6036,7 +6032,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.7256
+   70.6365
   ],
   "WFC": [
    "trzymaj",
@@ -6135,7 +6131,7 @@
    318.364
   ],
   "SLV": [
-   "sprzedaj",
+   "rozwaz",
    35.9271
   ],
   "VTI": [
@@ -6160,26 +6156,11 @@
   ],
   "TLT": [
    "sprzedaj",
-   77.331
+   77.3091
   ]
  },
- "nextId": 1189,
+ "nextId": 1190,
  "events": [
-  {
-   "id": 889,
-   "at": "2026-12-16T18:17:18.984813Z",
-   "s": "UHS",
-   "n": "Universal Health Services, Inc.",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 183.69000244140625,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 2 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 1 z 4 (informacyjnie).",
-   "score": 2.5,
-   "wok": true,
-   "st": 168.16140060424806,
-   "t1": 200.9600067138672,
-   "t2": 236.69863814965413
-  },
   {
    "id": 890,
    "at": "2026-12-16T18:17:18.984813Z",
@@ -9885,6 +9866,16 @@
    "why": "scenariusz zanegowany",
    "p": 1602.469970703125,
    "h": "Cena poniżej 1603 (0.886 całego ruchu) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
+  },
+  {
+   "id": 1189,
+   "at": "2026-12-31T16:31:19.262738Z",
+   "s": "NDSN",
+   "n": "Nordson Corporation",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 318.5299987792969,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
   }
  ],
  "sig": {
@@ -10154,7 +10145,7 @@
   "J": "czekaj",
   "JBHT": "czekaj",
   "JBL": "nie",
-  "JKHY": "kup",
+  "JKHY": "obserwuj",
   "JCI": "obserwuj",
   "JNJ": "uwaga",
   "KDP": "obserwuj",
@@ -10221,7 +10212,7 @@
   "MTB": "obserwuj",
   "MU": "nie",
   "NDAQ": "czekaj",
-  "NDSN": "czekaj",
+  "NDSN": "uwaga",
   "NEE": "czekaj",
   "NFLX": "nie",
   "NEM": "czekaj",
@@ -11635,7 +11626,7 @@
   "CTSH|neg": "2026-12-08T08:23:48.630756Z",
   "DASH|kup": "2026-12-08T08:23:48.630756Z",
   "DXCM|pos": "2026-12-08T08:23:48.630756Z",
-  "NDSN|neg": "2026-12-08T08:23:48.630756Z",
+  "NDSN|neg": "2026-12-31T16:31:19.262738Z",
   "TXT.WA|kup": "2026-12-30T08:31:15.367603Z",
   "CMCSA|pos": "2026-12-16T07:29:47.047727Z",
   "SWK|neg": "2026-12-08T20:41:20.587739Z",
