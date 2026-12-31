@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:16:08.941454Z",
+ "updated": "2026-12-31T19:21:21.960546Z",
  "top": [
   {
    "s": "AMT",
@@ -44,6 +44,19 @@
   {
    "s": "ACN",
    "n": "Accenture plc",
+   "sig": "kup",
+   "score": 3.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -106,18 +119,6 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -206,6 +207,18 @@
    ]
   },
   {
+   "s": "T",
+   "n": "AT&T Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "PPG",
    "n": "PPG Industries, Inc.",
    "sig": "kup",
@@ -266,30 +279,19 @@
    ]
   },
   {
-   "s": "PSA",
-   "n": "Public Storage",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 3/3"
    ]
   },
   {
    "s": "TXN",
    "n": "Texas Instruments Incorporated",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "CNC",
-   "n": "Centene Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -376,14 +378,14 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
+   "s": "PSA",
+   "n": "Public Storage",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
+    "tu działało 1/2"
    ]
   },
   {
@@ -497,8 +499,19 @@
    ]
   },
   {
-   "s": "RVTY",
-   "n": "Revvity, Inc.",
+   "s": "CNC",
+   "n": "Centene Corporation",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -509,16 +522,6 @@
   {
    "s": "STE",
    "n": "STERIS plc (Ireland)",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
-   "s": "BRO",
-   "n": "Brown & Brown, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -557,8 +560,8 @@
    ]
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "RVTY",
+   "n": "Revvity, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -687,13 +690,13 @@
    ]
   },
   {
-   "s": "GEV",
-   "n": "GE Vernova Inc.",
+   "s": "BRO",
+   "n": "Brown & Brown, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -707,14 +710,13 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "GEV",
+   "n": "GE Vernova Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -818,13 +820,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -878,13 +880,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1021,13 +1023,14 @@
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1071,36 +1074,38 @@
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "DCR.WA",
-   "n": "DCR C.XWAR PLN",
+   "s": "DVA",
+   "n": "DaVita Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 2/2"
+   ]
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1283,8 +1288,8 @@
    "why": []
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1331,8 +1336,8 @@
    "why": []
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1555,8 +1560,8 @@
    "why": []
   },
   {
-   "s": "GLW",
-   "n": "Corning Incorporated",
+   "s": "DCR.WA",
+   "n": "DCR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1595,8 +1600,8 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "GLW",
+   "n": "Corning Incorporated",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4360,7 +4365,7 @@
   ],
   "BXP": [
    "trzymaj",
-   59.6673
+   60.0831
   ],
   "C": [
    "trzymaj",
@@ -4520,7 +4525,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   96.921
+   96.723
   ],
   "CRM": [
    "sprzedaj",
@@ -4896,7 +4901,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.171
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -5244,7 +5249,7 @@
   ],
   "MAA": [
    "sprzedaj",
-   117.191
+   113.375
   ],
   "MAS": [
    "trzymaj",
@@ -5456,7 +5461,7 @@
   ],
   "O": [
    "trzymaj",
-   57.2666
+   57.2517
   ],
   "OMC": [
    "trzymaj",
@@ -5560,7 +5565,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9739
+   62.9838
   ],
   "PRU": [
    "rozwaz",
@@ -5620,7 +5625,7 @@
   ],
   "REG": [
    "sprzedaj",
-   71.176
+   71.1711
   ],
   "RL": [
    "trzymaj",
@@ -5783,8 +5788,8 @@
    74.6064
   ],
   "T": [
-   "trzymaj",
-   21.5424
+   "dokup",
+   19.6911
   ],
   "TEL": [
    "rozwaz",
@@ -5892,7 +5897,7 @@
   ],
   "UDR": [
    "sprzedaj",
-   36.9567
+   36.9518
   ],
   "UHS": [
    "trzymaj",
@@ -5924,7 +5929,7 @@
   ],
   "VICI": [
    "sprzedaj",
-   22.9779
+   22.968
   ],
   "VEEV": [
    "trzymaj",
@@ -10320,7 +10325,7 @@
   "SYK": "nie",
   "SYY": "obserwuj",
   "TDG": "nie",
-  "T": "obserwuj",
+  "T": "kup",
   "TDY": "czekaj",
   "TECH": "czekaj",
   "TEL": "nie",
