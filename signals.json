@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:51:11.817329Z",
+ "updated": "2026-12-31T19:56:08.879854Z",
  "top": [
   {
    "s": "AMT",
@@ -463,8 +463,8 @@
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -485,8 +485,8 @@
    ]
   },
   {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -626,16 +626,6 @@
    ]
   },
   {
-   "s": "GE",
-   "n": "GE Aerospace",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "MIL.WA",
    "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
@@ -686,23 +676,23 @@
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/2"
    ]
   },
   {
@@ -716,13 +706,13 @@
    ]
   },
   {
-   "s": "CPS.WA",
-   "n": "CPS C.XWAR PLN",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1040,13 +1030,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1290,8 +1280,8 @@
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1306,8 +1296,8 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1578,16 +1568,16 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4361,7 +4351,7 @@
   ],
   "BXP": [
    "trzymaj",
-   60.0336
+   59.6673
   ],
   "C": [
    "trzymaj",
@@ -4476,7 +4466,7 @@
    235.144
   ],
   "CMI": [
-   "sprzedaj",
+   "rozwaz",
    416.038
   ],
   "COF": [
@@ -4729,7 +4719,7 @@
   ],
   "ESS": [
    "trzymaj",
-   268.567
+   264.3
   ],
   "ES": [
    "trzymaj",
@@ -5141,7 +5131,7 @@
   ],
   "KIM": [
    "trzymaj",
-   23.8392
+   24.1412
   ],
   "KLAC": [
    "sprzedaj",
@@ -5245,7 +5235,7 @@
   ],
   "MAA": [
    "sprzedaj",
-   117.053
+   117.028
   ],
   "MAS": [
    "trzymaj",
@@ -5457,7 +5447,7 @@
   ],
   "O": [
    "trzymaj",
-   56.8953
+   57.222
   ],
   "OMC": [
    "trzymaj",
@@ -10097,7 +10087,7 @@
   "GEHC": "obserwuj",
   "GEV": "obserwuj",
   "GEN": "czekaj",
-  "GE": "obserwuj",
+  "GE": "czekaj",
   "GILD": "czekaj",
   "GIS": "nie",
   "GL": "obserwuj",
