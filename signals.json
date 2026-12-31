@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:11:10.567406Z",
+ "updated": "2026-12-31T17:16:13.326469Z",
  "top": [
   {
    "s": "AMT",
@@ -12,19 +12,6 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu działało 1/1",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "DOC",
-   "n": "Healthpeak Properties, Inc.",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -106,6 +93,18 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "DOC",
+   "n": "Healthpeak Properties, Inc.",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -241,19 +240,19 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
+   "s": "^GDAXI",
+   "n": "DAX                           P",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -461,13 +460,14 @@
    ]
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 3/3"
    ]
   },
   {
@@ -641,6 +641,58 @@
    ]
   },
   {
+   "s": "GE",
+   "n": "GE Aerospace",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "ECL",
+   "n": "Ecolab Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
+   ]
+  },
+  {
    "s": "TPL",
    "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
@@ -658,58 +710,6 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
    ]
   },
   {
@@ -1013,14 +1013,13 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1055,12 +1054,15 @@
    ]
   },
   {
-   "s": "JKHY",
-   "n": "Jack Henry & Associates, Inc.",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "ELV",
@@ -1271,8 +1273,8 @@
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1295,8 +1297,8 @@
    "why": []
   },
   {
-   "s": "WFC",
-   "n": "Wells Fargo & Company",
+   "s": "LNT",
+   "n": "Alliant Energy Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1567,22 +1569,20 @@
    "why": []
   },
   {
-   "s": "LNT",
-   "n": "Alliant Energy Corporation",
+   "s": "WFC",
+   "n": "Wells Fargo & Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "XTB.WA",
-   "n": "XTB C.XWAR PLN",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "ENR.DE",
@@ -1827,6 +1827,16 @@
   {
    "s": "MLM",
    "n": "Martin Marietta Materials, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "XTB.WA",
+   "n": "XTB C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -2089,7 +2099,7 @@
   "GE": {
    "w": 0,
    "n": 0,
-   "d": "2026-12-19"
+   "d": "2026-12-31"
   },
   "GEHC": {
    "w": 0,
@@ -4154,7 +4164,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   281.784
+   152.925
   ],
   "ALL": [
    "trzymaj",
@@ -4169,7 +4179,7 @@
    233.6
   ],
   "AME": [
-   "rozwaz",
+   "sprzedaj",
    221.512
   ],
   "AMP": [
@@ -4389,8 +4399,8 @@
    126.492
   ],
   "CCL": [
-   "rozwaz",
-   26.2251
+   "sprzedaj",
+   28.4477
   ],
   "CFG": [
    "trzymaj",
@@ -4402,7 +4412,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   251.48
+   251.101
   ],
   "CHRW": [
    "trzymaj",
@@ -4417,8 +4427,8 @@
    105.584
   ],
   "CLX": [
-   "rozwaz",
-   78.3288
+   "sprzedaj",
+   100.158
   ],
   "CI": [
    "rozwaz",
@@ -4454,7 +4464,7 @@
   ],
   "COHR": [
    "trzymaj",
-   237.055
+   236.689
   ],
   "CMI": [
    "rozwaz",
@@ -4502,7 +4512,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   94.1292
+   97.0101
   ],
   "CRM": [
    "sprzedaj",
@@ -4710,7 +4720,7 @@
   ],
   "ESS": [
    "trzymaj",
-   269.617
+   269.518
   ],
   "ES": [
    "trzymaj",
@@ -4738,7 +4748,7 @@
   ],
   "EXPE": [
    "trzymaj",
-   221.562
+   204.287
   ],
   "EXC": [
    "sprzedaj",
@@ -4794,11 +4804,11 @@
   ],
   "FISV": [
    "sprzedaj",
-   46.7627
+   46.7478
   ],
   "FICO": [
    "sprzedaj",
-   587.783
+   586.474
   ],
   "FIS": [
    "rozwaz",
@@ -4862,7 +4872,7 @@
   ],
   "GE": [
    "trzymaj",
-   336.244
+   335.758
   ],
   "GEV": [
    "trzymaj",
@@ -4878,7 +4888,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.725
+   275.715
   ],
   "GNRC": [
    "trzymaj",
@@ -5001,7 +5011,7 @@
    369.438
   ],
   "IDXX": [
-   "rozwaz",
+   "sprzedaj",
    677.16
   ],
   "ICE": [
@@ -5034,7 +5044,7 @@
   ],
   "INVH": [
    "sprzedaj",
-   26.5419
+   26.7102
   ],
   "IQV": [
    "trzymaj",
@@ -5126,7 +5136,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   131.323
+   132.155
   ],
   "KMI": [
    "trzymaj",
@@ -5197,7 +5207,7 @@
    67.6764
   ],
   "LVS": [
-   "sprzedaj",
+   "rozwaz",
    33.561
   ],
   "LOW": [
@@ -5229,7 +5239,7 @@
    117.374
   ],
   "MAS": [
-   "trzymaj",
+   "rozwaz",
    65.5974
   ],
   "MCHP": [
@@ -5262,7 +5272,7 @@
   ],
   "MGM": [
    "trzymaj",
-   31.4919
+   26.4429
   ],
   "MKC": [
    "sprzedaj",
@@ -5346,7 +5356,7 @@
   ],
   "MU": [
    "sprzedaj",
-   674.418
+   673.814
   ],
   "NFLX": [
    "sprzedaj",
@@ -5438,7 +5448,7 @@
   ],
   "O": [
    "trzymaj",
-   56.8953
+   57.4804
   ],
   "OMC": [
    "trzymaj",
@@ -5450,7 +5460,7 @@
   ],
   "ORCL": [
    "sprzedaj",
-   109.042
+   108.88
   ],
   "OTIS": [
    "sprzedaj",
@@ -5522,7 +5532,7 @@
   ],
   "PHM": [
    "sprzedaj",
-   107.86
+   107.831
   ],
   "PM": [
    "trzymaj",
@@ -5598,11 +5608,11 @@
   ],
   "RCL": [
    "trzymaj",
-   292.545
+   292.441
   ],
   "REG": [
    "sprzedaj",
-   71.2107
+   69.6762
   ],
   "RL": [
    "trzymaj",
@@ -5686,7 +5696,7 @@
   ],
   "SNA": [
    "sprzedaj",
-   339.57
+   339.298
   ],
   "SOLV": [
    "trzymaj",
@@ -5822,7 +5832,7 @@
   ],
   "TSCO": [
    "sprzedaj",
-   34.6203
+   34.6104
   ],
   "TROW": [
    "trzymaj",
@@ -5982,7 +5992,7 @@
   ],
   "WSM": [
    "trzymaj",
-   167.845
+   167.523
   ],
   "WELL": [
    "trzymaj",
@@ -6022,7 +6032,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.4286
+   70.4178
   ],
   "WFC": [
    "trzymaj",
@@ -6149,18 +6159,8 @@
    77.2795
   ]
  },
- "nextId": 1196,
+ "nextId": 1197,
  "events": [
-  {
-   "id": 896,
-   "at": "2026-12-17T00:20:04.462320Z",
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
-   "t": "neg",
-   "why": "scenariusz zanegowany",
-   "p": 44.880001068115234,
-   "h": "Cena poniżej 45.05 (0.886 całego ruchu) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
-  },
   {
    "id": 897,
    "at": "2026-12-17T00:20:04.462320Z",
@@ -9867,6 +9867,16 @@
    "why": "scenariusz zanegowany",
    "p": 66.3010025024414,
    "h": "Cena poniżej 66.31 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
+  },
+  {
+   "id": 1196,
+   "at": "2026-12-31T17:16:13.326469Z",
+   "s": "MAS",
+   "n": "Masco Corporation",
+   "t": "neg",
+   "why": "wypadek z klina",
+   "p": 74.2300033569336,
+   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
   }
  ],
  "sig": {
@@ -10081,7 +10091,7 @@
   "GEHC": "obserwuj",
   "GEV": "obserwuj",
   "GEN": "czekaj",
-  "GE": "czekaj",
+  "GE": "obserwuj",
   "GILD": "czekaj",
   "GIS": "nie",
   "GL": "obserwuj",
@@ -10172,7 +10182,7 @@
   "MA": "czekaj",
   "MAA": "nie",
   "MAR": "uwaga",
-  "MAS": "czekaj",
+  "MAS": "uwaga",
   "MCHP": "czekaj",
   "MCD": "czekaj",
   "MDLZ": "obserwuj",
@@ -11764,7 +11774,7 @@
   "JSW.WA|kup": "2026-12-30T00:01:16.044429Z",
   "KDP|kup": "2026-12-28T14:46:18.127232Z",
   "JKHY|pos": "2026-12-28T15:11:19.648230Z",
-  "MAS|neg": "2026-12-28T17:06:11.906470Z",
+  "MAS|neg": "2026-12-31T17:16:13.326469Z",
   "MAS|pos": "2026-12-31T14:31:12.520452Z",
   "HEN3.DE|neg": "2026-12-29T08:46:13.038844Z",
   "JKHY|kup": "2026-12-31T15:51:09.084849Z",
