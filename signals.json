@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:46:10.828451Z",
+ "updated": "2026-12-31T20:51:29.822715Z",
  "top": [
   {
    "s": "AMT",
@@ -437,14 +437,14 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -459,14 +459,14 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -650,23 +650,23 @@
    ]
   },
   {
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
+   "s": "COHR",
+   "n": "Coherent Corp.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/4"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "DVA",
+   "n": "DaVita Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -690,13 +690,13 @@
    ]
   },
   {
-   "s": "COHR",
-   "n": "Coherent Corp.",
+   "s": "LYB",
+   "n": "LyondellBasell Industries NV",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/4"
    ]
   },
   {
@@ -1004,13 +1004,13 @@
    ]
   },
   {
-   "s": "DVA",
-   "n": "DaVita Inc.",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1262,16 +1262,16 @@
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1542,16 +1542,16 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4440,7 +4440,7 @@
    235.144
   ],
   "CMI": [
-   "rozwaz",
+   "sprzedaj",
    416.038
   ],
   "COF": [
@@ -4485,7 +4485,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   96.723
+   96.5646
   ],
   "CRM": [
    "sprzedaj",
@@ -4977,7 +4977,7 @@
   ],
   "IBKR": [
    "sprzedaj",
-   76.522
+   76.2696
   ],
   "HUM": [
    "trzymaj",
@@ -5017,7 +5017,7 @@
   ],
   "INVH": [
    "sprzedaj",
-   26.6755
+   26.6409
   ],
   "IQV": [
    "trzymaj",
@@ -5081,7 +5081,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   290.961
+   290.872
   ],
   "KHC": [
    "sprzedaj",
@@ -5329,7 +5329,7 @@
   ],
   "MU": [
    "sprzedaj",
-   670.089
+   669.497
   ],
   "NFLX": [
    "sprzedaj",
@@ -5421,7 +5421,7 @@
   ],
   "O": [
    "trzymaj",
-   57.1527
+   57.123
   ],
   "OMC": [
    "trzymaj",
@@ -5505,7 +5505,7 @@
   ],
   "PHM": [
    "sprzedaj",
-   107.498
+   107.395
   ],
   "PM": [
    "trzymaj",
@@ -5829,7 +5829,7 @@
   ],
   "TT": [
    "trzymaj",
-   375.462
+   375.457
   ],
   "TYL": [
    "rozwaz",
