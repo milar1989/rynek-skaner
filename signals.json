@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:26:09.426445Z",
+ "updated": "2026-12-31T17:31:12.030192Z",
  "top": [
   {
    "s": "AMT",
@@ -182,6 +182,18 @@
    ]
   },
   {
+   "s": "ARES",
+   "n": "Ares Management Corporation",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": false,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "LLY",
    "n": "Eli Lilly and Company",
    "sig": "kup",
@@ -229,17 +241,6 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
-   ]
-  },
-  {
    "s": "MDLZ",
    "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
@@ -251,14 +252,14 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -394,14 +395,14 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -460,13 +461,14 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "URI",
+   "n": "United Rentals, Inc.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 3/3"
    ]
   },
   {
@@ -520,8 +522,8 @@
    ]
   },
   {
-   "s": "KR",
-   "n": "Kroger Company (The)",
+   "s": "GE",
+   "n": "GE Aerospace",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -650,44 +652,43 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "KR",
+   "n": "Kroger Company (The)",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
-   "s": "DDOG",
-   "n": "Datadog, Inc.",
+   "s": "APT.WA",
+   "n": "APT C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/3"
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "F",
+   "n": "Ford Motor Company",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/3"
    ]
   },
   {
@@ -711,13 +712,14 @@
    ]
   },
   {
-   "s": "APT.WA",
-   "n": "APT C.XWAR PLN",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1022,13 +1024,13 @@
    ]
   },
   {
-   "s": "F",
-   "n": "Ford Motor Company",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1054,20 +1056,24 @@
    ]
   },
   {
-   "s": "ARES",
-   "n": "Ares Management Corporation",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
-   "s": "HWM",
-   "n": "Howmet Aerospace Inc.",
+   "s": "DDOG",
+   "n": "Datadog, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
    "s": "GLW",
@@ -1278,8 +1284,8 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "HWM",
+   "n": "Howmet Aerospace Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1302,8 +1308,8 @@
    "why": []
   },
   {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1574,22 +1580,20 @@
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "GFS",
-   "n": "GlobalFoundries Inc.",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 1/4"
-   ]
+   "why": []
   },
   {
    "s": "WYNN",
@@ -1839,6 +1843,16 @@
    "wok": null,
    "why": [
     "tu słabo: 1/3"
+   ]
+  },
+  {
+   "s": "GFS",
+   "n": "GlobalFoundries Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/4"
    ]
   }
  ],
@@ -4228,8 +4242,8 @@
    276.161
   ],
   "ARES": [
-   "trzymaj",
-   119.463
+   "dokup",
+   94.842
   ],
   "ARE": [
    "sprzedaj",
@@ -4357,7 +4371,7 @@
   ],
   "CARR": [
    "sprzedaj",
-   46.9062
+   46.7923
   ],
   "CAH": [
    "trzymaj",
@@ -4396,8 +4410,8 @@
    126.492
   ],
   "CCL": [
-   "sprzedaj",
-   28.3932
+   "rozwaz",
+   26.2251
   ],
   "CFG": [
    "trzymaj",
@@ -4409,7 +4423,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   250.741
+   250.668
   ],
   "CHRW": [
    "trzymaj",
@@ -4745,7 +4759,7 @@
   ],
   "EXPE": [
    "trzymaj",
-   221.275
+   221.265
   ],
   "EXC": [
    "sprzedaj",
@@ -4885,7 +4899,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.557
+   275.576
   ],
   "GNRC": [
    "trzymaj",
@@ -5085,7 +5099,7 @@
   ],
   "JBL": [
    "sprzedaj",
-   282.833
+   282.724
   ],
   "JBHT": [
    "trzymaj",
@@ -5133,7 +5147,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   132.155
+   132.046
   ],
   "KMI": [
    "trzymaj",
@@ -5345,7 +5359,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.731
+   16.7013
   ],
   "NDAQ": [
    "trzymaj",
@@ -5353,7 +5367,7 @@
   ],
   "MU": [
    "sprzedaj",
-   673.784
+   673.794
   ],
   "NFLX": [
    "sprzedaj",
@@ -5605,7 +5619,7 @@
   ],
   "RCL": [
    "trzymaj",
-   219.998
+   291.723
   ],
   "REG": [
    "sprzedaj",
@@ -5989,7 +6003,7 @@
   ],
   "WSM": [
    "trzymaj",
-   167.31
+   163.855
   ],
   "WELL": [
    "trzymaj",
@@ -6029,7 +6043,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.4038
+   70.3791
   ],
   "WFC": [
    "trzymaj",
@@ -6156,23 +6170,8 @@
    77.2795
   ]
  },
- "nextId": 1198,
+ "nextId": 1199,
  "events": [
-  {
-   "id": 898,
-   "at": "2026-12-17T00:20:04.462320Z",
-   "s": "PPG",
-   "n": "PPG Industries, Inc.",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 113.19999694824219,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 1 z 4 (informacyjnie).",
-   "score": 2.0,
-   "wok": true,
-   "st": 95.09939758300781,
-   "t1": 133.42999267578125,
-   "t2": 154.93082645868077
-  },
   {
    "id": 899,
    "at": "2026-12-17T00:20:04.462320Z",
@@ -9874,6 +9873,21 @@
    "h": "Cena w strefie, korekta A-B-C kompletna - czekam na impuls w górę jako potwierdzenie.",
    "score": 1.5,
    "wok": null
+  },
+  {
+   "id": 1198,
+   "at": "2026-12-31T17:31:12.030192Z",
+   "s": "ARES",
+   "n": "Ares Management Corporation",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 125.18000030517578,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i objęcie hossy przy dołku C. Dodatkowo zgodne: 1 z 4 (informacyjnie).",
+   "score": 2.5,
+   "wok": false,
+   "st": 94.84200302124023,
+   "t1": 159.07000732421875,
+   "t2": 242.58731883492075
   }
  ],
  "sig": {
@@ -9929,7 +9943,7 @@
   "APP": "czekaj",
   "APTV": "nie",
   "APD": "obserwuj",
-  "ARES": "obserwuj",
+  "ARES": "kup",
   "AXON": "nie",
   "AWK": "uwaga",
   "AVGO": "nie",
@@ -10088,7 +10102,7 @@
   "GEHC": "obserwuj",
   "GEV": "obserwuj",
   "GEN": "czekaj",
-  "GE": "czekaj",
+  "GE": "obserwuj",
   "GILD": "czekaj",
   "GIS": "nie",
   "GL": "obserwuj",
@@ -11266,7 +11280,7 @@
   "DAT.WA|neg": "2026-12-31T00:01:14.975433Z",
   "SGN.WA|pos": "2026-11-17T11:44:25.984457Z",
   "TXT.WA|pos": "2026-11-27T14:52:18.060305Z",
-  "ARES|kup": "2026-12-17T18:25:01.691943Z",
+  "ARES|kup": "2026-12-31T17:31:12.030192Z",
   "ESS|kup": "2026-12-31T14:51:19.435981Z",
   "VTR|kup": "2026-12-18T01:36:32.422796Z",
   "ZS|kup": "2026-11-09T11:01:14.786826Z",
