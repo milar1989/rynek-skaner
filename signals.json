@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:36:08.924069Z",
+ "updated": "2026-12-31T16:41:11.699779Z",
  "top": [
   {
    "s": "AMT",
@@ -52,20 +52,6 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ABT",
-   "n": "Abbott Laboratories",
-   "sig": "kup",
-   "score": 4.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -253,17 +239,6 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
    "s": "URI",
    "n": "United Rentals, Inc.",
    "sig": "obserwuj",
@@ -272,6 +247,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
@@ -462,17 +448,6 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "DTG.DE",
    "n": "Daimler Truck Holding AG      N",
    "sig": "obserwuj",
@@ -481,6 +456,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "MRSH",
+   "n": "Marsh",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -674,23 +660,23 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Holdings Corporation",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "F",
+   "n": "Ford Motor Company",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/3"
    ]
   },
   {
@@ -714,13 +700,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "SYY",
+   "n": "Sysco Holdings Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1015,13 +1001,13 @@
    ]
   },
   {
-   "s": "F",
-   "n": "Ford Motor Company",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1286,8 +1272,8 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1302,8 +1288,8 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "AEP",
+   "n": "American Electric Power Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1574,16 +1560,16 @@
    "why": []
   },
   {
-   "s": "AEP",
-   "n": "American Electric Power Company",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4092,8 +4078,8 @@
    273.022
   ],
   "ABT": [
-   "dokup",
-   81.1503
+   "rozwaz",
+   99.396
   ],
   "ACGL": [
    "trzymaj",
@@ -4169,7 +4155,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   282.665
+   152.925
   ],
   "ALL": [
    "trzymaj",
@@ -4393,7 +4379,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   264.449
+   264.429
   ],
   "CEG": [
    "rozwaz",
@@ -4404,8 +4390,8 @@
    126.492
   ],
   "CCL": [
-   "rozwaz",
-   26.2251
+   "sprzedaj",
+   28.5021
   ],
   "CFG": [
    "trzymaj",
@@ -4417,7 +4403,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   225.126
+   251.539
   ],
   "CHRW": [
    "trzymaj",
@@ -4472,7 +4458,7 @@
    237.055
   ],
   "CMI": [
-   "rozwaz",
+   "sprzedaj",
    416.038
   ],
   "COF": [
@@ -4813,7 +4799,7 @@
   ],
   "FICO": [
    "sprzedaj",
-   590.099
+   589.114
   ],
   "FIS": [
    "rozwaz",
@@ -4877,7 +4863,7 @@
   ],
   "GE": [
    "trzymaj",
-   336.679
+   336.58
   ],
   "GEV": [
    "trzymaj",
@@ -4892,8 +4878,8 @@
    29.5812
   ],
   "GOOGL": [
-   "rozwaz",
-   256.41
+   "sprzedaj",
+   275.725
   ],
   "GNRC": [
    "trzymaj",
@@ -5093,7 +5079,7 @@
   ],
   "JBL": [
    "sprzedaj",
-   283.17
+   283.061
   ],
   "JBHT": [
    "trzymaj",
@@ -5112,8 +5098,8 @@
    32.1948
   ],
   "KEYS": [
-   "rozwaz",
-   276.784
+   "sprzedaj",
+   292.137
   ],
   "KHC": [
    "sprzedaj",
@@ -5141,7 +5127,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   132.571
+   132.432
   ],
   "KMI": [
    "trzymaj",
@@ -5201,7 +5187,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   170.478
+   170.399
   ],
   "LLY": [
    "dokup",
@@ -5352,8 +5338,8 @@
    436.639
   ],
   "NCLH": [
-   "rozwaz",
-   15.7806
+   "sprzedaj",
+   16.7904
   ],
   "NDAQ": [
    "trzymaj",
@@ -5465,7 +5451,7 @@
   ],
   "ORCL": [
    "sprzedaj",
-   109.123
+   109.128
   ],
   "OTIS": [
    "sprzedaj",
@@ -5789,7 +5775,7 @@
   ],
   "TER": [
    "trzymaj",
-   211.137
+   211.108
   ],
   "TKO": [
    "trzymaj",
@@ -5837,7 +5823,7 @@
   ],
   "TSCO": [
    "sprzedaj",
-   34.7888
+   34.7689
   ],
   "TROW": [
    "trzymaj",
@@ -5861,7 +5847,7 @@
   ],
   "TT": [
    "trzymaj",
-   376.913
+   344.579
   ],
   "TYL": [
    "rozwaz",
@@ -6037,7 +6023,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.6365
+   70.5276
   ],
   "WFC": [
    "trzymaj",
@@ -6161,26 +6147,11 @@
   ],
   "TLT": [
    "sprzedaj",
-   77.2894
+   77.2795
   ]
  },
- "nextId": 1191,
+ "nextId": 1192,
  "events": [
-  {
-   "id": 891,
-   "at": "2026-12-16T18:17:18.984813Z",
-   "s": "VTR",
-   "n": "Ventas, Inc.",
-   "t": "kup",
-   "why": "korekta A-B-C + impuls",
-   "p": 87.94999694824219,
-   "h": "Sygnał KUP: korekta A-B-C w strefie 3 narzędzi i młotek przy dołku C. Dodatkowo zgodne: 2 z 4 (informacyjnie).",
-   "score": 2.5,
-   "wok": true,
-   "st": 75.9825,
-   "t1": 101.5999984741211,
-   "t2": 126.97461216913275
-  },
   {
    "id": 892,
    "at": "2026-12-16T18:17:18.984813Z",
@@ -9886,6 +9857,16 @@
    "st": 169.2998945617676,
    "t1": 194.00999450683594,
    "t2": 233.70561044909076
+  },
+  {
+   "id": 1191,
+   "at": "2026-12-31T16:41:11.699779Z",
+   "s": "ABT",
+   "n": "Abbott Laboratories",
+   "t": "neg",
+   "why": "scenariusz zanegowany",
+   "p": 110.27999877929688,
+   "h": "Cena poniżej 110.31 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
   }
  ],
  "sig": {
@@ -9904,7 +9885,7 @@
   "AAPL": "czekaj",
   "GC=F": "nie",
   "ACGL": "obserwuj",
-  "ABT": "kup",
+  "ABT": "nie",
   "ADBE": "nie",
   "ACN": "kup",
   "ADI": "obserwuj",
@@ -11614,7 +11595,7 @@
   "VTRS|pos": "2026-12-03T11:51:27.575593Z",
   "G24.DE|pos": "2026-12-03T11:51:27.575593Z",
   "OPL.WA|neg": "2026-12-21T15:45:53.102139Z",
-  "ABT|neg": "2026-12-04T07:26:46.189581Z",
+  "ABT|neg": "2026-12-31T16:41:11.699779Z",
   "AFL|pos": "2026-12-04T07:26:46.189581Z",
   "DXCM|neg": "2026-12-04T07:26:46.189581Z",
   "JNJ|pos": "2026-12-30T16:26:15.330198Z",
