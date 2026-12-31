@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:16:12.875304Z",
+ "updated": "2026-12-31T20:21:10.813016Z",
  "top": [
   {
    "s": "AMT",
@@ -229,17 +229,6 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "FDS",
    "n": "FactSet Research Systems Inc.",
    "sig": "kup",
@@ -259,6 +248,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "^GDAXI",
+   "n": "DAX                           P",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -449,17 +449,6 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "VOX.WA",
    "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
@@ -471,14 +460,24 @@
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -662,23 +661,23 @@
    ]
   },
   {
-   "s": "CPS.WA",
-   "n": "CPS C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "BEN",
+   "n": "Franklin Templeton, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
    ]
   },
   {
@@ -692,13 +691,13 @@
    ]
   },
   {
-   "s": "BEN",
-   "n": "Franklin Templeton, Inc.",
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1016,13 +1015,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1266,8 +1265,8 @@
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1282,8 +1281,8 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1554,16 +1553,16 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4420,7 +4419,7 @@
    240.322
   ],
   "CINF": [
-   "dokup",
+   "trzymaj",
    169.3
   ],
   "CMCSA": [
@@ -4873,7 +4872,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.171
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -5537,7 +5536,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9739
+   62.9838
   ],
   "PRU": [
    "rozwaz",
@@ -9959,7 +9958,7 @@
   "CHTR": "nie",
   "CIEN": "obserwuj",
   "CI": "nie",
-  "CINF": "kup",
+  "CINF": "obserwuj",
   "CL": "czekaj",
   "CLX": "nie",
   "CMCSA": "czekaj",
