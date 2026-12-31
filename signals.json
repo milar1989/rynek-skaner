@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:41:15.073861Z",
+ "updated": "2026-12-31T18:46:33.444328Z",
  "top": [
   {
    "s": "AMT",
@@ -231,6 +231,17 @@
    ]
   },
   {
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "CINF",
    "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
@@ -242,14 +253,14 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
+   "s": "PSA",
+   "n": "Public Storage",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
+    "tu działało 1/2"
    ]
   },
   {
@@ -473,17 +484,6 @@
    ]
   },
   {
-   "s": "PSA",
-   "n": "Public Storage",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
    "s": "MIL.WA",
    "n": "MIL C.XWAR PLN",
    "sig": "obserwuj",
@@ -664,8 +664,8 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "GE",
+   "n": "GE Aerospace",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -674,34 +674,24 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "USB",
+   "n": "U.S. Bancorp",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "ECL",
+   "n": "Ecolab Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "KEY",
-   "n": "KeyCorp",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
    ]
   },
   {
@@ -715,13 +705,14 @@
    ]
   },
   {
-   "s": "USB",
-   "n": "U.S. Bancorp",
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1027,14 +1018,13 @@
    ]
   },
   {
-   "s": "ECL",
-   "n": "Ecolab Inc.",
+   "s": "CF",
+   "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1078,12 +1068,14 @@
    ]
   },
   {
-   "s": "AMAT",
-   "n": "Applied Materials, Inc.",
+   "s": "KEY",
+   "n": "KeyCorp",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
    "s": "TOR.WA",
@@ -1286,8 +1278,8 @@
    "why": []
   },
   {
-   "s": "SPY",
-   "n": "State Street SPDR S&P 500 ETF T",
+   "s": "AMAT",
+   "n": "Applied Materials, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1310,8 +1302,8 @@
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "IVZ",
+   "n": "Invesco Ltd",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1582,22 +1574,20 @@
    "why": []
   },
   {
-   "s": "IVZ",
-   "n": "Invesco Ltd",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "NTRS",
-   "n": "Northern Trust Corporation",
+   "s": "SPY",
+   "n": "State Street SPDR S&P 500 ETF T",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 1/3"
-   ]
+   "why": []
   },
   {
    "s": "CRI.WA",
@@ -1847,6 +1837,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/3"
+   ]
+  },
+  {
+   "s": "NTRS",
+   "n": "Northern Trust Corporation",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 1/3"
    ]
   }
  ],
@@ -4372,7 +4372,7 @@
    257.677
   ],
   "CBRE": [
-   "sprzedaj",
+   "rozwaz",
    127.453
   ],
   "CASY": [
@@ -4860,7 +4860,7 @@
    60.9048
   ],
   "GEHC": [
-   "trzymaj",
+   "sprzedaj",
    74.3094
   ],
   "GEN": [
@@ -4893,7 +4893,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.171
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -4960,7 +4960,7 @@
    286.179
   ],
   "HONA": [
-   "rozwaz",
+   "sprzedaj",
    156.727
   ],
   "HLT": [
@@ -5037,7 +5037,7 @@
   ],
   "INCY": [
    "trzymaj",
-   111.147
+   111.048
   ],
   "INTU": [
    "sprzedaj",
@@ -5089,7 +5089,7 @@
   ],
   "IFF": [
    "trzymaj",
-   76.23
+   71.3889
   ],
   "JBL": [
    "sprzedaj",
@@ -5361,7 +5361,7 @@
   ],
   "MU": [
    "sprzedaj",
-   671.062
+   671.022
   ],
   "NFLX": [
    "sprzedaj",
@@ -5557,7 +5557,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9739
+   62.9838
   ],
   "PRU": [
    "rozwaz",
@@ -10090,10 +10090,10 @@
   "FTV": "czekaj",
   "GDDY": "uwaga",
   "GD": "czekaj",
-  "GEHC": "obserwuj",
+  "GEHC": "nie",
   "GEV": "obserwuj",
   "GEN": "czekaj",
-  "GE": "czekaj",
+  "GE": "obserwuj",
   "GILD": "czekaj",
   "GIS": "nie",
   "GL": "obserwuj",
