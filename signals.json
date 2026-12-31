@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:16:11.770742Z",
+ "updated": "2026-12-31T16:21:15.185360Z",
  "top": [
   {
    "s": "AMT",
@@ -68,19 +68,6 @@
    ]
   },
   {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ABT",
    "n": "Abbott Laboratories",
    "sig": "kup",
@@ -132,6 +119,18 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -196,18 +195,6 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "JKHY",
    "n": "Jack Henry & Associates, Inc.",
    "sig": "kup",
@@ -247,6 +234,17 @@
   {
    "s": "CINF",
    "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -465,17 +463,6 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
    "s": "VOX.WA",
    "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
@@ -484,6 +471,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
@@ -677,8 +675,8 @@
    ]
   },
   {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -687,13 +685,14 @@
    ]
   },
   {
-   "s": "F",
-   "n": "Ford Motor Company",
+   "s": "ZBH",
+   "n": "Zimmer Biomet Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/3"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -707,8 +706,8 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "GS",
+   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1018,14 +1017,13 @@
    ]
   },
   {
-   "s": "ZBH",
-   "n": "Zimmer Biomet Holdings, Inc.",
+   "s": "F",
+   "n": "Ford Motor Company",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 2/3"
    ]
   },
   {
@@ -1281,8 +1279,8 @@
    "why": []
   },
   {
-   "s": "MCO",
-   "n": "Moody's Corporation",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1305,8 +1303,8 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "AEP",
+   "n": "American Electric Power Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1577,16 +1575,16 @@
    "why": []
   },
   {
-   "s": "AEP",
-   "n": "American Electric Power Company",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "MCO",
+   "n": "Moody's Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4420,7 +4418,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   252.49
+   252.252
   ],
   "CHRW": [
    "trzymaj",
@@ -4880,7 +4878,7 @@
   ],
   "GE": [
    "trzymaj",
-   337.828
+   337.709
   ],
   "GEV": [
    "trzymaj",
@@ -5096,7 +5094,7 @@
   ],
   "JBL": [
    "sprzedaj",
-   284.724
+   284.17
   ],
   "JBHT": [
    "trzymaj",
@@ -5116,7 +5114,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   293.112
+   292.882
   ],
   "KHC": [
    "sprzedaj",
@@ -5144,7 +5142,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   133.105
+   132.967
   ],
   "KMI": [
    "trzymaj",
@@ -5204,7 +5202,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   170.909
+   170.895
   ],
   "LLY": [
    "dokup",
@@ -5356,7 +5354,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.9109
+   16.8894
   ],
   "NDAQ": [
    "trzymaj",
@@ -5468,7 +5466,7 @@
   ],
   "ORCL": [
    "sprzedaj",
-   109.446
+   109.415
   ],
   "OTIS": [
    "sprzedaj",
@@ -5792,7 +5790,7 @@
   ],
   "TER": [
    "trzymaj",
-   212.434
+   211.969
   ],
   "TKO": [
    "trzymaj",
@@ -5864,7 +5862,7 @@
   ],
   "TT": [
    "trzymaj",
-   377.952
+   377.843
   ],
   "TYL": [
    "rozwaz",
@@ -6139,7 +6137,7 @@
    318.364
   ],
   "SLV": [
-   "sprzedaj",
+   "rozwaz",
    35.9271
   ],
   "VTI": [
