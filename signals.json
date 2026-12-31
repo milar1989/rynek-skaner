@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:21:12.355016Z",
+ "updated": "2026-12-31T17:26:09.426445Z",
  "top": [
   {
    "s": "AMT",
@@ -31,6 +31,19 @@
   {
    "s": "XOM",
    "n": "ExxonMobil Holdings Corporation",
+   "sig": "kup",
+   "score": 3.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "DOC",
+   "n": "Healthpeak Properties, Inc.",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -93,18 +106,6 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "tu działało 1/2",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "DOC",
-   "n": "Healthpeak Properties, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
     "tydzień potwierdza"
    ]
   },
@@ -181,18 +182,6 @@
    ]
   },
   {
-   "s": "ARES",
-   "n": "Ares Management Corporation",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "LLY",
    "n": "Eli Lilly and Company",
    "sig": "kup",
@@ -240,17 +229,6 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "URI",
    "n": "United Rentals, Inc.",
    "sig": "obserwuj",
@@ -259,6 +237,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 3/3"
+   ]
+  },
+  {
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -449,17 +438,6 @@
    ]
   },
   {
-   "s": "^GDAXI",
-   "n": "DAX                           P",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "EMR",
    "n": "Emerson Electric Company",
    "sig": "obserwuj",
@@ -468,6 +446,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "^GDAXI",
+   "n": "DAX                           P",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -661,13 +650,24 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -698,17 +698,6 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
    ]
   },
   {
@@ -1002,13 +991,13 @@
    ]
   },
   {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1063,6 +1052,14 @@
     "wyraźnie nad średnią 200 sesji",
     "tu słabo: 0/1"
    ]
+  },
+  {
+   "s": "ARES",
+   "n": "Ares Management Corporation",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "HWM",
@@ -1273,8 +1270,8 @@
    "why": []
   },
   {
-   "s": "ELV",
-   "n": "Elevance Health, Inc.",
+   "s": "AEP",
+   "n": "American Electric Power Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1289,8 +1286,8 @@
    "why": []
   },
   {
-   "s": "LNT",
-   "n": "Alliant Energy Corporation",
+   "s": "GPC",
+   "n": "Genuine Parts Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1569,16 +1566,16 @@
    "why": []
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "LNT",
+   "n": "Alliant Energy Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "AEP",
-   "n": "American Electric Power Company",
+   "s": "ELV",
+   "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4164,7 +4161,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   281.488
+   281.477
   ],
   "ALL": [
    "trzymaj",
@@ -4231,8 +4228,8 @@
    276.161
   ],
   "ARES": [
-   "dokup",
-   94.842
+   "trzymaj",
+   119.463
   ],
   "ARE": [
    "sprzedaj",
@@ -4400,7 +4397,7 @@
   ],
   "CCL": [
    "sprzedaj",
-   28.4031
+   28.3932
   ],
   "CFG": [
    "trzymaj",
@@ -4748,7 +4745,7 @@
   ],
   "EXPE": [
    "trzymaj",
-   221.324
+   221.275
   ],
   "EXC": [
    "sprzedaj",
@@ -4804,7 +4801,7 @@
   ],
   "FISV": [
    "sprzedaj",
-   46.7478
+   46.7429
   ],
   "FICO": [
    "sprzedaj",
@@ -4888,7 +4885,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.576
+   275.557
   ],
   "GNRC": [
    "trzymaj",
@@ -5136,7 +5133,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   132.12
+   132.155
   ],
   "KMI": [
    "trzymaj",
@@ -5196,7 +5193,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   169.74
+   169.696
   ],
   "LLY": [
    "dokup",
@@ -5207,7 +5204,7 @@
    67.6764
   ],
   "LVS": [
-   "rozwaz",
+   "sprzedaj",
    33.561
   ],
   "LOW": [
@@ -5236,11 +5233,11 @@
   ],
   "MAA": [
    "sprzedaj",
-   113.375
+   117.355
   ],
   "MAS": [
    "trzymaj",
-   65.5974
+   73.3986
   ],
   "MCHP": [
    "trzymaj",
@@ -5272,7 +5269,7 @@
   ],
   "MGM": [
    "trzymaj",
-   31.4721
+   31.4374
   ],
   "MKC": [
    "sprzedaj",
@@ -5348,7 +5345,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.7409
+   16.731
   ],
   "NDAQ": [
    "trzymaj",
@@ -5356,7 +5353,7 @@
   ],
   "MU": [
    "sprzedaj",
-   673.794
+   673.784
   ],
   "NFLX": [
    "sprzedaj",
@@ -5608,7 +5605,7 @@
   ],
   "RCL": [
    "trzymaj",
-   292.223
+   219.998
   ],
   "REG": [
    "sprzedaj",
@@ -5696,7 +5693,7 @@
   ],
   "SNA": [
    "sprzedaj",
-   339.298
+   339.268
   ],
   "SOLV": [
    "trzymaj",
@@ -5735,8 +5732,8 @@
    147.589
   ],
   "STZ": [
-   "rozwaz",
-   109.494
+   "sprzedaj",
+   125.547
   ],
   "SW": [
    "sprzedaj",
@@ -5916,7 +5913,7 @@
   ],
   "VICI": [
    "sprzedaj",
-   23.0819
+   23.0769
   ],
   "VEEV": [
    "trzymaj",
@@ -5992,7 +5989,7 @@
   ],
   "WSM": [
    "trzymaj",
-   163.855
+   167.31
   ],
   "WELL": [
    "trzymaj",
@@ -6024,7 +6021,7 @@
   ],
   "WYNN": [
    "trzymaj",
-   70.0821
+   77.3685
   ],
   "XYL": [
    "rozwaz",
@@ -9932,7 +9929,7 @@
   "APP": "czekaj",
   "APTV": "nie",
   "APD": "obserwuj",
-  "ARES": "kup",
+  "ARES": "obserwuj",
   "AXON": "nie",
   "AWK": "uwaga",
   "AVGO": "nie",
