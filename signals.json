@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-31T15:11:15.785200Z",
+ "updated": "2026-12-31T15:16:10.182242Z",
  "top": [
-  {
-   "s": "AMT",
-   "n": "American Tower Corporation (REI",
-   "sig": "kup",
-   "score": 4.0,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień potwierdza"
-   ]
-  },
   {
    "s": "TXT.WA",
    "n": "TXT C.XWAR PLN",
@@ -185,18 +171,6 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "ILMN",
    "n": "Illumina, Inc.",
    "sig": "kup",
@@ -261,12 +235,12 @@
    "n": "PPG Industries, Inc.",
    "sig": "kup",
    "score": 2.0,
-   "wok": true,
+   "wok": false,
    "why": [
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tu słabo: 0/1",
-    "tydzień potwierdza"
+    "tydzień nie potwierdza"
    ]
   },
   {
@@ -283,6 +257,17 @@
   {
    "s": "RCL",
    "n": "Royal Caribbean Cruises Ltd.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "AMT",
+   "n": "American Tower Corporation (REI",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -712,6 +697,16 @@
    ]
   },
   {
+   "s": "MCO",
+   "n": "Moody's Corporation",
+   "sig": "obserwuj",
+   "score": 1.5,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
    "s": "CIEN",
    "n": "Ciena Corporation",
    "sig": "obserwuj",
@@ -722,13 +717,13 @@
    ]
   },
   {
-   "s": "GL",
-   "n": "Globe Life Inc.",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1055,13 +1050,13 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "GL",
+   "n": "Globe Life Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1291,8 +1286,8 @@
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1323,8 +1318,8 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1587,22 +1582,20 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SYF",
-   "n": "Synchrony Financial",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "ENT.WA",
@@ -1847,6 +1840,16 @@
   {
    "s": "MDB",
    "n": "MongoDB, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "SYF",
+   "n": "Synchrony Financial",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -4201,8 +4204,8 @@
    152.965
   ],
   "AMT": [
-   "dokup",
-   158.459
+   "trzymaj",
+   176.428
   ],
   "AKAM": [
    "rozwaz",
@@ -4398,7 +4401,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   267.102
+   266.498
   ],
   "CEG": [
    "rozwaz",
@@ -4417,7 +4420,7 @@
    51.9998
   ],
   "CHTR": [
-   "rozwaz",
+   "sprzedaj",
    165.894
   ],
   "CIEN": [
@@ -4433,8 +4436,8 @@
    103.396
   ],
   "CHD": [
-   "trzymaj",
-   105.618
+   "rozwaz",
+   92.1096
   ],
   "CLX": [
    "sprzedaj",
@@ -4526,7 +4529,7 @@
   ],
   "CRM": [
    "sprzedaj",
-   150.599
+   150.329
   ],
   "CRWD": [
    "trzymaj",
@@ -5370,7 +5373,7 @@
   ],
   "NFLX": [
    "sprzedaj",
-   60.9939
+   60.9741
   ],
   "NDSN": [
    "trzymaj",
@@ -5626,7 +5629,7 @@
   ],
   "RL": [
    "trzymaj",
-   362.721
+   362.092
   ],
   "RF": [
    "trzymaj",
@@ -5701,7 +5704,7 @@
    401.168
   ],
   "SNDK": [
-   "rozwaz",
+   "sprzedaj",
    81.2889
   ],
   "SNA": [
@@ -5785,8 +5788,8 @@
    74.6064
   ],
   "T": [
-   "dokup",
-   19.6911
+   "trzymaj",
+   21.5424
   ],
   "TEL": [
    "rozwaz",
@@ -9923,7 +9926,7 @@
   "AME": "nie",
   "AMP": "czekaj",
   "AMZN": "czekaj",
-  "AMT": "kup",
+  "AMT": "obserwuj",
   "ANET": "czekaj",
   "AON": "nie",
   "AOS": "obserwuj",
@@ -9977,7 +9980,7 @@
   "CDNS": "obserwuj",
   "CF": "obserwuj",
   "CEG": "nie",
-  "CHD": "czekaj",
+  "CHD": "uwaga",
   "CFG": "obserwuj",
   "CHRW": "obserwuj",
   "CHTR": "nie",
@@ -10187,7 +10190,7 @@
   "MCHP": "czekaj",
   "MCD": "czekaj",
   "MDLZ": "obserwuj",
-  "MCO": "czekaj",
+  "MCO": "obserwuj",
   "MCK": "czekaj",
   "MDT": "nie",
   "MET": "czekaj",
@@ -10316,7 +10319,7 @@
   "SYK": "nie",
   "SYY": "obserwuj",
   "TDG": "nie",
-  "T": "kup",
+  "T": "obserwuj",
   "TDY": "czekaj",
   "TECH": "czekaj",
   "TEL": "nie",
