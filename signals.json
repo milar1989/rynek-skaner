@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:06:14.674112Z",
+ "updated": "2026-12-31T16:11:14.955684Z",
  "top": [
   {
    "s": "AMT",
@@ -464,17 +464,6 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
    "s": "VOX.WA",
    "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
@@ -483,6 +472,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
@@ -676,8 +676,8 @@
    ]
   },
   {
-   "s": "GS",
-   "n": "Goldman Sachs Group, Inc. (The)",
+   "s": "MTB",
+   "n": "M&T Bank Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -686,13 +686,14 @@
    ]
   },
   {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "ZBH",
+   "n": "Zimmer Biomet Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -706,8 +707,8 @@
    ]
   },
   {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
+   "s": "GS",
+   "n": "Goldman Sachs Group, Inc. (The)",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1027,14 +1028,13 @@
    ]
   },
   {
-   "s": "ZBH",
-   "n": "Zimmer Biomet Holdings, Inc.",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1278,8 +1278,8 @@
    "why": []
   },
   {
-   "s": "CFG",
-   "n": "Citizens Financial Group, Inc.",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1294,8 +1294,8 @@
    "why": []
   },
   {
-   "s": "INTC",
-   "n": "Intel Corporation",
+   "s": "LNT",
+   "n": "Alliant Energy Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1566,16 +1566,16 @@
    "why": []
   },
   {
-   "s": "LNT",
-   "n": "Alliant Energy Corporation",
+   "s": "INTC",
+   "n": "Intel Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "CFG",
+   "n": "Citizens Financial Group, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4196,7 +4196,7 @@
    84.051
   ],
   "AON": [
-   "sprzedaj",
+   "rozwaz",
    306.346
   ],
   "APP": [
@@ -4404,7 +4404,7 @@
    51.9998
   ],
   "CHTR": [
-   "sprzedaj",
+   "rozwaz",
    165.894
   ],
   "CIEN": [
@@ -4509,7 +4509,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   94.1292
+   97.3269
   ],
   "CRM": [
    "sprzedaj",
@@ -5008,7 +5008,7 @@
    369.438
   ],
   "IDXX": [
-   "rozwaz",
+   "sprzedaj",
    677.16
   ],
   "ICE": [
@@ -5133,7 +5133,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   133.403
+   133.254
   ],
   "KMI": [
    "trzymaj",
@@ -5193,7 +5193,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   171.027
+   170.909
   ],
   "LLY": [
    "dokup",
@@ -5408,7 +5408,8 @@
    305.068
   ],
   "NVR": [
-   "sprzedaj"
+   "sprzedaj",
+   4583.7
   ],
   "NUE": [
    "trzymaj",
@@ -5780,7 +5781,7 @@
   ],
   "TER": [
    "trzymaj",
-   206.91
+   212.474
   ],
   "TKO": [
    "trzymaj",
