@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:26:11.811098Z",
+ "updated": "2026-12-31T20:31:16.005827Z",
  "top": [
   {
    "s": "AMT",
@@ -204,6 +204,18 @@
    ]
   },
   {
+   "s": "SHW",
+   "n": "Sherwin-Williams Company (The)",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": false,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tydzień nie potwierdza"
+   ]
+  },
+  {
    "s": "PPG",
    "n": "PPG Industries, Inc.",
    "sig": "kup",
@@ -229,8 +241,8 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -240,8 +252,8 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -460,17 +472,6 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "VOX.WA",
    "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
@@ -482,13 +483,14 @@
    ]
   },
   {
-   "s": "STE",
-   "n": "STERIS plc (Ireland)",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -662,33 +664,13 @@
    ]
   },
   {
-   "s": "CPS.WA",
-   "n": "CPS C.XWAR PLN",
+   "s": "STE",
+   "n": "STERIS plc (Ireland)",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "NWS",
-   "n": "News Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -699,6 +681,26 @@
    "wok": null,
    "why": [
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -1016,13 +1018,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "NWS",
+   "n": "News Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1066,12 +1068,14 @@
    ]
   },
   {
-   "s": "COF",
-   "n": "Capital One Financial Corporati",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
    "s": "TRMB",
@@ -1106,8 +1110,8 @@
    "why": []
   },
   {
-   "s": "SHW",
-   "n": "Sherwin-Williams Company (The)",
+   "s": "COF",
+   "n": "Capital One Financial Corporati",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1266,8 +1270,8 @@
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "STLD",
+   "n": "Steel Dynamics, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1282,8 +1286,8 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1554,16 +1558,16 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "STLD",
-   "n": "Steel Dynamics, Inc.",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4873,7 +4877,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.171
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -5537,7 +5541,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9739
+   62.9838
   ],
   "PRU": [
    "rozwaz",
@@ -5652,8 +5656,8 @@
    87.7437
   ],
   "SHW": [
-   "trzymaj",
-   324.769
+   "dokup",
+   286.961
   ],
   "SJM": [
    "trzymaj",
@@ -6144,18 +6148,8 @@
    77.0715
   ]
  },
- "nextId": 1203,
+ "nextId": 1204,
  "events": [
-  {
-   "id": 903,
-   "at": "2026-12-17T13:09:22.998423Z",
-   "s": "BNP.WA",
-   "n": "BNP C.XWAR PLN",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 165.1999969482422,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
   {
    "id": 904,
    "at": "2026-12-17T13:09:22.998423Z",
@@ -9854,6 +9848,21 @@
    "why": "poprawa",
    "p": 113.75,
    "h": "Korekta trwa (A). Strefa zakupu 97.65–99.00; kupuję dopiero po A-B-C i impulsie w górę."
+  },
+  {
+   "id": 1203,
+   "at": "2026-12-31T20:31:16.005827Z",
+   "s": "SHW",
+   "n": "Sherwin-Williams Company (The)",
+   "t": "kup",
+   "why": "korekta A-B-C + impuls",
+   "p": 332.2900085449219,
+   "h": "Sygnał KUP: korekta A-B-C w strefie 1 narzędzi i wyższy dołek i wybicie szczytu pierwszej fali (start fali 3). Dodatkowo zgodne: 2 z 4 (informacyjnie).",
+   "score": 2.5,
+   "wok": false,
+   "st": 286.96138549804687,
+   "t1": 377.7699890136719,
+   "t2": 407.99057354718457
   }
  ],
  "sig": {
@@ -10267,7 +10276,7 @@
   "SBUX": "czekaj",
   "SBAC": "obserwuj",
   "SCHW": "obserwuj",
-  "SHW": "obserwuj",
+  "SHW": "kup",
   "SJM": "czekaj",
   "SKYD": "nie",
   "SMCI": "nie",
@@ -11772,6 +11781,7 @@
   "ZS|neg": "2026-12-31T16:44:21.413970Z",
   "ZS|pos": "2026-12-31T17:01:09.479474Z",
   "EXR|neg": "2026-12-31T19:06:24.898638Z",
-  "CCEP|pos": "2026-12-31T20:06:08.785091Z"
+  "CCEP|pos": "2026-12-31T20:06:08.785091Z",
+  "SHW|kup": "2026-12-31T20:31:16.005827Z"
  }
 }
