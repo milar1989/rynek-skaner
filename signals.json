@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:21:14.149449Z",
+ "updated": "2026-12-31T13:26:09.702377Z",
  "top": [
   {
    "s": "DOC",
@@ -108,13 +108,13 @@
    ]
   },
   {
-   "s": "JKHY",
-   "n": "Jack Henry & Associates, Inc.",
+   "s": "BOS.WA",
+   "n": "BOS C.XWAR PLN",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "realny cel",
+    "wyraźnie nad średnią 200 sesji",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -192,13 +192,13 @@
    ]
   },
   {
-   "s": "BOS.WA",
-   "n": "BOS C.XWAR PLN",
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
    "sig": "kup",
    "score": 2.5,
    "wok": true,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
+    "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
@@ -351,14 +351,14 @@
    ]
   },
   {
-   "s": "DTG.DE",
-   "n": "Daimler Truck Holding AG      N",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -373,14 +373,14 @@
    ]
   },
   {
-   "s": "VRTX",
-   "n": "Vertex Pharmaceuticals Incorpor",
+   "s": "SOLV",
+   "n": "Solventum Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -505,19 +505,8 @@
    ]
   },
   {
-   "s": "SOLV",
-   "n": "Solventum Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
+   "s": "VRTX",
+   "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -527,8 +516,19 @@
    ]
   },
   {
-   "s": "GEHC",
-   "n": "GE HealthCare Technologies Inc.",
+   "s": "DTG.DE",
+   "n": "Daimler Truck Holding AG      N",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -697,8 +697,8 @@
    ]
   },
   {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -747,18 +747,18 @@
    ]
   },
   {
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "DLR",
-   "n": "Digital Realty Trust, Inc.",
+   "s": "FCX",
+   "n": "Freeport-McMoRan, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -920,13 +920,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "CF",
+   "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1061,8 +1061,8 @@
    ]
   },
   {
-   "s": "FCX",
-   "n": "Freeport-McMoRan, Inc.",
+   "s": "DLR",
+   "n": "Digital Realty Trust, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1270,8 +1270,8 @@
    "why": []
   },
   {
-   "s": "ASML",
-   "n": "ASML Holding N.V. - New York Re",
+   "s": "TRMB",
+   "n": "Trimble Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1286,8 +1286,8 @@
    "why": []
   },
   {
-   "s": "BAC",
-   "n": "Bank of America Corporation",
+   "s": "APO",
+   "n": "Apollo Global Management, Inc. ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1318,8 +1318,8 @@
    "why": []
   },
   {
-   "s": "TJX",
-   "n": "TJX Companies, Inc. (The)",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1486,14 +1486,6 @@
    "why": []
   },
   {
-   "s": "GC=F",
-   "n": "Gold Feb 27",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
    "s": "HBAN",
    "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
@@ -1574,24 +1566,24 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "TJX",
+   "n": "TJX Companies, Inc. (The)",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TRMB",
-   "n": "Trimble Inc.",
+   "s": "ASML",
+   "n": "ASML Holding N.V. - New York Re",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "APO",
-   "n": "Apollo Global Management, Inc. ",
+   "s": "BAC",
+   "n": "Bank of America Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4081,11 +4073,11 @@
   ],
   "SI=F": [
    "sprzedaj",
-   40.3524
+   39.6515
   ],
   "GC=F": [
-   "trzymaj",
-   3514.7
+   "sprzedaj",
+   3489.45
   ],
   "ABNB": [
    "trzymaj",
@@ -4177,7 +4169,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   285.555
+   285.556
   ],
   "ALL": [
    "trzymaj",
@@ -4441,7 +4433,7 @@
   ],
   "CLX": [
    "sprzedaj",
-   101.401
+   101.396
   ],
   "CI": [
    "rozwaz",
@@ -4613,7 +4605,7 @@
   ],
   "DHI": [
    "sprzedaj",
-   125.799
+   125.77
   ],
   "DHR": [
    "trzymaj",
@@ -4941,7 +4933,7 @@
   ],
   "HAS": [
    "trzymaj",
-   102.262
+   102.267
   ],
   "HCA": [
    "trzymaj",
@@ -5629,7 +5621,7 @@
   ],
   "RL": [
    "trzymaj",
-   367.186
+   367.191
   ],
   "RF": [
    "trzymaj",
@@ -5701,7 +5693,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   401.163
+   401.168
   ],
   "SNDK": [
    "sprzedaj",
@@ -5749,7 +5741,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   126.384
+   126.383
   ],
   "SW": [
    "sprzedaj",
@@ -6169,21 +6161,11 @@
   ],
   "TLT": [
    "sprzedaj",
-   78.3493
+   78.3486
   ]
  },
- "nextId": 1166,
+ "nextId": 1167,
  "events": [
-  {
-   "id": 866,
-   "at": "2026-12-16T18:17:18.984813Z",
-   "s": "BDX",
-   "n": "Becton, Dickinson and Company",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 207.47000122070312,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
   {
    "id": 867,
    "at": "2026-12-16T18:17:18.984813Z",
@@ -9869,6 +9851,16 @@
    "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
    "score": 0.0,
    "wok": null
+  },
+  {
+   "id": 1166,
+   "at": "2026-12-31T13:26:09.702377Z",
+   "s": "GC=F",
+   "n": "Gold Feb 27",
+   "t": "neg",
+   "why": "trend spadkowy",
+   "p": 3533.60009765625,
+   "h": "Trend spadkowy - niższe szczyty i dołki. Nie kupuję, dopóki nie pojawi się impuls 5 fal w górę."
   }
  ],
  "sig": {
@@ -9885,7 +9877,7 @@
   "A": "czekaj",
   "ABBV": "obserwuj",
   "AAPL": "czekaj",
-  "GC=F": "obserwuj",
+  "GC=F": "nie",
   "ACGL": "obserwuj",
   "ABT": "obserwuj",
   "ADBE": "nie",
@@ -11776,6 +11768,7 @@
   "ENT.WA|kup": "2026-12-30T00:01:16.044429Z",
   "MUV2.DE|pos": "2026-12-31T08:36:13.660881Z",
   "ABT|pos": "2026-12-30T14:31:14.273533Z",
-  "MUV2.DE|neg": "2026-12-31T00:01:14.975433Z"
+  "MUV2.DE|neg": "2026-12-31T00:01:14.975433Z",
+  "GC=F|neg": "2026-12-31T13:26:09.702377Z"
  }
 }
