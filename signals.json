@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:11:11.302533Z",
+ "updated": "2026-12-31T19:16:08.941454Z",
  "top": [
   {
    "s": "AMT",
@@ -44,19 +44,6 @@
   {
    "s": "ACN",
    "n": "Accenture plc",
-   "sig": "kup",
-   "score": 3.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "VMC",
-   "n": "Vulcan Materials Company (Holdi",
    "sig": "kup",
    "score": 3.5,
    "wok": true,
@@ -119,6 +106,18 @@
     "wyraźnie nad średnią 200 sesji",
     "realny cel",
     "tu działało 1/2",
+    "tydzień potwierdza"
+   ]
+  },
+  {
+   "s": "VMC",
+   "n": "Vulcan Materials Company (Holdi",
+   "sig": "kup",
+   "score": 2.5,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
    ]
   },
@@ -232,6 +231,19 @@
    ]
   },
   {
+   "s": "MLM",
+   "n": "Martin Marietta Materials, Inc.",
+   "sig": "kup",
+   "score": 2.0,
+   "wok": true,
+   "why": [
+    "realny cel",
+    "duże ruchy (szeroki stop)",
+    "tu słabo: 0/1",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "FDS",
    "n": "FactSet Research Systems Inc.",
    "sig": "kup",
@@ -256,17 +268,6 @@
   {
    "s": "PSA",
    "n": "Public Storage",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
-   "s": "DXCM",
-   "n": "DexCom, Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -485,13 +486,14 @@
    ]
   },
   {
-   "s": "HCA",
-   "n": "HCA Healthcare, Inc.",
+   "s": "DXCM",
+   "n": "DexCom, Inc.",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
    ]
   },
   {
@@ -675,34 +677,13 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "HCA",
+   "n": "HCA Healthcare, Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "JSW.WA",
-   "n": "JSW C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "OXY",
-   "n": "Occidental Petroleum Corporatio",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/3"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -713,6 +694,27 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "USB",
+   "n": "U.S. Bancorp",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1029,13 +1031,13 @@
    ]
   },
   {
-   "s": "USB",
-   "n": "U.S. Bancorp",
+   "s": "OXY",
+   "n": "Occidental Petroleum Corporatio",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 2/3"
    ]
   },
   {
@@ -1079,12 +1081,14 @@
    ]
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "JSW.WA",
+   "n": "JSW C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
    "s": "DCR.WA",
@@ -1279,8 +1283,8 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1311,8 +1315,8 @@
    "why": []
   },
   {
-   "s": "PLD",
-   "n": "Prologis, Inc.",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1583,22 +1587,20 @@
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "PLD",
+   "n": "Prologis, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "RF",
-   "n": "Regions Financial Corporation",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "HOOD",
@@ -1711,8 +1713,8 @@
    ]
   },
   {
-   "s": "MLM",
-   "n": "Martin Marietta Materials, Inc.",
+   "s": "CRI.WA",
+   "n": "CRI C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -1841,8 +1843,8 @@
    ]
   },
   {
-   "s": "CRI.WA",
-   "n": "CRI C.XWAR PLN",
+   "s": "RF",
+   "n": "Regions Financial Corporation",
    "sig": "obserwuj",
    "score": 0.0,
    "wok": null,
@@ -4358,7 +4360,7 @@
   ],
   "BXP": [
    "trzymaj",
-   60.1277
+   59.6673
   ],
   "C": [
    "trzymaj",
@@ -4518,7 +4520,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   94.1292
+   96.921
   ],
   "CRM": [
    "sprzedaj",
@@ -4894,7 +4896,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.18
+   275.171
   ],
   "GNRC": [
    "trzymaj",
@@ -4990,7 +4992,7 @@
   ],
   "HST": [
    "trzymaj",
-   23.1759
+   23.1611
   ],
   "HSY": [
    "rozwaz",
@@ -5050,7 +5052,7 @@
   ],
   "INVH": [
    "sprzedaj",
-   26.6954
+   26.6854
   ],
   "IQV": [
    "trzymaj",
@@ -5138,7 +5140,7 @@
   ],
   "KIM": [
    "trzymaj",
-   23.8392
+   24.1659
   ],
   "KLAC": [
    "sprzedaj",
@@ -5242,7 +5244,7 @@
   ],
   "MAA": [
    "sprzedaj",
-   113.375
+   117.191
   ],
   "MAS": [
    "trzymaj",
@@ -5289,8 +5291,8 @@
    42.0354
   ],
   "MLM": [
-   "trzymaj",
-   522.888
+   "dokup",
+   460.271
   ],
   "MMM": [
    "trzymaj",
@@ -5362,7 +5364,7 @@
   ],
   "MU": [
    "sprzedaj",
-   671.022
+   670.576
   ],
   "NFLX": [
    "sprzedaj",
@@ -5509,7 +5511,7 @@
    90.1989
   ],
   "PEP": [
-   "rozwaz",
+   "sprzedaj",
    131.116
   ],
   "PFE": [
@@ -5558,7 +5560,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9838
+   62.9739
   ],
   "PRU": [
    "rozwaz",
@@ -5922,7 +5924,7 @@
   ],
   "VICI": [
    "sprzedaj",
-   22.9878
+   22.9779
   ],
   "VEEV": [
    "trzymaj",
@@ -10196,7 +10198,7 @@
   "META": "czekaj",
   "MGM": "obserwuj",
   "MKC": "nie",
-  "MLM": "obserwuj",
+  "MLM": "kup",
   "MNST": "obserwuj",
   "MMM": "czekaj",
   "MOS": "nie",
