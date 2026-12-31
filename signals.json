@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:01:09.479474Z",
+ "updated": "2026-12-31T17:06:15.912986Z",
  "top": [
   {
    "s": "AMT",
@@ -194,18 +194,6 @@
    ]
   },
   {
-   "s": "FDS",
-   "n": "FactSet Research Systems Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "LLY",
    "n": "Eli Lilly and Company",
    "sig": "kup",
@@ -231,8 +219,8 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "FDS",
+   "n": "FactSet Research Systems Inc.",
    "sig": "kup",
    "score": 1.5,
    "wok": true,
@@ -242,14 +230,14 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
+    "tydzień potwierdza"
    ]
   },
   {
@@ -451,17 +439,6 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "EMR",
    "n": "Emerson Electric Company",
    "sig": "obserwuj",
@@ -470,6 +447,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "MRSH",
+   "n": "Marsh",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -663,13 +651,24 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Holdings Corporation",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
    ]
   },
   {
@@ -704,14 +703,13 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1005,13 +1003,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "SYY",
+   "n": "Sysco Holdings Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1275,8 +1273,8 @@
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1291,8 +1289,8 @@
    "why": []
   },
   {
-   "s": "AEP",
-   "n": "American Electric Power Company",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1571,16 +1569,16 @@
    "why": []
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "AEP",
+   "n": "American Electric Power Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4402,7 +4400,7 @@
   ],
   "CCL": [
    "sprzedaj",
-   28.4823
+   28.4725
   ],
   "CFG": [
    "trzymaj",
@@ -4514,7 +4512,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   94.1292
+   97.0893
   ],
   "CRM": [
    "sprzedaj",
@@ -4806,11 +4804,11 @@
   ],
   "FISV": [
    "sprzedaj",
-   46.8567
+   46.7874
   ],
   "FICO": [
    "sprzedaj",
-   588.159
+   588.041
   ],
   "FIS": [
    "rozwaz",
@@ -5198,7 +5196,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   170.082
+   170.072
   ],
   "LLY": [
    "dokup",
@@ -5238,11 +5236,11 @@
   ],
   "MAA": [
    "sprzedaj",
-   117.434
+   117.404
   ],
   "MAS": [
    "trzymaj",
-   73.6263
+   73.5669
   ],
   "MCHP": [
    "trzymaj",
@@ -5994,7 +5992,7 @@
   ],
   "WSM": [
    "trzymaj",
-   167.884
+   163.855
   ],
   "WELL": [
    "trzymaj",
@@ -6026,7 +6024,7 @@
   ],
   "WYNN": [
    "trzymaj",
-   77.5962
+   77.5863
   ],
   "XYL": [
    "rozwaz",
