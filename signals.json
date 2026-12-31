@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:06:15.912986Z",
+ "updated": "2026-12-31T17:11:10.567406Z",
  "top": [
   {
    "s": "AMT",
@@ -439,17 +439,6 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
    "s": "MRSH",
    "n": "Marsh",
    "sig": "obserwuj",
@@ -458,6 +447,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
@@ -561,16 +561,6 @@
    ]
   },
   {
-   "s": "VMRK",
-   "n": "Vivmark Residential",
-   "sig": "obserwuj",
-   "score": 1.5,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji"
-   ]
-  },
-  {
    "s": "VWCE.DE",
    "n": "Vanguard FTSE All-World U.ETF R",
    "sig": "obserwuj",
@@ -651,24 +641,23 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "TPL",
+   "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "SYY",
+   "n": "Sysco Holdings Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -713,13 +702,14 @@
    ]
   },
   {
-   "s": "TPL",
-   "n": "Texas Pacific Land Corporation",
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -1003,13 +993,13 @@
    ]
   },
   {
-   "s": "SYY",
-   "n": "Sysco Holdings Corporation",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1281,16 +1271,16 @@
    "why": []
   },
   {
-   "s": "LNT",
-   "n": "Alliant Energy Corporation",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "AEP",
+   "n": "American Electric Power Company",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1569,16 +1559,16 @@
    "why": []
   },
   {
-   "s": "AEP",
-   "n": "American Electric Power Company",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "LNT",
+   "n": "Alliant Energy Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4367,7 +4357,7 @@
    257.677
   ],
   "CBRE": [
-   "rozwaz",
+   "sprzedaj",
    127.453
   ],
   "CASY": [
@@ -4399,8 +4389,8 @@
    126.492
   ],
   "CCL": [
-   "sprzedaj",
-   28.4725
+   "rozwaz",
+   26.2251
   ],
   "CFG": [
    "trzymaj",
@@ -4427,8 +4417,8 @@
    105.584
   ],
   "CLX": [
-   "sprzedaj",
-   100.208
+   "rozwaz",
+   78.3288
   ],
   "CI": [
    "rozwaz",
@@ -4512,7 +4502,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   97.0893
+   94.1292
   ],
   "CRM": [
    "sprzedaj",
@@ -4804,11 +4794,11 @@
   ],
   "FISV": [
    "sprzedaj",
-   46.7874
+   46.7627
   ],
   "FICO": [
    "sprzedaj",
-   588.041
+   587.783
   ],
   "FIS": [
    "rozwaz",
@@ -5011,7 +5001,7 @@
    369.438
   ],
   "IDXX": [
-   "sprzedaj",
+   "rozwaz",
    677.16
   ],
   "ICE": [
@@ -5044,7 +5034,7 @@
   ],
   "INVH": [
    "sprzedaj",
-   26.7201
+   26.5419
   ],
   "IQV": [
    "trzymaj",
@@ -5136,7 +5126,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   132.309
+   131.323
   ],
   "KMI": [
    "trzymaj",
@@ -5196,7 +5186,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   170.072
+   169.864
   ],
   "LLY": [
    "dokup",
@@ -5207,7 +5197,7 @@
    67.6764
   ],
   "LVS": [
-   "rozwaz",
+   "sprzedaj",
    33.561
   ],
   "LOW": [
@@ -5236,11 +5226,11 @@
   ],
   "MAA": [
    "sprzedaj",
-   117.404
+   117.374
   ],
   "MAS": [
    "trzymaj",
-   73.5669
+   65.5974
   ],
   "MCHP": [
    "trzymaj",
@@ -5448,7 +5438,7 @@
   ],
   "O": [
    "trzymaj",
-   57.5487
+   56.8953
   ],
   "OMC": [
    "trzymaj",
@@ -5608,7 +5598,7 @@
   ],
   "RCL": [
    "trzymaj",
-   292.847
+   292.545
   ],
   "REG": [
    "sprzedaj",
@@ -5736,7 +5726,7 @@
   ],
   "STZ": [
    "sprzedaj",
-   125.631
+   125.611
   ],
   "SW": [
    "sprzedaj",
@@ -5939,7 +5929,7 @@
    296.01
   ],
   "VMRK": [
-   "trzymaj",
+   "rozwaz",
    61.8156
   ],
   "VRT": [
@@ -5992,7 +5982,7 @@
   ],
   "WSM": [
    "trzymaj",
-   163.855
+   167.845
   ],
   "WELL": [
    "trzymaj",
@@ -6024,7 +6014,7 @@
   ],
   "WYNN": [
    "trzymaj",
-   77.5863
+   70.0821
   ],
   "XYL": [
    "rozwaz",
@@ -6032,7 +6022,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.486
+   70.4286
   ],
   "WFC": [
    "trzymaj",
@@ -6159,20 +6149,8 @@
    77.2795
   ]
  },
- "nextId": 1195,
+ "nextId": 1196,
  "events": [
-  {
-   "id": 895,
-   "at": "2026-12-17T00:20:04.462320Z",
-   "s": "EIX",
-   "n": "Edison International",
-   "t": "pos",
-   "why": "poprawa",
-   "p": 62.540000915527344,
-   "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
-   "score": 0.5,
-   "wok": null
-  },
   {
    "id": 896,
    "at": "2026-12-17T00:20:04.462320Z",
@@ -9879,6 +9857,16 @@
    "why": "poprawa",
    "p": 297.8699951171875,
    "h": "Trwa wzrost - nie gonię ceny. Okazja pojawi się po korekcie trójfalowej do strefy 247.71–247.71."
+  },
+  {
+   "id": 1195,
+   "at": "2026-12-31T17:11:10.567406Z",
+   "s": "VMRK",
+   "n": "Vivmark Residential",
+   "t": "neg",
+   "why": "scenariusz zanegowany",
+   "p": 66.3010025024414,
+   "h": "Cena poniżej 66.31 (zasięg 1.618 fali A (korekta płaska nieregularna)) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
   }
  ],
  "sig": {
@@ -10358,7 +10346,7 @@
   "VICI": "nie",
   "VLTO": "czekaj",
   "VMC": "kup",
-  "VMRK": "obserwuj",
+  "VMRK": "nie",
   "VRSK": "nie",
   "VLO": "czekaj",
   "VRSN": "czekaj",
@@ -11316,7 +11304,7 @@
   "STT|neg": "2026-11-17T20:03:51.422646Z",
   "TXN|kup": "2026-11-19T17:38:27.262817Z",
   "VMC|kup": "2026-12-31T14:31:12.520452Z",
-  "VMRK|neg": "2026-12-23T02:49:38.015960Z",
+  "VMRK|neg": "2026-12-31T17:11:10.567406Z",
   "DAT.WA|pos": "2026-12-31T08:36:13.660881Z",
   "ENT.WA|neg": "2026-12-28T09:21:16.528347Z",
   "GPP.WA|pos": "2026-12-03T11:51:27.575593Z",
