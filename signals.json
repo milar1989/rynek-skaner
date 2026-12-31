@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:31:08.648681Z",
+ "updated": "2026-12-31T19:36:12.063955Z",
  "top": [
   {
    "s": "AMT",
@@ -268,6 +268,17 @@
    ]
   },
   {
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "PSA",
    "n": "Public Storage",
    "sig": "obserwuj",
@@ -477,17 +488,6 @@
    ]
   },
   {
-   "s": "CNC",
-   "n": "Centene Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "VRTX",
    "n": "Vertex Pharmaceuticals Incorpor",
    "sig": "obserwuj",
@@ -499,13 +499,14 @@
    ]
   },
   {
-   "s": "DNP.WA",
-   "n": "DNP C.XWAR PLN",
+   "s": "CNC",
+   "n": "Centene Corporation",
    "sig": "obserwuj",
-   "score": 1.5,
+   "score": 2.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji"
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -669,8 +670,8 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -689,23 +690,13 @@
    ]
   },
   {
-   "s": "AIG",
-   "n": "American International Group, I",
+   "s": "DNP.WA",
+   "n": "DNP C.XWAR PLN",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "CF",
-   "n": "CF Industries Holdings, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -716,6 +707,16 @@
    "wok": null,
    "why": [
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/2"
    ]
   },
   {
@@ -1053,13 +1054,13 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "AIG",
+   "n": "American International Group, I",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1093,12 +1094,14 @@
    ]
   },
   {
-   "s": "ECHO",
-   "n": "EchoStar Corporation",
+   "s": "CF",
+   "n": "CF Industries Holdings, Inc.",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/2"
+   ]
   },
   {
    "s": "COF",
@@ -1285,8 +1288,8 @@
    "why": []
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "ECHO",
+   "n": "EchoStar Corporation",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1317,8 +1320,8 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1589,22 +1592,20 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "HOOD",
-   "n": "Robinhood Markets, Inc.",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/2"
-   ]
+   "why": []
   },
   {
    "s": "SYF",
@@ -1844,6 +1845,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "HOOD",
+   "n": "Robinhood Markets, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/2"
    ]
   }
  ],
@@ -4354,7 +4365,7 @@
   ],
   "BXP": [
    "trzymaj",
-   59.6673
+   60.0435
   ],
   "C": [
    "trzymaj",
@@ -4369,7 +4380,7 @@
    257.677
   ],
   "CBRE": [
-   "sprzedaj",
+   "rozwaz",
    127.453
   ],
   "CASY": [
@@ -4437,7 +4448,7 @@
    240.322
   ],
   "CINF": [
-   "trzymaj",
+   "dokup",
    169.3
   ],
   "CMCSA": [
@@ -4857,7 +4868,7 @@
    60.9048
   ],
   "GEHC": [
-   "sprzedaj",
+   "trzymaj",
    74.3094
   ],
   "GEN": [
@@ -4890,7 +4901,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.171
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -5554,7 +5565,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9739
+   62.9838
   ],
   "PRU": [
    "rozwaz",
@@ -5614,7 +5625,7 @@
   ],
   "REG": [
    "sprzedaj",
-   71.1612
+   71.1414
   ],
   "RL": [
    "trzymaj",
@@ -5722,7 +5733,7 @@
   ],
   "STE": [
    "trzymaj",
-   242.58
+   242.57
   ],
   "SPGI": [
    "trzymaj",
@@ -6158,7 +6169,7 @@
   ],
   "TLT": [
    "sprzedaj",
-   77.1408
+   77.1309
   ]
  },
  "nextId": 1202,
@@ -9981,7 +9992,7 @@
   "CHTR": "nie",
   "CIEN": "obserwuj",
   "CI": "nie",
-  "CINF": "obserwuj",
+  "CINF": "kup",
   "CL": "czekaj",
   "CLX": "nie",
   "CMCSA": "czekaj",
@@ -10087,7 +10098,7 @@
   "FTV": "czekaj",
   "GDDY": "uwaga",
   "GD": "czekaj",
-  "GEHC": "nie",
+  "GEHC": "obserwuj",
   "GEV": "obserwuj",
   "GEN": "czekaj",
   "GE": "obserwuj",
