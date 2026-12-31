@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:41:15.845786Z",
+ "updated": "2026-12-31T17:46:14.879259Z",
  "top": [
   {
    "s": "AMT",
@@ -39,20 +39,6 @@
     "realny cel",
     "duże ruchy (szeroki stop)",
     "tydzień potwierdza"
-   ]
-  },
-  {
-   "s": "ABT",
-   "n": "Abbott Laboratories",
-   "sig": "kup",
-   "score": 4.0,
-   "wok": false,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu działało 1/1",
-    "tydzień nie potwierdza"
    ]
   },
   {
@@ -193,19 +179,6 @@
    ]
   },
   {
-   "s": "PPG",
-   "n": "PPG Industries, Inc.",
-   "sig": "kup",
-   "score": 2.0,
-   "wok": false,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tu słabo: 0/1",
-    "tydzień nie potwierdza"
-   ]
-  },
-  {
    "s": "FDS",
    "n": "FactSet Research Systems Inc.",
    "sig": "kup",
@@ -228,8 +201,8 @@
    ]
   },
   {
-   "s": "MDLZ",
-   "n": "Mondelez International, Inc.",
+   "s": "KDP",
+   "n": "Keurig Dr Pepper Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -239,19 +212,8 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "CVX",
-   "n": "Chevron Corporation",
+   "s": "SPGI",
+   "n": "S&P Global Inc.",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -261,8 +223,8 @@
    ]
   },
   {
-   "s": "KDP",
-   "n": "Keurig Dr Pepper Inc.",
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -382,8 +344,8 @@
    ]
   },
   {
-   "s": "SPGI",
-   "n": "S&P Global Inc.",
+   "s": "CVX",
+   "n": "Chevron Corporation",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -459,8 +421,8 @@
    ]
   },
   {
-   "s": "VTRS",
-   "n": "Viatris Inc.",
+   "s": "VTR",
+   "n": "Ventas, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -509,8 +471,8 @@
    ]
   },
   {
-   "s": "UHS",
-   "n": "Universal Health Services, Inc.",
+   "s": "KR",
+   "n": "Kroger Company (The)",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -629,8 +591,8 @@
    ]
   },
   {
-   "s": "KR",
-   "n": "Kroger Company (The)",
+   "s": "UHS",
+   "n": "Universal Health Services, Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
@@ -639,13 +601,34 @@
    ]
   },
   {
-   "s": "VTR",
-   "n": "Ventas, Inc.",
+   "s": "VTRS",
+   "n": "Viatris Inc.",
    "sig": "obserwuj",
    "score": 1.5,
    "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji"
+   ]
+  },
+  {
+   "s": "DTE.DE",
+   "n": "DEUTSCHE TELEKOM AG           N",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
+   ]
+  },
+  {
+   "s": "APT.WA",
+   "n": "APT C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/3"
    ]
   },
   {
@@ -710,14 +693,13 @@
    ]
   },
   {
-   "s": "DTE.DE",
-   "n": "DEUTSCHE TELEKOM AG           N",
+   "s": "MDLZ",
+   "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/1"
    ]
   },
   {
@@ -991,16 +973,6 @@
    ]
   },
   {
-   "s": "APT.WA",
-   "n": "APT C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 2/3"
-   ]
-  },
-  {
    "s": "TPL",
    "n": "Texas Pacific Land Corporation",
    "sig": "obserwuj",
@@ -1051,6 +1023,14 @@
    "why": [
     "tu działało 1/2"
    ]
+  },
+  {
+   "s": "GPC",
+   "n": "Genuine Parts Company",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "ARES",
@@ -1277,16 +1257,8 @@
    "why": []
   },
   {
-   "s": "PNC",
-   "n": "PNC Financial Services Group, I",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
-   "s": "NI",
-   "n": "NiSource Inc",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1565,14 +1537,6 @@
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
-   "sig": "obserwuj",
-   "score": 0.5,
-   "wok": null,
-   "why": []
-  },
-  {
    "s": "ELV",
    "n": "Elevance Health, Inc.",
    "sig": "obserwuj",
@@ -1581,12 +1545,22 @@
    "why": []
   },
   {
-   "s": "GPC",
-   "n": "Genuine Parts Company",
+   "s": "NI",
+   "n": "NiSource Inc",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
+  },
+  {
+   "s": "PPG",
+   "n": "PPG Industries, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
+   ]
   },
   {
    "s": "LHX",
@@ -4091,8 +4065,8 @@
    273.022
   ],
   "ABT": [
-   "dokup",
-   81.1503
+   "rozwaz",
+   99.396
   ],
   "ACGL": [
    "trzymaj",
@@ -4168,7 +4142,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   152.925
+   280.606
   ],
   "ALL": [
    "trzymaj",
@@ -4312,7 +4286,7 @@
   ],
   "BKNG": [
    "sprzedaj",
-   143.105
+   142.946
   ],
   "BF-B": [
    "trzymaj",
@@ -4356,7 +4330,7 @@
   ],
   "BXP": [
    "trzymaj",
-   60.3009
+   60.2266
   ],
   "C": [
    "trzymaj",
@@ -4392,7 +4366,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   260.123
+   263.737
   ],
   "CEG": [
    "rozwaz",
@@ -4404,7 +4378,7 @@
   ],
   "CCL": [
    "sprzedaj",
-   28.309
+   28.2893
   ],
   "CFG": [
    "trzymaj",
@@ -4416,7 +4390,7 @@
   ],
   "CIEN": [
    "trzymaj",
-   249.896
+   249.129
   ],
   "CHRW": [
    "trzymaj",
@@ -4468,7 +4442,7 @@
   ],
   "COHR": [
    "trzymaj",
-   236.055
+   235.392
   ],
   "CMI": [
    "sprzedaj",
@@ -4604,7 +4578,7 @@
   ],
   "DHI": [
    "sprzedaj",
-   123.77
+   123.726
   ],
   "DHR": [
    "trzymaj",
@@ -4752,7 +4726,7 @@
   ],
   "EXPE": [
    "trzymaj",
-   220.893
+   220.423
   ],
   "EXC": [
    "sprzedaj",
@@ -4812,7 +4786,7 @@
   ],
   "FICO": [
    "sprzedaj",
-   585.545
+   580.189
   ],
   "FIS": [
    "rozwaz",
@@ -4876,7 +4850,7 @@
   ],
   "GE": [
    "trzymaj",
-   335.64
+   335.57
   ],
   "GEV": [
    "trzymaj",
@@ -4892,7 +4866,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.418
+   275.18
   ],
   "GNRC": [
    "trzymaj",
@@ -4903,8 +4877,8 @@
    77.5269
   ],
   "GOOG": [
-   "rozwaz",
-   253.267
+   "sprzedaj",
+   271.928
   ],
   "GLW": [
    "trzymaj",
@@ -4951,8 +4925,8 @@
    120.8
   ],
   "HD": [
-   "sprzedaj",
-   313.929
+   "rozwaz",
+   274.378
   ],
   "HII": [
    "trzymaj",
@@ -5008,7 +4982,7 @@
   ],
   "IBKR": [
    "sprzedaj",
-   74.2797
+   76.7151
   ],
   "HUM": [
    "trzymaj",
@@ -5084,15 +5058,15 @@
   ],
   "J": [
    "trzymaj",
-   139.937
+   139.842
   ],
   "IFF": [
    "trzymaj",
-   76.5369
+   71.3889
   ],
   "JBL": [
    "sprzedaj",
-   281.997
+   281.358
   ],
   "JBHT": [
    "trzymaj",
@@ -5112,7 +5086,7 @@
   ],
   "KEYS": [
    "sprzedaj",
-   291.877
+   291.441
   ],
   "KHC": [
    "sprzedaj",
@@ -5140,7 +5114,7 @@
   ],
   "KLAC": [
    "sprzedaj",
-   131.591
+   131.393
   ],
   "KMI": [
    "trzymaj",
@@ -5148,7 +5122,7 @@
   ],
   "KMB": [
    "sprzedaj",
-   97.9209
+   97.8318
   ],
   "L": [
    "trzymaj",
@@ -5180,7 +5154,7 @@
   ],
   "LII": [
    "sprzedaj",
-   318.78
+   323.76
   ],
   "LITE": [
    "trzymaj",
@@ -5200,7 +5174,7 @@
   ],
   "LRCX": [
    "sprzedaj",
-   169.181
+   168.904
   ],
   "LLY": [
    "dokup",
@@ -5216,7 +5190,7 @@
   ],
   "LOW": [
    "trzymaj",
-   208.553
+   208.395
   ],
   "LYV": [
    "trzymaj",
@@ -5244,7 +5218,7 @@
   ],
   "MAS": [
    "trzymaj",
-   65.5974
+   73.1239
   ],
   "MCHP": [
    "trzymaj",
@@ -5352,7 +5326,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.6914
+   16.6864
   ],
   "NDAQ": [
    "trzymaj",
@@ -5360,7 +5334,7 @@
   ],
   "MU": [
    "sprzedaj",
-   671.497
+   671.158
   ],
   "NFLX": [
    "sprzedaj",
@@ -5432,7 +5406,7 @@
   ],
   "NWSA": [
    "trzymaj",
-   25.0371
+   25.7351
   ],
   "NXPI": [
    "trzymaj",
@@ -5464,11 +5438,11 @@
   ],
   "ORCL": [
    "sprzedaj",
-   108.573
+   108.406
   ],
   "OTIS": [
    "sprzedaj",
-   67.6665
+   66.8943
   ],
   "P": [
    "trzymaj",
@@ -5563,8 +5537,8 @@
    101.594
   ],
   "PPG": [
-   "dokup",
-   95.0994
+   "trzymaj",
+   110.088
   ],
   "PSA": [
    "trzymaj",
@@ -5612,7 +5586,7 @@
   ],
   "RCL": [
    "trzymaj",
-   291.684
+   291.496
   ],
   "REG": [
    "sprzedaj",
@@ -5692,7 +5666,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   400.277
+   399.5
   ],
   "SNDK": [
    "sprzedaj",
@@ -5739,8 +5713,8 @@
    147.589
   ],
   "STZ": [
-   "sprzedaj",
-   125.547
+   "rozwaz",
+   109.494
   ],
   "SW": [
    "sprzedaj",
@@ -5788,7 +5762,7 @@
   ],
   "TER": [
    "trzymaj",
-   210.098
+   209.771
   ],
   "TKO": [
    "trzymaj",
@@ -5808,7 +5782,7 @@
   ],
   "TGT": [
    "trzymaj",
-   153.945
+   153.594
   ],
   "TJX": [
    "trzymaj",
@@ -5888,7 +5862,7 @@
   ],
   "UDR": [
    "sprzedaj",
-   36.9616
+   36.9567
   ],
   "UHS": [
    "trzymaj",
@@ -5920,7 +5894,7 @@
   ],
   "VICI": [
    "sprzedaj",
-   23.067
+   23.0571
   ],
   "VEEV": [
    "trzymaj",
@@ -5956,7 +5930,7 @@
   ],
   "VRTX": [
    "trzymaj",
-   505.573
+   505.524
   ],
   "VST": [
    "trzymaj",
@@ -5996,7 +5970,7 @@
   ],
   "WSM": [
    "trzymaj",
-   163.855
+   166.988
   ],
   "WELL": [
    "trzymaj",
@@ -6028,7 +6002,7 @@
   ],
   "WYNN": [
    "trzymaj",
-   77.22
+   77.1606
   ],
   "XYL": [
    "rozwaz",
@@ -6036,7 +6010,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   68.7258
+   70.1019
   ],
   "WFC": [
    "trzymaj",
@@ -6128,7 +6102,7 @@
   ],
   "IWM": [
    "trzymaj",
-   255.667
+   255.534
   ],
   "GLD": [
    "sprzedaj",
@@ -9894,7 +9868,7 @@
   "AAPL": "czekaj",
   "GC=F": "nie",
   "ACGL": "obserwuj",
-  "ABT": "kup",
+  "ABT": "nie",
   "ADBE": "nie",
   "ACN": "kup",
   "ADI": "obserwuj",
@@ -10257,10 +10231,10 @@
   "PLTR": "czekaj",
   "PLD": "obserwuj",
   "PM": "czekaj",
-  "PNC": "obserwuj",
+  "PNC": "czekaj",
   "PNR": "nie",
   "PODD": "nie",
-  "PPG": "kup",
+  "PPG": "obserwuj",
   "PNW": "czekaj",
   "PRU": "uwaga",
   "PPL": "nie",
