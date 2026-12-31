@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:46:14.170726Z",
+ "updated": "2026-12-31T19:51:11.817329Z",
  "top": [
   {
    "s": "AMT",
@@ -243,6 +243,17 @@
    ]
   },
   {
+   "s": "CINF",
+   "n": "Cincinnati Financial Corporatio",
+   "sig": "kup",
+   "score": 1.5,
+   "wok": true,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tydzień potwierdza"
+   ]
+  },
+  {
    "s": "FDS",
    "n": "FactSet Research Systems Inc.",
    "sig": "kup",
@@ -254,14 +265,14 @@
    ]
   },
   {
-   "s": "CINF",
-   "n": "Cincinnati Financial Corporatio",
-   "sig": "kup",
-   "score": 1.5,
-   "wok": true,
+   "s": "CNC",
+   "n": "Centene Corporation",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
    "why": [
     "wyraźnie nad średnią 200 sesji",
-    "tydzień potwierdza"
+    "tu działało 1/1"
    ]
   },
   {
@@ -485,17 +496,6 @@
    ]
   },
   {
-   "s": "CNC",
-   "n": "Centene Corporation",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "STE",
    "n": "STERIS plc (Ireland)",
    "sig": "obserwuj",
@@ -676,33 +676,13 @@
    ]
   },
   {
-   "s": "NWS",
-   "n": "News Corporation",
+   "s": "GEHC",
+   "n": "GE HealthCare Technologies Inc.",
    "sig": "obserwuj",
-   "score": 1.0,
+   "score": 1.5,
    "wok": null,
    "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "AIG",
-   "n": "American International Group, I",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/2"
+    "wyraźnie nad średnią 200 sesji"
    ]
   },
   {
@@ -713,6 +693,26 @@
    "wok": null,
    "why": [
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 2/2"
+   ]
+  },
+  {
+   "s": "NWS",
+   "n": "News Corporation",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "tu działało 1/1"
    ]
   },
   {
@@ -1040,13 +1040,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1080,12 +1080,14 @@
    ]
   },
   {
-   "s": "HBAN",
-   "n": "Huntington Bancshares Incorpora",
+   "s": "AIG",
+   "n": "American International Group, I",
    "sig": "obserwuj",
-   "score": 0.5,
+   "score": 1.0,
    "wok": null,
-   "why": []
+   "why": [
+    "tu działało 1/1"
+   ]
   },
   {
    "s": "COF",
@@ -1280,8 +1282,8 @@
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "HBAN",
+   "n": "Huntington Bancshares Incorpora",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1304,8 +1306,8 @@
    "why": []
   },
   {
-   "s": "BG",
-   "n": "Bunge Limited",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1576,22 +1578,20 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "BG",
+   "n": "Bunge Limited",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "MLM",
-   "n": "Martin Marietta Materials, Inc.",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
-   "score": 0.0,
+   "score": 0.5,
    "wok": null,
-   "why": [
-    "tu słabo: 0/1"
-   ]
+   "why": []
   },
   {
    "s": "SYF",
@@ -1841,6 +1841,16 @@
    "wok": null,
    "why": [
     "tu słabo: 0/2"
+   ]
+  },
+  {
+   "s": "MLM",
+   "n": "Martin Marietta Materials, Inc.",
+   "sig": "obserwuj",
+   "score": 0.0,
+   "wok": null,
+   "why": [
+    "tu słabo: 0/1"
    ]
   }
  ],
@@ -4406,7 +4416,7 @@
    51.9998
   ],
   "CHTR": [
-   "rozwaz",
+   "sprzedaj",
    165.894
   ],
   "CIEN": [
@@ -4719,7 +4729,7 @@
   ],
   "ESS": [
    "trzymaj",
-   268.597
+   268.567
   ],
   "ES": [
    "trzymaj",
@@ -4854,7 +4864,7 @@
    60.9048
   ],
   "GEHC": [
-   "sprzedaj",
+   "trzymaj",
    74.3094
   ],
   "GEN": [
@@ -4887,7 +4897,7 @@
   ],
   "GOOGL": [
    "sprzedaj",
-   275.18
+   275.171
   ],
   "GNRC": [
    "trzymaj",
@@ -5010,7 +5020,7 @@
    369.438
   ],
   "IDXX": [
-   "sprzedaj",
+   "rozwaz",
    677.16
   ],
   "ICE": [
@@ -5131,7 +5141,7 @@
   ],
   "KIM": [
    "trzymaj",
-   24.156
+   23.8392
   ],
   "KLAC": [
    "sprzedaj",
@@ -5355,7 +5365,7 @@
   ],
   "MU": [
    "sprzedaj",
-   670.112
+   670.089
   ],
   "NFLX": [
    "sprzedaj",
@@ -5447,7 +5457,7 @@
   ],
   "O": [
    "trzymaj",
-   57.2517
+   56.8953
   ],
   "OMC": [
    "trzymaj",
@@ -5551,7 +5561,7 @@
   ],
   "PNR": [
    "sprzedaj",
-   62.9838
+   62.9739
   ],
   "PRU": [
    "rozwaz",
@@ -5611,7 +5621,7 @@
   ],
   "REG": [
    "sprzedaj",
-   71.0919
+   69.6762
   ],
   "RL": [
    "trzymaj",
@@ -5883,7 +5893,7 @@
   ],
   "UDR": [
    "sprzedaj",
-   36.9518
+   36.927
   ],
   "UHS": [
    "trzymaj",
@@ -6155,7 +6165,7 @@
   ],
   "TLT": [
    "sprzedaj",
-   75.6657
+   77.0715
   ]
  },
  "nextId": 1202,
@@ -10084,7 +10094,7 @@
   "FTV": "czekaj",
   "GDDY": "uwaga",
   "GD": "czekaj",
-  "GEHC": "nie",
+  "GEHC": "obserwuj",
   "GEV": "obserwuj",
   "GEN": "czekaj",
   "GE": "obserwuj",
