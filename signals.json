@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:46:12.153577Z",
+ "updated": "2026-12-31T16:51:12.253406Z",
  "top": [
   {
    "s": "AMT",
@@ -194,18 +194,6 @@
    ]
   },
   {
-   "s": "JKHY",
-   "n": "Jack Henry & Associates, Inc.",
-   "sig": "kup",
-   "score": 2.5,
-   "wok": true,
-   "why": [
-    "realny cel",
-    "duże ruchy (szeroki stop)",
-    "tydzień potwierdza"
-   ]
-  },
-  {
    "s": "LLY",
    "n": "Eli Lilly and Company",
    "sig": "kup",
@@ -253,17 +241,6 @@
    ]
   },
   {
-   "s": "URI",
-   "n": "United Rentals, Inc.",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 3/3"
-   ]
-  },
-  {
    "s": "MDLZ",
    "n": "Mondelez International, Inc.",
    "sig": "obserwuj",
@@ -272,6 +249,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "URI",
+   "n": "United Rentals, Inc.",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 3/3"
    ]
   },
   {
@@ -462,17 +450,6 @@
    ]
   },
   {
-   "s": "EMR",
-   "n": "Emerson Electric Company",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 2/2"
-   ]
-  },
-  {
    "s": "MRSH",
    "n": "Marsh",
    "sig": "obserwuj",
@@ -481,6 +458,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "EMR",
+   "n": "Emerson Electric Company",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 2/2"
    ]
   },
   {
@@ -674,13 +662,24 @@
    ]
   },
   {
-   "s": "ROST",
-   "n": "Ross Stores, Inc.",
+   "s": "SYY",
+   "n": "Sysco Holdings Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/2"
+    "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "ACGL",
+   "n": "Arch Capital Group Ltd.",
+   "sig": "obserwuj",
+   "score": 1.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu słabo: 0/1"
    ]
   },
   {
@@ -696,16 +695,6 @@
   {
    "s": "MTB",
    "n": "M&T Bank Corporation",
-   "sig": "obserwuj",
-   "score": 1.0,
-   "wok": null,
-   "why": [
-    "tu działało 1/1"
-   ]
-  },
-  {
-   "s": "SYY",
-   "n": "Sysco Holdings Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
@@ -1015,14 +1004,13 @@
    ]
   },
   {
-   "s": "ACGL",
-   "n": "Arch Capital Group Ltd.",
+   "s": "ROST",
+   "n": "Ross Stores, Inc.",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu słabo: 0/1"
+    "tu działało 1/2"
    ]
   },
   {
@@ -1076,6 +1064,14 @@
    "why": [
     "tu działało 2/3"
    ]
+  },
+  {
+   "s": "JKHY",
+   "n": "Jack Henry & Associates, Inc.",
+   "sig": "obserwuj",
+   "score": 0.5,
+   "wok": null,
+   "why": []
   },
   {
    "s": "ELV",
@@ -1278,8 +1274,8 @@
    "why": []
   },
   {
-   "s": "MGM",
-   "n": "MGM Resorts International",
+   "s": "SCHW",
+   "n": "Charles Schwab Corporation (The",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1302,8 +1298,8 @@
    "why": []
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "BEI.DE",
+   "n": "BEIERSDORF AG                 I",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1574,16 +1570,16 @@
    "why": []
   },
   {
-   "s": "BEI.DE",
-   "n": "BEIERSDORF AG                 I",
+   "s": "T",
+   "n": "AT&T Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "SCHW",
-   "n": "Charles Schwab Corporation (The",
+   "s": "MGM",
+   "n": "MGM Resorts International",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4184,7 +4180,7 @@
    233.6
   ],
   "AME": [
-   "sprzedaj",
+   "rozwaz",
    221.512
   ],
   "AMP": [
@@ -4204,7 +4200,7 @@
    84.051
   ],
   "AON": [
-   "rozwaz",
+   "sprzedaj",
    306.346
   ],
   "APP": [
@@ -4405,7 +4401,7 @@
   ],
   "CCL": [
    "sprzedaj",
-   28.5021
+   28.5071
   ],
   "CFG": [
    "trzymaj",
@@ -4517,7 +4513,7 @@
   ],
   "CPT": [
    "sprzedaj",
-   97.2328
+   94.1292
   ],
   "CRM": [
    "sprzedaj",
@@ -4809,11 +4805,11 @@
   ],
   "FISV": [
    "sprzedaj",
-   46.9181
+   46.8963
   ],
   "FICO": [
    "sprzedaj",
-   589.114
+   589.109
   ],
   "FIS": [
    "rozwaz",
@@ -4877,7 +4873,7 @@
   ],
   "GE": [
    "trzymaj",
-   336.481
+   316.879
   ],
   "GEV": [
    "trzymaj",
@@ -5104,16 +5100,16 @@
    130.7
   ],
   "JKHY": [
-   "dokup",
-   119.83
+   "trzymaj",
+   139.937
   ],
   "KDP": [
    "trzymaj",
    32.1948
   ],
   "KEYS": [
-   "sprzedaj",
-   292.137
+   "rozwaz",
+   276.784
   ],
   "KHC": [
    "sprzedaj",
@@ -5245,7 +5241,7 @@
   ],
   "MAS": [
    "trzymaj",
-   73.7402
+   65.5974
   ],
   "MCHP": [
    "trzymaj",
@@ -5353,7 +5349,7 @@
   ],
   "NCLH": [
    "sprzedaj",
-   16.7706
+   16.7508
   ],
   "NDAQ": [
    "trzymaj",
@@ -5465,7 +5461,7 @@
   ],
   "ORCL": [
    "sprzedaj",
-   109.128
+   109.123
   ],
   "OTIS": [
    "sprzedaj",
@@ -5613,7 +5609,7 @@
   ],
   "RCL": [
    "trzymaj",
-   293.307
+   293.134
   ],
   "REG": [
    "sprzedaj",
@@ -5701,7 +5697,7 @@
   ],
   "SNA": [
    "sprzedaj",
-   326.769
+   339.57
   ],
   "SOLV": [
    "trzymaj",
@@ -5740,8 +5736,8 @@
    147.589
   ],
   "STZ": [
-   "sprzedaj",
-   125.869
+   "rozwaz",
+   109.494
   ],
   "SW": [
    "sprzedaj",
@@ -5837,7 +5833,7 @@
   ],
   "TSCO": [
    "sprzedaj",
-   34.7193
+   34.6995
   ],
   "TROW": [
    "trzymaj",
@@ -10153,7 +10149,7 @@
   "J": "czekaj",
   "JBHT": "czekaj",
   "JBL": "nie",
-  "JKHY": "kup",
+  "JKHY": "obserwuj",
   "JCI": "obserwuj",
   "JNJ": "uwaga",
   "KDP": "obserwuj",
