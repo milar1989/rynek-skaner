@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:21:11.400135Z",
+ "updated": "2027-01-01T13:26:09.198349Z",
  "top": [
   {
    "s": "AMT",
@@ -240,8 +240,8 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -251,8 +251,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -449,17 +449,6 @@
    ]
   },
   {
-   "s": "PSA",
-   "n": "Public Storage",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/2"
-   ]
-  },
-  {
    "s": "VOX.WA",
    "n": "VOX C.XWAR PLN",
    "sig": "obserwuj",
@@ -468,6 +457,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/1"
+   ]
+  },
+  {
+   "s": "PSA",
+   "n": "Public Storage",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/2"
    ]
   },
   {
@@ -661,23 +661,23 @@
    ]
   },
   {
-   "s": "MNST",
-   "n": "Monster Beverage Corporation",
+   "s": "LYB",
+   "n": "LyondellBasell Industries NV",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 2/4"
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -691,13 +691,13 @@
    ]
   },
   {
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/4"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1005,13 +1005,13 @@
    ]
   },
   {
-   "s": "CPS.WA",
-   "n": "CPS C.XWAR PLN",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -1265,16 +1265,16 @@
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1545,16 +1545,16 @@
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -4053,12 +4053,12 @@
    74.8143
   ],
   "SI=F": [
-   "sprzedaj",
-   39.6515
+   "rozwaz",
+   39.8713
   ],
   "GC=F": [
    "sprzedaj",
-   3489.45
+   3484.21
   ],
   "ABNB": [
    "trzymaj",
@@ -4150,7 +4150,7 @@
   ],
   "AMAT": [
    "trzymaj",
-   280.606
+   280.566
   ],
   "ALL": [
    "trzymaj",
@@ -4338,7 +4338,7 @@
   ],
   "BXP": [
    "trzymaj",
-   59.9693
+   59.9742
   ],
   "C": [
    "trzymaj",
@@ -4366,7 +4366,7 @@
   ],
   "CCI": [
    "trzymaj",
-   87.1898
+   87.1893
   ],
   "CAT": [
    "rozwaz",
@@ -4374,7 +4374,7 @@
   ],
   "CDNS": [
    "trzymaj",
-   263.731
+   263.736
   ],
   "CEG": [
    "rozwaz",
@@ -4386,7 +4386,7 @@
   ],
   "CCL": [
    "sprzedaj",
-   28.2893
+   28.2942
   ],
   "CFG": [
    "trzymaj",
@@ -4450,7 +4450,7 @@
   ],
   "COHR": [
    "trzymaj",
-   235.144
+   235.145
   ],
   "CMI": [
    "rozwaz",
@@ -4642,7 +4642,7 @@
   ],
   "EBAY": [
    "trzymaj",
-   93.7827
+   93.7728
   ],
   "DVN": [
    "trzymaj",
@@ -4706,7 +4706,7 @@
   ],
   "ESS": [
    "trzymaj",
-   268.003
+   267.983
   ],
   "ES": [
    "trzymaj",
@@ -4790,7 +4790,7 @@
   ],
   "FISV": [
    "sprzedaj",
-   46.6141
+   46.6191
   ],
   "FICO": [
    "sprzedaj",
@@ -4886,7 +4886,7 @@
   ],
   "GOOG": [
    "sprzedaj",
-   271.928
+   271.894
   ],
   "GLW": [
    "trzymaj",
@@ -4970,7 +4970,7 @@
   ],
   "HST": [
    "trzymaj",
-   23.1611
+   23.166
   ],
   "HSY": [
    "rozwaz",
@@ -4990,7 +4990,7 @@
   ],
   "IBKR": [
    "sprzedaj",
-   76.2696
+   76.2597
   ],
   "HUM": [
    "trzymaj",
@@ -5066,7 +5066,7 @@
   ],
   "J": [
    "trzymaj",
-   139.836
+   139.838
   ],
   "IFF": [
    "trzymaj",
@@ -5118,7 +5118,7 @@
   ],
   "KIM": [
    "trzymaj",
-   24.1114
+   24.1065
   ],
   "KLAC": [
    "sprzedaj",
@@ -5130,7 +5130,7 @@
   ],
   "KMB": [
    "sprzedaj",
-   97.7873
+   97.7922
   ],
   "L": [
    "trzymaj",
@@ -5162,7 +5162,7 @@
   ],
   "LII": [
    "sprzedaj",
-   323.21
+   323.215
   ],
   "LITE": [
    "trzymaj",
@@ -5342,11 +5342,11 @@
   ],
   "MU": [
    "sprzedaj",
-   667.953
+   665.745
   ],
   "NFLX": [
    "sprzedaj",
-   60.8554
+   60.8553
   ],
   "NDSN": [
    "rozwaz",
@@ -5434,7 +5434,7 @@
   ],
   "O": [
    "trzymaj",
-   57.0389
+   57.0339
   ],
   "OMC": [
    "trzymaj",
@@ -5446,7 +5446,7 @@
   ],
   "ORCL": [
    "sprzedaj",
-   108.406
+   108.405
   ],
   "OTIS": [
    "sprzedaj",
@@ -5514,7 +5514,7 @@
   ],
   "PKG": [
    "trzymaj",
-   222.062
+   222.067
   ],
   "PHM": [
    "sprzedaj",
@@ -5602,7 +5602,7 @@
   ],
   "RL": [
    "trzymaj",
-   358.856
+   358.855
   ],
   "RF": [
    "trzymaj",
@@ -5674,7 +5674,7 @@
   ],
   "SNPS": [
    "trzymaj",
-   399.5
+   399.505
   ],
   "SNDK": [
    "sprzedaj",
@@ -5938,7 +5938,7 @@
   ],
   "VRTX": [
    "trzymaj",
-   504.979
+   504.92
   ],
   "VST": [
    "trzymaj",
@@ -5978,7 +5978,7 @@
   ],
   "WSM": [
    "trzymaj",
-   166.869
+   166.845
   ],
   "WELL": [
    "trzymaj",
@@ -6018,7 +6018,7 @@
   ],
   "XYZ": [
    "trzymaj",
-   70.0524
+   70.0425
   ],
   "WFC": [
    "trzymaj",
