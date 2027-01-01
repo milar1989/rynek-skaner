@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:51:16.502146Z",
+ "updated": "2027-01-01T20:56:26.222953Z",
  "top": [
   {
    "s": "AMT",
@@ -240,8 +240,8 @@
    ]
   },
   {
-   "s": "MRSH",
-   "n": "Marsh",
+   "s": "TXN",
+   "n": "Texas Instruments Incorporated",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -251,8 +251,8 @@
    ]
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "MRSH",
+   "n": "Marsh",
    "sig": "obserwuj",
    "score": 2.0,
    "wok": null,
@@ -449,17 +449,6 @@
    ]
   },
   {
-   "s": "VOX.WA",
-   "n": "VOX C.XWAR PLN",
-   "sig": "obserwuj",
-   "score": 2.0,
-   "wok": null,
-   "why": [
-    "wyraźnie nad średnią 200 sesji",
-    "tu działało 1/1"
-   ]
-  },
-  {
    "s": "PSA",
    "n": "Public Storage",
    "sig": "obserwuj",
@@ -468,6 +457,17 @@
    "why": [
     "wyraźnie nad średnią 200 sesji",
     "tu działało 1/2"
+   ]
+  },
+  {
+   "s": "VOX.WA",
+   "n": "VOX C.XWAR PLN",
+   "sig": "obserwuj",
+   "score": 2.0,
+   "wok": null,
+   "why": [
+    "wyraźnie nad średnią 200 sesji",
+    "tu działało 1/1"
    ]
   },
   {
@@ -661,23 +661,23 @@
    ]
   },
   {
-   "s": "LYB",
-   "n": "LyondellBasell Industries NV",
+   "s": "MNST",
+   "n": "Monster Beverage Corporation",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/4"
+    "tu działało 2/2"
    ]
   },
   {
-   "s": "CPS.WA",
-   "n": "CPS C.XWAR PLN",
+   "s": "APD",
+   "n": "Air Products and Chemicals, Inc",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 1/1"
+    "tu działało 2/2"
    ]
   },
   {
@@ -691,13 +691,13 @@
    ]
   },
   {
-   "s": "MNST",
-   "n": "Monster Beverage Corporation",
+   "s": "LYB",
+   "n": "LyondellBasell Industries NV",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 2/4"
    ]
   },
   {
@@ -1005,13 +1005,13 @@
    ]
   },
   {
-   "s": "APD",
-   "n": "Air Products and Chemicals, Inc",
+   "s": "CPS.WA",
+   "n": "CPS C.XWAR PLN",
    "sig": "obserwuj",
    "score": 1.0,
    "wok": null,
    "why": [
-    "tu działało 2/2"
+    "tu działało 1/1"
    ]
   },
   {
@@ -1265,16 +1265,16 @@
    "why": []
   },
   {
-   "s": "ODFL",
-   "n": "Old Dominion Freight Line, Inc.",
+   "s": "TOR.WA",
+   "n": "TOR C.XWAR PLN",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "JCI",
-   "n": "Johnson Controls International ",
+   "s": "IS3N.DE",
+   "n": "iShs Core MSCI EM IMI U.ETF   R",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1545,16 +1545,16 @@
    "why": []
   },
   {
-   "s": "IS3N.DE",
-   "n": "iShs Core MSCI EM IMI U.ETF   R",
+   "s": "JCI",
+   "n": "Johnson Controls International ",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
    "why": []
   },
   {
-   "s": "TOR.WA",
-   "n": "TOR C.XWAR PLN",
+   "s": "ODFL",
+   "n": "Old Dominion Freight Line, Inc.",
    "sig": "obserwuj",
    "score": 0.5,
    "wok": null,
@@ -1818,16 +1818,6 @@
    "wok": null,
    "why": [
     "tu słabo: 0/1"
-   ]
-  },
-  {
-   "s": "ETH-USD",
-   "n": "Ethereum USD",
-   "sig": "obserwuj",
-   "score": 0.0,
-   "wok": null,
-   "why": [
-    "tu słabo: 0/2"
    ]
   }
  ],
@@ -3413,7 +3403,7 @@
    24530.6
   ],
   "ETH-USD": [
-   "trzymaj",
+   "rozwaz",
    1290.31
   ],
   "XRP-USD": [
@@ -6145,18 +6135,8 @@
    75.6657
   ]
  },
- "nextId": 1205,
+ "nextId": 1206,
  "events": [
-  {
-   "id": 905,
-   "at": "2026-12-17T13:09:22.998423Z",
-   "s": "OPL.WA",
-   "n": "OPL C.XWAR PLN",
-   "t": "neg",
-   "why": "wypadek z klina",
-   "p": 18.25,
-   "h": "Wypadek z klina po 5 falach - ryzyko końca wzrostów. Nie dokładam, rozważ ograniczenie ryzyka."
-  },
   {
    "id": 906,
    "at": "2026-12-17T13:09:22.998423Z",
@@ -9862,6 +9842,16 @@
    "h": "Korekta A-B-C i potwierdzenie są, ale cena jest pod średnią 200 sesji - w trendzie spadkowym takie sygnały częściej zawodzą.",
    "score": 0.0,
    "wok": null
+  },
+  {
+   "id": 1205,
+   "at": "2027-01-01T20:56:26.222953Z",
+   "s": "ETH-USD",
+   "n": "Ethereum USD",
+   "t": "neg",
+   "why": "scenariusz zanegowany",
+   "p": 1601.31005859375,
+   "h": "Cena poniżej 1603 (0.886 całego ruchu) - scenariusz korekty zanegowany. Możliwy koniec trendu; czekam na nową strukturę."
   }
  ],
  "sig": {
@@ -9870,7 +9860,7 @@
   "^GDAXI": "obserwuj",
   "^GSPC": "obserwuj",
   "BTC-USD": "nie",
-  "ETH-USD": "obserwuj",
+  "ETH-USD": "nie",
   "SOL-USD": "nie",
   "SI=F": "nie",
   "CL=F": "obserwuj",
@@ -11583,7 +11573,7 @@
   "G24.DE|neg": "2026-12-02T09:22:53.828764Z",
   "ELT.WA|kup": "2026-12-11T01:24:17.091547Z",
   "^GDAXI|pos": "2026-12-10T07:59:06.677503Z",
-  "ETH-USD|neg": "2026-12-31T16:06:14.674112Z",
+  "ETH-USD|neg": "2027-01-01T20:56:26.222953Z",
   "CHD|pos": "2026-12-30T18:41:13.878642Z",
   "EXPD|pos": "2026-12-16T07:29:47.047727Z",
   "LLY|pos": "2026-12-16T18:17:18.984813Z",
